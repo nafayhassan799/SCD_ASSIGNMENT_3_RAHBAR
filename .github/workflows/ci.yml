@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [dev]
+    branches: [main, dev]
 permissions:
   contents: read
 
@@ -40,7 +40,7 @@ jobs:
         working-directory: indexer
         run: python -m pytest tests -q
       - name: Evaluator tests
-        run: python -m pytest -q eval/test_eval_metrics.py
+        run: python -m pytest -q eval/test_eval_metrics.py eval/test_ragops_eval.py eval/test_release_gate.py eval/test_coverage.py
       - name: Fixture embeddings are deterministic (never production)
         run: |
           python - <<'PY'

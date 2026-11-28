@@ -1,0 +1,72 @@
+{
+  "sampledAt": "20261126T090908Z",
+  "containers": [
+    {
+      "pod": "api-candidate-cffddc477-cjp56",
+      "container": "api",
+      "cpuMillicores": 24.11,
+      "memoryMiB": 115.15
+    },
+    {
+      "pod": "chroma-0",
+      "container": "chroma",
+      "cpuMillicores": 4.61,
+      "memoryMiB": 177.34
+    },
+    {
+      "pod": "api-54d8cd74c4-cwwtf",
+      "container": "api",
+      "cpuMillicores": 6.58,
+      "memoryMiB": 88.83
+    },
+    {
+      "pod": "api-54d8cd74c4-bddhj",
+      "container": "api",
+      "cpuMillicores": 12.66,
+      "memoryMiB": 82.13
+    },
+    {
+      "pod": "api-54d8cd74c4-r24ms",
+      "container": "api",
+      "cpuMillicores": 7.54,
+      "memoryMiB": 82.56
+    },
+    {
+      "pod": "corpus-loader",
+      "container": "loader",
+      "cpuMillicores": 0.0,
+      "memoryMiB": 14.86
+    },
+    {
+      "pod": "api-candidate-7bfc799d4b-hmgq7",
+      "container": "api",
+      "cpuMillicores": 21.33,
+      "memoryMiB": 117.09
+    },
+    {
+      "pod": "api-69fb9855cf-r9n8s",
+      "container": "api",
+      "cpuMillicores": 2.56,
+      "memoryMiB": 78.35
+    },
+    {
+      "pod": "ingest-a-gz2lm",
+      "container": "indexer",
+      "cpuMillicores": 589.2,
+      "memoryMiB": 103.08
+    },
+    {
+      "pod": "ui-84cfdd8554-kzmpg",
+      "container": "ui",
+      "cpuMillicores": 0.02,
+      "memoryMiB": 2.5
+    },
+    {
+      "pod": "redis-57fcdbcc88-lcsvt",
+      "container": "redis",
+      "cpuMillicores": 7.01,
+      "memoryMiB": 11.97
+    }
+  ],
+  "source": "kubelet stats/summary"
+}

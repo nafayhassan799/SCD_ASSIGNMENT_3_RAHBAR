@@ -1,0 +1,13 @@
+Kubernetes ConfigMap test using artificial metric reports
+GATE PASSED: release candidate
+TOP_K 5 -> 6
+Run 1: 10/10 checks passed
+Run 2: 10/10 checks passed
+All three evaluation levels and metric deltas saved to /artifacts/eval/results/gate-fixture-pass-tcsjn-gate.json
+GATE FAILED: reject candidate
+TOP_K 5 -> 6
+Run 1: 9/10 checks passed
+  latency_p95_ms: 110 (at_most 105.0)
+Run 2: 9/10 checks passed
+  latency_p95_ms: 110 (at_most 105.0)
+All three evaluation levels and metric deltas saved to /artifacts/eval/results/gate-fixture-fail-ww4vx-gate.json

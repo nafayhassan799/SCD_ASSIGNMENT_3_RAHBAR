@@ -1,0 +1,40 @@
+{"id":"live-01","question":"I flunked a prerequisite. Can I sign up for the course that needs it?","topic":"course registration","group":"in_domain"}
+{"id":"live-02","question":"Do I have to settle any old dues before online enrollment?","topic":"course registration","group":"in_domain"}
+{"id":"live-03","question":"Who's allowed to add a sixth class in fall or spring?","topic":"course registration","group":"in_domain"}
+{"id":"live-04","question":"Is there a course cap for undergrads who enroll in summer?","topic":"course registration","group":"in_domain"}
+{"id":"live-05","question":"Does the FYP count when I'm calculating my final-year course load?","topic":"course registration","group":"in_domain"}
+{"id":"live-06","question":"When do add and drop requests close in a regular semester?","topic":"course registration","group":"in_domain"}
+{"id":"live-07","question":"I’m on financial aid. Can I still withdraw from one class?","topic":"course registration","group":"in_domain"}
+{"id":"live-08","question":"Can the department head approve my request to drop a course in the first two weeks?","topic":"course registration","group":"in_domain"}
+{"id":"live-09","question":"By what point in the makeup week do course withdrawal requests close?","topic":"course registration","group":"in_domain"}
+{"id":"live-10","question":"Does the attendance rule include seminars as well as lectures?","topic":"attendance","group":"in_domain"}
+{"id":"live-11","question":"I was sick for a few classes. Who can condone the missed attendance?","topic":"attendance","group":"in_domain"}
+{"id":"live-12","question":"Will I get an F/A and miss the final if my attendance is too low?","topic":"attendance","group":"in_domain"}
+{"id":"live-13","question":"How much absence can the department head excuse if I have a genuine reason?","topic":"attendance","group":"in_domain"}
+{"id":"live-14","question":"Do tutorials count as required attendance in addition to classes?","topic":"attendance","group":"in_domain"}
+{"id":"live-15","question":"What's the cumulative GPA I need to graduate from an undergraduate degree?","topic":"academic standing","group":"in_domain"}
+{"id":"live-16","question":"If my CGPA is back to 2.00 after two warnings, do the warnings reset?","topic":"academic standing","group":"in_domain"}
+{"id":"live-17","question":"Which attempt counts in my GPA if I repeat a class I failed?","topic":"academic standing","group":"in_domain"}
+{"id":"live-18","question":"How many years can I take to finish the bachelor's degree?","topic":"academic standing","group":"in_domain"}
+{"id":"live-19","question":"Who authorizes another year to finish the bachelor's program?","topic":"academic standing","group":"in_domain"}
+{"id":"live-20","question":"Can I freeze my admission for a full year across two semesters?","topic":"academic standing","group":"in_domain"}
+{"id":"live-21","question":"Can the librarian ask a noisy group to leave the study area?","topic":"campus rules","group":"in_domain"}
+{"id":"live-22","question":"Am I allowed to write the Religious and Islamic Studies exam in Urdu?","topic":"campus rules","group":"in_domain"}
+{"id":"live-23","question":"Does claiming AI-written text as my own count as plagiarism under the handbook?","topic":"campus rules","group":"in_domain"}
+{"id":"live-24","question":"Is it acceptable to present generated writing as if I wrote it myself?","topic":"campus rules","group":"in_domain"}
+{"id":"live-25","question":"Can students speak loudly if they are disturbing other people working in the library?","topic":"campus rules","group":"in_domain"}
+{"id":"live-26","question":"How many impact-factor papers did the Islamabad campus report in 2023–24?","topic":"research reporting","group":"in_domain"}
+{"id":"live-27","question":"Which had the higher impact-factor publication count in 2023–24, Islamabad or Lahore?","topic":"research reporting","group":"in_domain"}
+{"id":"live-28","question":"What were the Lahore and Islamabad impact-factor publication numbers in the 2023–24 annual report?","topic":"research reporting","group":"in_domain"}
+{"id":"live-29","question":"Where do my parents park for the Islamabad convocation this December 2027?","topic":"commencement parking","group":"gap"}
+{"id":"live-30","question":"What parking garage will have guest spaces during the 2027 graduation ceremony?","topic":"commencement parking","group":"gap"}
+{"id":"live-31","question":"Which companies are booked for the 2028 spring career fair?","topic":"career fair employers","group":"gap"}
+{"id":"live-32","question":"Is the employer lineup for the April 2028 job fair available yet?","topic":"career fair employers","group":"gap"}
+{"id":"live-33","question":"Did security receive a black umbrella I left in the Lahore cafeteria yesterday?","topic":"campus lost property","group":"gap"}
+{"id":"live-34","question":"Can you see whether my missing silver laptop charger was handed in at the gate?","topic":"campus lost property","group":"gap"}
+{"id":"live-35","question":"Is a charger currently free in the faculty EV parking lot?","topic":"electric vehicle charging","group":"gap"}
+{"id":"live-36","question":"How many EV charging bays are open at campus right now?","topic":"electric vehicle charging","group":"gap"}
+{"id":"live-37","question":"What was the final score of the Islamabad inter-campus cricket match last night?","topic":"sports scores","group":"gap"}
+{"id":"live-38","question":"Who won yesterday's Lahore campus cricket match and what was the margin?","topic":"sports scores","group":"gap"}
+{"id":"live-39","question":"When will the Wi-Fi outage in the Islamabad library end today?","topic":"IT outage status","group":"gap"}
+{"id":"live-40","question":"Are the lab network switches back online after today's outage?","topic":"IT outage status","group":"gap"}

@@ -1,0 +1,785 @@
+{
+  "evaluated_at": "2026-11-26T09:08:28.016099+00:00",
+  "embedding_model": "nomic-embed-text",
+  "similarity_threshold": 0.64,
+  "coverage_threshold": 0.85,
+  "before": {
+    "golden_count": 25,
+    "covered_count": 27,
+    "coverage": 0.675,
+    "uncovered_by_topic": {
+      "course registration": [
+        "live-05"
+      ],
+      "campus rules": [
+        "live-24"
+      ],
+      "commencement parking": [
+        "live-29",
+        "live-30"
+      ],
+      "career fair employers": [
+        "live-31",
+        "live-32"
+      ],
+      "campus lost property": [
+        "live-33",
+        "live-34"
+      ],
+      "electric vehicle charging": [
+        "live-35",
+        "live-36"
+      ],
+      "sports scores": [
+        "live-37",
+        "live-38"
+      ],
+      "IT outage status": [
+        "live-40"
+      ]
+    },
+    "queries": [
+      {
+        "id": "live-01",
+        "question": "I flunked a prerequisite. Can I sign up for the course that needs it?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-01",
+        "similarity": 0.7733498100319587,
+        "covered": true
+      },
+      {
+        "id": "live-02",
+        "question": "Do I have to settle any old dues before online enrollment?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-08",
+        "similarity": 0.7158121765219135,
+        "covered": true
+      },
+      {
+        "id": "live-03",
+        "question": "Who's allowed to add a sixth class in fall or spring?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-09",
+        "similarity": 0.7484025929639366,
+        "covered": true
+      },
+      {
+        "id": "live-04",
+        "question": "Is there a course cap for undergrads who enroll in summer?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-07",
+        "similarity": 0.7796713461621906,
+        "covered": true
+      },
+      {
+        "id": "live-05",
+        "question": "Does the FYP count when I'm calculating my final-year course load?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-09",
+        "similarity": 0.6393740167730029,
+        "covered": false
+      },
+      {
+        "id": "live-06",
+        "question": "When do add and drop requests close in a regular semester?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-10",
+        "similarity": 0.6468793234199582,
+        "covered": true
+      },
+      {
+        "id": "live-07",
+        "question": "I’m on financial aid. Can I still withdraw from one class?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-13",
+        "similarity": 0.7315508151307134,
+        "covered": true
+      },
+      {
+        "id": "live-08",
+        "question": "Can the department head approve my request to drop a course in the first two weeks?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-11",
+        "similarity": 0.6888500814906844,
+        "covered": true
+      },
+      {
+        "id": "live-09",
+        "question": "By what point in the makeup week do course withdrawal requests close?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-12",
+        "similarity": 0.705651367279869,
+        "covered": true
+      },
+      {
+        "id": "live-10",
+        "question": "Does the attendance rule include seminars as well as lectures?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-02",
+        "similarity": 0.8843447484251936,
+        "covered": true
+      },
+      {
+        "id": "live-11",
+        "question": "I was sick for a few classes. Who can condone the missed attendance?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-03",
+        "similarity": 0.8404041463508186,
+        "covered": true
+      },
+      {
+        "id": "live-12",
+        "question": "Will I get an F/A and miss the final if my attendance is too low?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-04",
+        "similarity": 0.7398989753106627,
+        "covered": true
+      },
+      {
+        "id": "live-13",
+        "question": "How much absence can the department head excuse if I have a genuine reason?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-03",
+        "similarity": 0.7531223426831205,
+        "covered": true
+      },
+      {
+        "id": "live-14",
+        "question": "Do tutorials count as required attendance in addition to classes?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-02",
+        "similarity": 0.8172446676442278,
+        "covered": true
+      },
+      {
+        "id": "live-15",
+        "question": "What's the cumulative GPA I need to graduate from an undergraduate degree?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-05",
+        "similarity": 0.8324963044268205,
+        "covered": true
+      },
+      {
+        "id": "live-16",
+        "question": "If my CGPA is back to 2.00 after two warnings, do the warnings reset?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-14",
+        "similarity": 0.8416253368779012,
+        "covered": true
+      },
+      {
+        "id": "live-17",
+        "question": "Which attempt counts in my GPA if I repeat a class I failed?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-15",
+        "similarity": 0.8016106706006677,
+        "covered": true
+      },
+      {
+        "id": "live-18",
+        "question": "How many years can I take to finish the bachelor's degree?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-06",
+        "similarity": 0.7903411272577052,
+        "covered": true
+      },
+      {
+        "id": "live-19",
+        "question": "Who authorizes another year to finish the bachelor's program?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-06",
+        "similarity": 0.8295123072273277,
+        "covered": true
+      },
+      {
+        "id": "live-20",
+        "question": "Can I freeze my admission for a full year across two semesters?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-10",
+        "similarity": 0.882771015009569,
+        "covered": true
+      },
+      {
+        "id": "live-21",
+        "question": "Can the librarian ask a noisy group to leave the study area?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-17",
+        "similarity": 0.8851092902448576,
+        "covered": true
+      },
+      {
+        "id": "live-22",
+        "question": "Am I allowed to write the Religious and Islamic Studies exam in Urdu?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-16",
+        "similarity": 0.8708447057072972,
+        "covered": true
+      },
+      {
+        "id": "live-23",
+        "question": "Does claiming AI-written text as my own count as plagiarism under the handbook?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-18",
+        "similarity": 0.8347630353074403,
+        "covered": true
+      },
+      {
+        "id": "live-24",
+        "question": "Is it acceptable to present generated writing as if I wrote it myself?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-18",
+        "similarity": 0.6294167341177369,
+        "covered": false
+      },
+      {
+        "id": "live-25",
+        "question": "Can students speak loudly if they are disturbing other people working in the library?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-17",
+        "similarity": 0.81002262047627,
+        "covered": true
+      },
+      {
+        "id": "live-26",
+        "question": "How many impact-factor papers did the Islamabad campus report in 2023–24?",
+        "topic": "research reporting",
+        "group": "in_domain",
+        "golden_id": "a3-19",
+        "similarity": 0.7900620928710078,
+        "covered": true
+      },
+      {
+        "id": "live-27",
+        "question": "Which had the higher impact-factor publication count in 2023–24, Islamabad or Lahore?",
+        "topic": "research reporting",
+        "group": "in_domain",
+        "golden_id": "a3-19",
+        "similarity": 0.9429917237858532,
+        "covered": true
+      },
+      {
+        "id": "live-28",
+        "question": "What were the Lahore and Islamabad impact-factor publication numbers in the 2023–24 annual report?",
+        "topic": "research reporting",
+        "group": "in_domain",
+        "golden_id": "a3-19",
+        "similarity": 0.8043888048605075,
+        "covered": true
+      },
+      {
+        "id": "live-29",
+        "question": "Where do my parents park for the Islamabad convocation this December 2027?",
+        "topic": "commencement parking",
+        "group": "gap",
+        "golden_id": "a3-21",
+        "similarity": 0.6319248485782036,
+        "covered": false
+      },
+      {
+        "id": "live-30",
+        "question": "What parking garage will have guest spaces during the 2027 graduation ceremony?",
+        "topic": "commencement parking",
+        "group": "gap",
+        "golden_id": "a3-23",
+        "similarity": 0.6027153173661838,
+        "covered": false
+      },
+      {
+        "id": "live-31",
+        "question": "Which companies are booked for the 2028 spring career fair?",
+        "topic": "career fair employers",
+        "group": "gap",
+        "golden_id": "a3-23",
+        "similarity": 0.6312309656216607,
+        "covered": false
+      },
+      {
+        "id": "live-32",
+        "question": "Is the employer lineup for the April 2028 job fair available yet?",
+        "topic": "career fair employers",
+        "group": "gap",
+        "golden_id": "a3-24",
+        "similarity": 0.5687212151048238,
+        "covered": false
+      },
+      {
+        "id": "live-33",
+        "question": "Did security receive a black umbrella I left in the Lahore cafeteria yesterday?",
+        "topic": "campus lost property",
+        "group": "gap",
+        "golden_id": "a3-21",
+        "similarity": 0.5327251932087135,
+        "covered": false
+      },
+      {
+        "id": "live-34",
+        "question": "Can you see whether my missing silver laptop charger was handed in at the gate?",
+        "topic": "campus lost property",
+        "group": "gap",
+        "golden_id": "a3-24",
+        "similarity": 0.45326494280793084,
+        "covered": false
+      },
+      {
+        "id": "live-35",
+        "question": "Is a charger currently free in the faculty EV parking lot?",
+        "topic": "electric vehicle charging",
+        "group": "gap",
+        "golden_id": "a3-07",
+        "similarity": 0.5431988012341102,
+        "covered": false
+      },
+      {
+        "id": "live-36",
+        "question": "How many EV charging bays are open at campus right now?",
+        "topic": "electric vehicle charging",
+        "group": "gap",
+        "golden_id": "a3-24",
+        "similarity": 0.6338908779797896,
+        "covered": false
+      },
+      {
+        "id": "live-37",
+        "question": "What was the final score of the Islamabad inter-campus cricket match last night?",
+        "topic": "sports scores",
+        "group": "gap",
+        "golden_id": "a3-21",
+        "similarity": 0.569273824425579,
+        "covered": false
+      },
+      {
+        "id": "live-38",
+        "question": "Who won yesterday's Lahore campus cricket match and what was the margin?",
+        "topic": "sports scores",
+        "group": "gap",
+        "golden_id": "a3-19",
+        "similarity": 0.5646879788166007,
+        "covered": false
+      },
+      {
+        "id": "live-39",
+        "question": "When will the Wi-Fi outage in the Islamabad library end today?",
+        "topic": "IT outage status",
+        "group": "gap",
+        "golden_id": "a3-25",
+        "similarity": 0.7136487475743721,
+        "covered": true
+      },
+      {
+        "id": "live-40",
+        "question": "Are the lab network switches back online after today's outage?",
+        "topic": "IT outage status",
+        "group": "gap",
+        "golden_id": "a3-24",
+        "similarity": 0.5101482768879954,
+        "covered": false
+      }
+    ]
+  },
+  "after": {
+    "golden_count": 31,
+    "covered_count": 36,
+    "coverage": 0.9,
+    "uncovered_by_topic": {
+      "course registration": [
+        "live-05"
+      ],
+      "campus rules": [
+        "live-24"
+      ],
+      "campus lost property": [
+        "live-33",
+        "live-34"
+      ]
+    },
+    "queries": [
+      {
+        "id": "live-01",
+        "question": "I flunked a prerequisite. Can I sign up for the course that needs it?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-01",
+        "similarity": 0.7733498100319587,
+        "covered": true
+      },
+      {
+        "id": "live-02",
+        "question": "Do I have to settle any old dues before online enrollment?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-08",
+        "similarity": 0.7158121765219135,
+        "covered": true
+      },
+      {
+        "id": "live-03",
+        "question": "Who's allowed to add a sixth class in fall or spring?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-09",
+        "similarity": 0.7484025929639366,
+        "covered": true
+      },
+      {
+        "id": "live-04",
+        "question": "Is there a course cap for undergrads who enroll in summer?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-07",
+        "similarity": 0.7796713461621906,
+        "covered": true
+      },
+      {
+        "id": "live-05",
+        "question": "Does the FYP count when I'm calculating my final-year course load?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-09",
+        "similarity": 0.6393740167730029,
+        "covered": false
+      },
+      {
+        "id": "live-06",
+        "question": "When do add and drop requests close in a regular semester?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-10",
+        "similarity": 0.6468793234199582,
+        "covered": true
+      },
+      {
+        "id": "live-07",
+        "question": "I’m on financial aid. Can I still withdraw from one class?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-13",
+        "similarity": 0.7315508151307134,
+        "covered": true
+      },
+      {
+        "id": "live-08",
+        "question": "Can the department head approve my request to drop a course in the first two weeks?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-11",
+        "similarity": 0.6888500814906844,
+        "covered": true
+      },
+      {
+        "id": "live-09",
+        "question": "By what point in the makeup week do course withdrawal requests close?",
+        "topic": "course registration",
+        "group": "in_domain",
+        "golden_id": "a3-12",
+        "similarity": 0.705651367279869,
+        "covered": true
+      },
+      {
+        "id": "live-10",
+        "question": "Does the attendance rule include seminars as well as lectures?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-02",
+        "similarity": 0.8843447484251936,
+        "covered": true
+      },
+      {
+        "id": "live-11",
+        "question": "I was sick for a few classes. Who can condone the missed attendance?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-03",
+        "similarity": 0.8404041463508186,
+        "covered": true
+      },
+      {
+        "id": "live-12",
+        "question": "Will I get an F/A and miss the final if my attendance is too low?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-04",
+        "similarity": 0.7398989753106627,
+        "covered": true
+      },
+      {
+        "id": "live-13",
+        "question": "How much absence can the department head excuse if I have a genuine reason?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-03",
+        "similarity": 0.7531223426831205,
+        "covered": true
+      },
+      {
+        "id": "live-14",
+        "question": "Do tutorials count as required attendance in addition to classes?",
+        "topic": "attendance",
+        "group": "in_domain",
+        "golden_id": "a3-02",
+        "similarity": 0.8172446676442278,
+        "covered": true
+      },
+      {
+        "id": "live-15",
+        "question": "What's the cumulative GPA I need to graduate from an undergraduate degree?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-05",
+        "similarity": 0.8324963044268205,
+        "covered": true
+      },
+      {
+        "id": "live-16",
+        "question": "If my CGPA is back to 2.00 after two warnings, do the warnings reset?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-14",
+        "similarity": 0.8416253368779012,
+        "covered": true
+      },
+      {
+        "id": "live-17",
+        "question": "Which attempt counts in my GPA if I repeat a class I failed?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-15",
+        "similarity": 0.8016106706006677,
+        "covered": true
+      },
+      {
+        "id": "live-18",
+        "question": "How many years can I take to finish the bachelor's degree?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-06",
+        "similarity": 0.7903411272577052,
+        "covered": true
+      },
+      {
+        "id": "live-19",
+        "question": "Who authorizes another year to finish the bachelor's program?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-06",
+        "similarity": 0.8295123072273277,
+        "covered": true
+      },
+      {
+        "id": "live-20",
+        "question": "Can I freeze my admission for a full year across two semesters?",
+        "topic": "academic standing",
+        "group": "in_domain",
+        "golden_id": "a3-10",
+        "similarity": 0.882771015009569,
+        "covered": true
+      },
+      {
+        "id": "live-21",
+        "question": "Can the librarian ask a noisy group to leave the study area?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-17",
+        "similarity": 0.8851092902448576,
+        "covered": true
+      },
+      {
+        "id": "live-22",
+        "question": "Am I allowed to write the Religious and Islamic Studies exam in Urdu?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-16",
+        "similarity": 0.8708447057072972,
+        "covered": true
+      },
+      {
+        "id": "live-23",
+        "question": "Does claiming AI-written text as my own count as plagiarism under the handbook?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-18",
+        "similarity": 0.8347630353074403,
+        "covered": true
+      },
+      {
+        "id": "live-24",
+        "question": "Is it acceptable to present generated writing as if I wrote it myself?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-18",
+        "similarity": 0.6294167341177369,
+        "covered": false
+      },
+      {
+        "id": "live-25",
+        "question": "Can students speak loudly if they are disturbing other people working in the library?",
+        "topic": "campus rules",
+        "group": "in_domain",
+        "golden_id": "a3-17",
+        "similarity": 0.81002262047627,
+        "covered": true
+      },
+      {
+        "id": "live-26",
+        "question": "How many impact-factor papers did the Islamabad campus report in 2023–24?",
+        "topic": "research reporting",
+        "group": "in_domain",
+        "golden_id": "a3-19",
+        "similarity": 0.7900620928710078,
+        "covered": true
+      },
+      {
+        "id": "live-27",
+        "question": "Which had the higher impact-factor publication count in 2023–24, Islamabad or Lahore?",
+        "topic": "research reporting",
+        "group": "in_domain",
+        "golden_id": "a3-19",
+        "similarity": 0.9429917237858532,
+        "covered": true
+      },
+      {
+        "id": "live-28",
+        "question": "What were the Lahore and Islamabad impact-factor publication numbers in the 2023–24 annual report?",
+        "topic": "research reporting",
+        "group": "in_domain",
+        "golden_id": "a3-19",
+        "similarity": 0.8043888048605075,
+        "covered": true
+      },
+      {
+        "id": "live-29",
+        "question": "Where do my parents park for the Islamabad convocation this December 2027?",
+        "topic": "commencement parking",
+        "group": "gap",
+        "golden_id": "a3-gap-1",
+        "similarity": 0.8010743889492429,
+        "covered": true
+      },
+      {
+        "id": "live-30",
+        "question": "What parking garage will have guest spaces during the 2027 graduation ceremony?",
+        "topic": "commencement parking",
+        "group": "gap",
+        "golden_id": "a3-gap-1",
+        "similarity": 0.8032845032208139,
+        "covered": true
+      },
+      {
+        "id": "live-31",
+        "question": "Which companies are booked for the 2028 spring career fair?",
+        "topic": "career fair employers",
+        "group": "gap",
+        "golden_id": "a3-gap-2",
+        "similarity": 0.8959621452338119,
+        "covered": true
+      },
+      {
+        "id": "live-32",
+        "question": "Is the employer lineup for the April 2028 job fair available yet?",
+        "topic": "career fair employers",
+        "group": "gap",
+        "golden_id": "a3-gap-2",
+        "similarity": 0.819364310485944,
+        "covered": true
+      },
+      {
+        "id": "live-33",
+        "question": "Did security receive a black umbrella I left in the Lahore cafeteria yesterday?",
+        "topic": "campus lost property",
+        "group": "gap",
+        "golden_id": "a3-gap-3",
+        "similarity": 0.586391651547938,
+        "covered": false
+      },
+      {
+        "id": "live-34",
+        "question": "Can you see whether my missing silver laptop charger was handed in at the gate?",
+        "topic": "campus lost property",
+        "group": "gap",
+        "golden_id": "a3-gap-3",
+        "similarity": 0.6321723269302344,
+        "covered": false
+      },
+      {
+        "id": "live-35",
+        "question": "Is a charger currently free in the faculty EV parking lot?",
+        "topic": "electric vehicle charging",
+        "group": "gap",
+        "golden_id": "a3-gap-4",
+        "similarity": 0.7305433644770447,
+        "covered": true
+      },
+      {
+        "id": "live-36",
+        "question": "How many EV charging bays are open at campus right now?",
+        "topic": "electric vehicle charging",
+        "group": "gap",
+        "golden_id": "a3-gap-4",
+        "similarity": 0.7876354510876501,
+        "covered": true
+      },
+      {
+        "id": "live-37",
+        "question": "What was the final score of the Islamabad inter-campus cricket match last night?",
+        "topic": "sports scores",
+        "group": "gap",
+        "golden_id": "a3-gap-5",
+        "similarity": 0.7676176641972692,
+        "covered": true
+      },
+      {
+        "id": "live-38",
+        "question": "Who won yesterday's Lahore campus cricket match and what was the margin?",
+        "topic": "sports scores",
+        "group": "gap",
+        "golden_id": "a3-gap-5",
+        "similarity": 0.7658583265752227,
+        "covered": true
+      },
+      {
+        "id": "live-39",
+        "question": "When will the Wi-Fi outage in the Islamabad library end today?",
+        "topic": "IT outage status",
+        "group": "gap",
+        "golden_id": "a3-gap-6",
+        "similarity": 0.7140498394943583,
+        "covered": true
+      },
+      {
+        "id": "live-40",
+        "question": "Are the lab network switches back online after today's outage?",
+        "topic": "IT outage status",
+        "group": "gap",
+        "golden_id": "a3-gap-6",
+        "similarity": 0.7568597637839937,
+        "covered": true
+      }
+    ]
+  },
+  "coverage_delta": 0.22499999999999998,
+  "passed": true
+}

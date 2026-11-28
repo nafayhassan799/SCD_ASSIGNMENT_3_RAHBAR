@@ -18,6 +18,9 @@ class IndexerSettings:
     ollama_url: str
     redis_host: str = "redis"
     redis_port: int = 6379
+    ragops_state_dir: str = ""
+    ragops_report_dir: str = ""
+    near_duplicate_threshold: float = 0.995
 
 
 def get_settings() -> IndexerSettings:
@@ -32,4 +35,7 @@ def get_settings() -> IndexerSettings:
         ollama_url=os.environ.get("OLLAMA_URL", "http://host.minikube.internal:11434"),
         redis_host=os.environ.get("REDIS_HOST", "redis"),
         redis_port=int(os.environ.get("REDIS_PORT", 6379)),
+        ragops_state_dir=os.environ.get("RAGOPS_STATE_DIR", ""),
+        ragops_report_dir=os.environ.get("RAGOPS_REPORT_DIR", ""),
+        near_duplicate_threshold=float(os.environ.get("NEAR_DUPLICATE_THRESHOLD", "0.995")),
     )

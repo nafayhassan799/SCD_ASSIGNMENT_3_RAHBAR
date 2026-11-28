@@ -1,0 +1,12 @@
+kubectl --context rahbar-a3 -n rahbar set env deployment/api CHROMA_COLLECTION=unavailable-demo-collection
+deployment.apps/api env updated
+kubectl --context rahbar-a3 -n rahbar rollout status deployment/api --timeout=30s
+Waiting for deployment "api" rollout to finish: 1 out of 3 new replicas have been updated...
+Waiting for deployment "api" rollout to finish: 1 out of 3 new replicas have been updated...
+error: timed out waiting for the condition
+kubectl --context rahbar-a3 -n rahbar rollout undo deployment/api
+deployment.apps/api rolled back
+kubectl --context rahbar-a3 -n rahbar rollout status deployment/api
+deployment "api" successfully rolled out
+Collection: ; embedding version: ; trace ID: fa44ac3482344ff7b38444ac78aee4a0
+Verified post-undo collection: rahbar; embedding version: 0a109f422b47; trace ID: fa44ac3482344ff7b38444ac78aee4a0

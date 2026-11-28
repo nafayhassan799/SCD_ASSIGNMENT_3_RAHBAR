@@ -41,6 +41,11 @@ def store(chunks: list[Chunk], vectors: list[list[float]], settings: IndexerSett
     old_ids=col.get(include=[])['ids']
     stale=[id for id in old_ids if id not in wanted]
     for start in range(0,len(stale),100): col.delete(ids=stale[start:start+100])
+    invalidate_cache(settings)
+    return int(col.count())
+
+
+def invalidate_cache(settings: IndexerSettings) -> None:
     # Semantic cache and generation responses were computed on old passages.
     try:
         import redis
@@ -51,4 +56,3 @@ def store(chunks: list[Chunk], vectors: list[list[float]], settings: IndexerSett
         # Cache failure is visible to logs, but not allowed to silently serve
         # an outdated answer in a fully enabled deployment (address in phase 3).
         raise RuntimeError('Cache invalidation failed after successful indexing')
-    return int(col.count())

@@ -26,6 +26,8 @@ class Passage(BaseModel):
     section: str
     page: int | None = None
     score: float = Field(description="Similarity, higher is closer (1 - cosine distance).")
+    doc_id: str | None = None
+    doc_version: str | None = None
 
 
 class Citation(BaseModel):
@@ -63,3 +65,21 @@ class AskResponse(BaseModel):
     retrieved: list[RetrievedRef]
     provider: str
     cached: bool = False
+
+
+class EvaluationEvidence(BaseModel):
+    passages: list[Passage] = Field(default_factory=list)
+    pipeline_error: str | None = None
+
+
+class EvaluationResponse(BaseModel):
+    response: AskResponse
+    evidence: EvaluationEvidence
+    collection: str
+    retriever: str
+    embedding_model: str
+    generator_model: str
+    generator_seed: int | None
+    temperature: float
+    top_k: int
+    relevance_floor: float

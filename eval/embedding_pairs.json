@@ -1,0 +1,126 @@
+{
+  "paraphrase_pairs": [
+    [
+      "What happens if I fail to meet the attendance requirement?",
+      "What is the consequence of missing too many classes?"
+    ],
+    [
+      "How many courses can I take in summer?",
+      "What is the maximum summer-semester course load?"
+    ],
+    [
+      "Who can approve an absence because of illness?",
+      "Which official has authority to excuse missed classes for medical reasons?"
+    ],
+    [
+      "What is the CGPA minimum for graduation?",
+      "What cumulative GPA do I need to finish my degree?"
+    ],
+    [
+      "How do I qualify for a sixth course in a regular term?",
+      "Who can take an extra course beyond the usual five?"
+    ],
+    [
+      "For how long can I freeze my studies?",
+      "What is the maximum duration of an approved semester freeze?"
+    ],
+    [
+      "When is the course withdrawal deadline?",
+      "What is the last day to withdraw from a registered class?"
+    ],
+    [
+      "What do I need to pay before I can register?",
+      "Which outstanding fees and dues must be cleared before enrollment?"
+    ],
+    [
+      "Do I need to pass every prerequisite before enrolling?",
+      "Can I take a course if I have failed a required prerequisite?"
+    ],
+    [
+      "When will my warning count reset after recovery?",
+      "How does getting back to the minimum CGPA change the academic-warning count?"
+    ],
+    [
+      "Which grade counts after repeating a failed course?",
+      "Which attempt is used in my CGPA when I retake a course I failed?"
+    ],
+    [
+      "Can I answer the Islamic Studies exam in Urdu?",
+      "Does the Islamic Studies paper allow responses written in Urdu?"
+    ],
+    [
+      "Can library staff remove someone for making noise?",
+      "May the library ask people who disturb others to leave?"
+    ],
+    [
+      "Does presenting AI-generated text as mine count as plagiarism?",
+      "How does the handbook classify claiming AI-produced writing as your own?"
+    ],
+    [
+      "Did Lahore have more impact-factor publications than Islamabad?",
+      "Which of the Lahore and Islamabad campuses published more impact-factor papers?"
+    ]
+  ],
+  "unrelated_pairs": [
+    [
+      "What happens if I fail to meet the attendance requirement?",
+      "Did Lahore publish more impact-factor research than Islamabad?"
+    ],
+    [
+      "How many courses can I take in summer?",
+      "Can staff ask loud readers to leave the library?"
+    ],
+    [
+      "Who can approve an absence because of illness?",
+      "When will my academic-warning count reset?"
+    ],
+    [
+      "What is the CGPA minimum for graduation?",
+      "What is the exact campus shuttle departure time next Friday?"
+    ],
+    [
+      "How do I qualify for a sixth course in a regular term?",
+      "May I answer an Islamic Studies exam in Urdu?"
+    ],
+    [
+      "For how long can I freeze my studies?",
+      "How many impact-factor publications came from Islamabad?"
+    ],
+    [
+      "When is the course withdrawal deadline?",
+      "What is the enrollment procedure after first receiving an admission offer?"
+    ],
+    [
+      "What do I need to pay before I can register?",
+      "Does the student handbook prohibit taking phone calls in the library?"
+    ],
+    [
+      "Do I need to pass every prerequisite before enrolling?",
+      "Is submitting AI-generated writing as my own plagiarism?"
+    ],
+    [
+      "When will my warning count reset after recovery?",
+      "Who is allowed to excuse an absence from a lecture?"
+    ],
+    [
+      "Which grade counts after repeating a failed course?",
+      "Has the cafeteria published the exact menu for a particular date next year?"
+    ],
+    [
+      "Can I answer the Islamic Studies exam in Urdu?",
+      "How long can undergraduate admission be frozen?"
+    ],
+    [
+      "Can library staff remove someone for making noise?",
+      "What is the maximum number of undergraduate summer courses?"
+    ],
+    [
+      "Does presenting AI-generated text as mine count as plagiarism?",
+      "What grade results from missing the final because of attendance?"
+    ],
+    [
+      "Did Lahore have more impact-factor publications than Islamabad?",
+      "Do I need to retake a failed course when it is offered again?"
+    ]
+  ]
+}

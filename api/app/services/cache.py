@@ -27,7 +27,12 @@ class SemanticCache:
         self.conn=redis.Redis(host=settings.redis_host,port=settings.redis_port,
                               socket_connect_timeout=2,socket_timeout=2)
         revision=self.conn.get('rahbar:index:revision')
-        self.revision=(revision.decode() if revision is not None else '0') + ':' + os.environ.get('RAHBAR_RETRIEVAL_REV', 'quantity1')
+        pipeline = (settings.collection, settings.embed_model, settings.embed_model_version,
+                    settings.llm_provider, settings.llm_model, settings.llm_seed, settings.temperature,
+                    settings.top_k, settings.relevance_floor, bool(settings.trace_dir),
+                    os.environ.get('RAHBAR_RETRIEVAL_REV', 'quantity1'))
+        signature = hashlib.sha256(repr(pipeline).encode()).hexdigest()[:16]
+        self.revision=(revision.decode() if revision is not None else '0') + ':' + signature
         self.vec: list[float] | None=None
 
     def close(self): self.conn.close()

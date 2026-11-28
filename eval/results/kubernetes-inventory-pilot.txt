@@ -1,0 +1,69 @@
+NAME                                 READY   STATUS      RESTARTS   AGE
+pod/api-69fb9855cf-2ws7r             1/1     Running     0          12m
+pod/api-69fb9855cf-r9n8s             1/1     Running     0          18m
+pod/api-69fb9855cf-s9l64             1/1     Running     0          12m
+pod/api-candidate-7bfc799d4b-h87tx   1/1     Running     0          4m37s
+pod/chroma-0                         1/1     Running     0          7s
+pod/corpus-loader                    1/1     Running     0          18m
+pod/gate-fixture-fail-ww4vx          0/1     Error       0          8m33s
+pod/gate-fixture-pass-tcsjn          0/1     Completed   0          8m37s
+pod/ingest-a-verified-repeat-lvw2f   0/1     Completed   0          7m13s
+pod/ingest-b-preview-sfg47           0/1     Completed   0          5m40s
+pod/proof-after-z2wlz                0/1     Completed   0          8m47s
+pod/proof-restore-ppvsf              0/1     Completed   0          8m35s
+pod/redis-57fcdbcc88-lcsvt           1/1     Running     0          19m
+pod/snapshot-a-preview-pdq58         0/1     Completed   0          5m50s
+pod/ui-84cfdd8554-kzmpg              1/1     Running     0          19m
+
+NAME                    TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)    AGE
+service/api             ClusterIP   10.98.57.78      <none>        8000/TCP   19m
+service/api-candidate   ClusterIP   10.96.156.123    <none>        8000/TCP   19m
+service/chroma          ClusterIP   10.96.111.139    <none>        8000/TCP   19m
+service/redis           ClusterIP   10.107.189.153   <none>        6379/TCP   19m
+service/ui              ClusterIP   10.103.228.36    <none>        8080/TCP   19m
+
+NAME                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/api             3/3     3            3           19m
+deployment.apps/api-candidate   1/1     1            1           19m
+deployment.apps/redis           1/1     1            1           19m
+deployment.apps/ui              1/1     1            1           19m
+
+NAME                                       DESIRED   CURRENT   READY   AGE
+replicaset.apps/api-54d8cd74c4             0         0         0       19m
+replicaset.apps/api-69fb9855cf             3         3         3       18m
+replicaset.apps/api-76c8c49fd7             0         0         0       12m
+replicaset.apps/api-candidate-588c5c4dfc   0         0         0       4m58s
+replicaset.apps/api-candidate-7bfc799d4b   1         1         1       18m
+replicaset.apps/api-candidate-cffddc477    0         0         0       19m
+replicaset.apps/redis-57fcdbcc88           1         1         1       19m
+replicaset.apps/ui-84cfdd8554              1         1         1       19m
+
+NAME                      READY   AGE
+statefulset.apps/chroma   1/1     19m
+
+NAME                                      REFERENCE        TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/api   Deployment/api   cpu: 1%/70%   3         8         3          19m
+
+NAME                    SCHEDULE    TIMEZONE   SUSPEND   ACTIVE   LAST SCHEDULE   AGE
+cronjob.batch/reindex   0 3 * * 0   <none>     False     0        <none>          19m
+
+NAME                                 STATUS      COMPLETIONS   DURATION   AGE
+job.batch/gate-fixture-fail          Failed      0/1           8m33s      8m33s
+job.batch/gate-fixture-pass          Complete    1/1           4s         8m37s
+job.batch/ingest-a-verified-repeat   Complete    1/1           7s         7m13s
+job.batch/ingest-b-preview           Complete    1/1           7s         5m40s
+job.batch/pilot-batch-a              Suspended   0/1                      12m
+job.batch/proof-after                Complete    1/1           11s        8m47s
+job.batch/proof-restore              Complete    1/1           7s         8m35s
+job.batch/snapshot-a-preview         Complete    1/1           9s         5m50s
+
+NAME                                         STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/chroma-data-chroma-0   Bound    pvc-cdf81953-8bc1-4e40-8ff6-692d45f083d6   2Gi        RWO            standard       <unset>                 19m
+persistentvolumeclaim/corpus-data            Bound    pvc-a779c13e-d358-48e4-aef2-f6d984234625   512Mi      RWO            standard       <unset>                 19m
+persistentvolumeclaim/ragops-artifacts       Bound    pvc-0f5067eb-f936-4aad-b52f-730a3b5a8c33   2Gi        RWO            standard       <unset>                 19m
+persistentvolumeclaim/redis-data             Bound    pvc-a554acb7-83c0-4d6c-a0fb-c341eebea894   1Gi        RWO            standard       <unset>                 19m
+
+NAME                            DATA   AGE
+configmap/kube-root-ca.crt      1      19m
+configmap/rahbar-config         24     19m
+configmap/rahbar-release-gate   1      19m

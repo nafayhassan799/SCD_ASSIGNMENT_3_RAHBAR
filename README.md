@@ -1,10 +1,128 @@
-# RAHBAR — grounded university-policy RAG on Kubernetes
+# RAHBAR Assignment 3 — RAGOps on Kubernetes
 
-[![CI](https://github.com/izumi622/SCD_ASSIGNMENT_2_RAHBAR/actions/workflows/ci.yml/badge.svg)](https://github.com/izumi622/SCD_ASSIGNMENT_2_RAHBAR/actions/workflows/ci.yml)
+[![CI](https://github.com/nafayhassan799/SCD_ASSIGNMENT_3_RAHBAR/actions/workflows/ci.yml/badge.svg)](https://github.com/nafayhassan799/SCD_ASSIGNMENT_3_RAHBAR/actions/workflows/ci.yml)
+
+The recorded Kubernetes runs and traces are available in [evaluation results](eval/results/) and
+[traces](traces/). These include pilot and fixture evidence. Final answer and release scores depend on
+the group-authored and hand-reviewed golden questions and the answer faithfulness reviews.
+The [report draft](docs/ASSIGNMENT_3_REPORT_DRAFT.md) summarizes the observed results.
 
 RAHBAR is a question-answering service for the publicly available FAST-NUCES corpus. The Python **indexer** extracts/OCRs official PDF documents and HTML pages, chunks the text by document structure, embeds it with a pinned model, and writes versioned evidence to ChromaDB. The **API** retrieves evidence, uses Ollama/Qwen2.5 to answer under a structured schema, checks citation metadata and numeric evidence, and abstains when support is missing. **Redis** caches suitable grounded responses. **nginx** serves the chat UI through Ingress.
 
 **Observed local result, 8 November 2026:** nine university documents were indexed into **597 chunks**; the student's live `extract1` application returned a healthy `/readyz`. The final evaluation on the student's machine reported **15/15 automated answer checks, recall@3 = 1.0, recall@5 = 1.0, citation metadata validity = 1.0, abstention correctness = 1.0, and 0 errors**. This was partly a warm-cache test; the grading report should distinguish retrieved-evidence checks from an independent manual factuality assessment. Commit the **newest** `eval/results.json` and `eval/baseline.json` from your own machine (an older ZIP may contain older results).
+
+## Assignment 3 · Part B offline evaluation
+
+The Assignment 3 suite is separate from the Assignment 2 evaluator used by the inherited CI workflow.
+Run these commands from the repository root with Python 3.12 or newer. See the
+[Assignment 3 Kubernetes runbook](k8s/README.md) for cluster commands from a clean checkout.
+
+```text
+python -m pip install httpx==0.28.1 PyYAML
+python -m eval.run_ragops_eval --validate-golden --pilot
+```
+
+`eval/golden.jsonl` starts with 25 synthetic questions, including 20 answerable, five unanswerable
+and nine hard cases. Pages are 1-based PDF viewer pages. Replace at least eight entries with
+questions your group wrote, set their `origin` to `human`, and record the writer in `authored_by`.
+Keep the required question mix and verify each answerable question's source and page.
+Review at least eight of the remaining synthetic questions and record the group reviewer in
+`reviewed_by`. Run `python -m eval.run_ragops_eval --validate-golden` to check the submission mix.
+
+On the internal evaluation Deployment, set `RAGOPS_EVALUATION=1` and `LLM_SEED=4032` before startup.
+Use the Ollama provider and an indexed corpus. The evaluation routes use the same answer and retrieval
+services, bypass the semantic cache, and make evidence available for review. Access the evaluation
+API over the internal Service or through port forwarding. Use the same Ollama instance as the API.
+
+```text
+python -m eval.run_ragops_eval --api http://127.0.0.1:8000 --ollama http://127.0.0.1:11434
+```
+
+One invocation runs the suite twice and writes a timestamped JSON result under `eval/results/`.
+A seeded, single-character typo per answerable question provides a retrieval-only noise test.
+Retrieval scores are macro-averaged by answerable question. A relevant document-page pair earns
+ranked gain once, even if several chunks match it. Embedding time includes the Ollama HTTP
+round trip and batching for a sample of up to 16 distinct retrieved chunks. Latency percentiles
+measure the uncached end-to-end HTTP response. The result includes the per-metric differences between
+the two runs. Timing can vary with model warm-up, host load, and network overhead.
+
+Faithfulness uses human review. In the result's `faithfulness_review_items`, check whether every claim
+in each answer is supported by the supplied passages. Save an object keyed by the displayed hashes,
+with `supported` (boolean), `reviewer`, and `reason` for each item. Apply the labels to the saved run:
+
+```text
+python -m eval.run_ragops_eval --review-result eval/results/<run>.json --reviews eval/results/<labels>.json
+```
+
+The score stays pending until all answers carrying claims are reviewed. Identical answers and evidence
+across the two runs share a label. Run with `--pilot` while the questions are still a draft. Pilot files
+are marked in the filename and JSON so they can be identified before reporting results.
+
+## Assignment 3 · Part C top-k release experiment
+
+Use the existing `TOP_K=5` as the baseline, `TOP_K=6` as the release candidate and `TOP_K=1` as
+the deliberately restrictive candidate. These are experiment settings. The gate decides the outcome
+from measured results.
+
+Prepare the baseline and a separate candidate collection with the same corpus snapshot, chunking
+settings and embedding model. Use the same API image, host, Ollama configuration and gold set. Run
+the candidate on an internal Deployment and Service. Evaluate its two top-k settings in separate runs,
+waiting for the target Deployment to finish rolling between them. Evaluate each target with the same
+`--corpus-manifest` file verified against the indexed input so the gate can record its SHA-256.
+
+```text
+python -m eval.run_ragops_eval --api http://127.0.0.1:8000 --ollama http://127.0.0.1:11434 --corpus-manifest corpus/MANIFEST.md
+```
+
+Evaluate the baseline and both candidates with the Part B command, switching the API URL or
+port-forward to the appropriate Service each time. Pass `--timing-from <baseline result>` for both
+candidates so all runs time the same embedding inputs. Finish human faithfulness scoring for each
+result using the Part B review command. Use those scored result paths below.
+
+```text
+python -m eval.release_gate --baseline eval/results/<baseline>.json --candidate eval/results/<top-k-1>.json
+python -m eval.release_gate --baseline eval/results/<baseline>.json --candidate eval/results/<top-k-6>.json
+```
+
+The gate writes a timestamped decision to `eval/results/`, with baseline, candidate and delta metrics
+for embedding, retrieval and answers in each seeded run. Exit 0 means release, 1 means reject,
+and 2 means the experiment inputs could not be compared. Both candidate runs must pass.
+
+The initial settings allow a two-percentage-point recall@5 loss and a 25% increase over the
+corresponding baseline p95 to limit the cost of the extra passage. The faithfulness floor is 90% on
+fully reviewed claim-bearing answers, and the citation validity floor is 95%, carried over from
+Assignment 2. Correct abstention and answerable response rates must stay at least as high as the
+baseline. Any pipeline error fails the gate. Use the measured baseline to review these thresholds
+before recording the release decision.
+
+The same JSON supplies a standalone ConfigMap for the evaluation Job. Apply it in the RAHBAR
+namespace. Mount its `release_thresholds.json` key as a file and pass its path with `--thresholds`.
+Edit the ConfigMap and rerun the gate against the same saved results to show the effect of a
+threshold change. Part F handles candidate promotion and rollback after the evaluation.
+
+```text
+kubectl apply -k k8s/release-gate -n rahbar
+```
+
+## Assignment 3 · Parts A, D, E and F
+
+- **A · Verify and update.** `python corpus/make_batch_b.py --out corpus/staging/batch-b` makes the
+  ten planted fixtures alongside a copy of Batch A. The [Kubernetes runbook](k8s/README.md)
+  gives the ingestion, repeat, deletion and archive restoration commands.
+- **D · Trace and monitor.** `python scripts/trace_report.py --traces traces --id <trace-id>`
+  reconstructs the provider messages. `python scripts/trace_report.py --traces traces --minutes 60`
+  summarizes the time window. Trace stdout and the persistent directory capture the same records.
+- **E · Measure coverage and drift.** Run `python -m eval.coverage --ollama http://127.0.0.1:11434`
+  to report the nearest golden question for each of 40 simulated queries before and after adding
+  six held-out questions. The 0.64 cosine floor is calibrated on the baseline simulated queries:
+  it is the lowest of the tested settings to allow at most one match among the 12 held-out queries.
+  The coverage target is 85%, following the assignment example. Re-run the same Part B set after
+  Batch B and compare with
+  `python -m eval.compare_drift --before <scored-a.json> --after <scored-a-plus-b.json>`.
+  Evaluate the expanded golden set separately to track the effect of changing test coverage.
+- **F · Deploy and release.** `kubectl apply -k k8s/ragops` provisions the resources.
+  `kubectl apply -f k8s/eval-job.yaml` starts the default evaluation Job after corpus staging.
+  The [Kubernetes runbook](k8s/README.md) includes the gate and rollout sequence.
 
 ## Architecture
 

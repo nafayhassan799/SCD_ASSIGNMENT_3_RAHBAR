@@ -1,10 +1,12 @@
 """Retrieve real passages from Chroma with the indexer's pinned embedding model."""
 from __future__ import annotations
 import re
+import time
 from typing import Any
 import httpx
 from ..config import Settings
 from ..schemas import Passage
+from ..trace import duration, event
 
 _OLD_VERSION = re.compile(r'\b(?:2023|2022|2021|2020|2019|old(?:er)?|historical|previous|superseded|earlier)\b', re.I)
 
@@ -71,7 +73,9 @@ class ChromaRetriever:
 
     def retrieve(self, question: str, k: int) -> list[Passage]:
         collection=self._collection()
+        started = time.perf_counter()
         vector=self._embed(question)
+        duration("query_embedding", started)
         expected=int((collection.metadata or {}).get('dimension',0))
         if expected and expected != len(vector):
             raise RuntimeError(f'embedding dimension mismatch: index={expected}, query={len(vector)}')
@@ -83,9 +87,14 @@ class ChromaRetriever:
         candidate_count = max(1, k, 30)
         if callable(getattr(collection, 'count', None)):
             candidate_count = min(candidate_count, max(1, collection.count()))
+        where = None if historic else {"superseded": False}
+        event("filters", {"chroma": where, "candidate_count": candidate_count,
+                          "top_k": k, "relevance_floor": self.settings.relevance_floor})
+        started = time.perf_counter()
         result=collection.query(query_embeddings=[vector],n_results=candidate_count,
-                  where=None if historic else {'superseded':False},
+                  where=where,
                   include=['documents','metadatas','distances'])
+        duration("vector_search", started)
         ids=result['ids'][0] or []
         documents=(result.get('documents') or [[]])[0]
         metadatas=(result.get('metadatas') or [[]])[0]
@@ -97,11 +106,15 @@ class ChromaRetriever:
                         source=str(meta.get('source','unknown')),
                         section=str(meta.get('section','Unheaded')),
                         page=int(meta['page']) if meta.get('page') is not None else None,
-                        score=1-float(distance)))
+                        score=1-float(distance), doc_id=meta.get("doc_id") or meta.get("source"),
+                        doc_version=meta.get("doc_version")))
         # Generic lexical reranking, not special-cased to evaluation questions.
         # A 25% lexical signal improves explicit policy/section queries without
         # converting uncorrelated keyword hits into high semantic scores.
+        started = time.perf_counter()
+        event("retrieval_order", [p.chunk_id for p in passages])
         passages.sort(key=lambda p: (0.75 * p.score +
                                      0.25 * _lexical_coverage(question, p.text)),
                       reverse=True)
+        duration("rerank", started)
         return passages[:k]

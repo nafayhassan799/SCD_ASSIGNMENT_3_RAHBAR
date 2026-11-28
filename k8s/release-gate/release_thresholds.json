@@ -1,0 +1,8 @@
+{
+  "max_recall_at_5_drop": 0.02,
+  "min_faithfulness": 0.90,
+  "max_p95_latency_multiplier": 1.25,
+  "max_abstention_correctness_drop": 0.0,
+  "max_answerable_response_rate_drop": 0.0,
+  "min_citation_validity": 0.95
+}

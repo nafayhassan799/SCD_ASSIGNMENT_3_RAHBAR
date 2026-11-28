@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-11-26T09:16:07.265903+00:00",
+  "collection": "rahbar-proof",
+  "restored": "",
+  "documents": [
+    {
+      "file": "rules-old.md",
+      "logical_id": "rules",
+      "doc_id": "rules-old.md",
+      "source": "fixture:/rules-old.md",
+      "title": "rules-old.md",
+      "version": "2026-06",
+      "declared_superseded": false,
+      "sha256": "74b85edb08dcc5f661dc3b61b4d8e2dc0c8d0d0277c582fd710801bcd0e51e8f",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "desk.md",
+      "logical_id": "desk",
+      "doc_id": "desk.md",
+      "source": "fixture:/desk.md",
+      "title": "desk.md",
+      "version": "2026-06",
+      "declared_superseded": false,
+      "sha256": "bd9b54e2b64402f862d36639e376d7d3fd9e3b37868825872acb8e7a7c88c710",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "seeds.md",
+      "logical_id": "garden",
+      "doc_id": "seeds.md",
+      "source": "fixture:/seeds.md",
+      "title": "seeds.md",
+      "version": "2026-06",
+      "declared_superseded": false,
+      "sha256": "b432409ff1d45431107dae74d72e057b480a1b9550bc0615f0855512b7e3337b",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    }
+  ],
+  "status": "complete",
+  "chunks_embedded": 3,
+  "chunks_removed": 0,
+  "counts_by_document_id": {
+    "desk.md": 1,
+    "rules-old.md": 1,
+    "seeds.md": 1
+  }
+}

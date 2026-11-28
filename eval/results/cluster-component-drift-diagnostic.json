@@ -1,0 +1,4248 @@
+{
+  "recorded_at": "2026-11-26T09:24:30.349598+00:00",
+  "scope": "module-and-retrieval diagnostic on the local Kubernetes collections",
+  "seed": 4032,
+  "top_k": 5,
+  "metrics": {
+    "rahbar": {
+      "embedding": {
+        "paraphrase_mean_cosine": 0.753809707263534,
+        "unrelated_mean_cosine": 0.4051308182751647,
+        "cosine_gap": 0.34867888898836935,
+        "embedding_ms_per_chunk": 438.1280124998739,
+        "repeat_max_absolute_difference": 0.0
+      },
+      "timed_chunk_ids": [
+        "0066dcddd2721318cc056925",
+        "0a0d11ae6f7f8df1305e8173",
+        "1c140bfb786e314121afc900",
+        "282c287c965b4dc5c7ab5e73",
+        "2f0d8c8a976fd7d712cd3e25",
+        "3970b75f8298b30c75f502dc",
+        "3a1b16c4e12dffa9098e2794",
+        "42189980cac51ca2ee2884f5",
+        "449b96da63019ca4974e4a98",
+        "4805e0f6123b47bea894f22d",
+        "52a104edb9778ce4f27b3810",
+        "52d6acbb93e1a3cf7e0f29a0",
+        "559dc64c1f6270b4e5fe68f9",
+        "5602d58f78a9cbb977cf875c",
+        "59992c945e116f86d3d13eea",
+        "61b5f71fe7f3717367370ae1"
+      ],
+      "retrieval": {
+        "clean": {
+          "recall_at_3": 0.85,
+          "recall_at_5": 0.9,
+          "mrr": 0.7625,
+          "ndcg_at_5": 0.7977197786179612
+        },
+        "noisy": {
+          "recall_at_3": 0.8,
+          "recall_at_5": 0.85,
+          "mrr": 0.7291666666666666,
+          "ndcg_at_5": 0.7596268032608154
+        }
+      }
+    },
+    "rahbar-b-preview": {
+      "embedding": {
+        "paraphrase_mean_cosine": 0.753809707263534,
+        "unrelated_mean_cosine": 0.4051308182751647,
+        "cosine_gap": 0.34867888898836935,
+        "embedding_ms_per_chunk": 451.60541874975024,
+        "repeat_max_absolute_difference": 0.0
+      },
+      "timed_chunk_ids": [
+        "0066dcddd2721318cc056925",
+        "0a0d11ae6f7f8df1305e8173",
+        "1c140bfb786e314121afc900",
+        "282c287c965b4dc5c7ab5e73",
+        "2f0d8c8a976fd7d712cd3e25",
+        "3970b75f8298b30c75f502dc",
+        "3a1b16c4e12dffa9098e2794",
+        "42189980cac51ca2ee2884f5",
+        "449b96da63019ca4974e4a98",
+        "4805e0f6123b47bea894f22d",
+        "52a104edb9778ce4f27b3810",
+        "52d6acbb93e1a3cf7e0f29a0",
+        "559dc64c1f6270b4e5fe68f9",
+        "5602d58f78a9cbb977cf875c",
+        "59992c945e116f86d3d13eea",
+        "61b5f71fe7f3717367370ae1"
+      ],
+      "retrieval": {
+        "clean": {
+          "recall_at_3": 0.15,
+          "recall_at_5": 0.15,
+          "mrr": 0.125,
+          "ndcg_at_5": 0.13154648767857288
+        },
+        "noisy": {
+          "recall_at_3": 0.1,
+          "recall_at_5": 0.1,
+          "mrr": 0.1,
+          "ndcg_at_5": 0.1
+        }
+      }
+    }
+  },
+  "delta": {
+    "embedding": {
+      "paraphrase_mean_cosine": 0.0,
+      "unrelated_mean_cosine": 0.0,
+      "cosine_gap": 0.0,
+      "embedding_ms_per_chunk": 13.477406249876367,
+      "repeat_max_absolute_difference": 0.0
+    },
+    "timed_chunk_ids": null,
+    "retrieval": {
+      "clean": {
+        "recall_at_3": -0.7,
+        "recall_at_5": -0.75,
+        "mrr": -0.6375,
+        "ndcg_at_5": -0.6661732909393883
+      },
+      "noisy": {
+        "recall_at_3": -0.7000000000000001,
+        "recall_at_5": -0.75,
+        "mrr": -0.6291666666666667,
+        "ndcg_at_5": -0.6596268032608155
+      }
+    }
+  },
+  "questions": {
+    "rahbar": [
+      {
+        "id": "a3-01",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 9
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.65443027,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.6362874000000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.61237884,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "4805e0f6123b47bea894f22d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 20,
+            "score": 0.63266695,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6084897499999999,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.6539824599999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.6354942299999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.6251711200000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "4805e0f6123b47bea894f22d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 20,
+            "score": 0.64005578,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6238718,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-02",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.71948946,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.7127809,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.6891396599999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "c0519c05c6553634079e8452",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "6. Rules for Summer Semester",
+            "page": 28,
+            "score": 0.63617134,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.62567914,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.7323808700000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.7294203,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.69487214,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "c0519c05c6553634079e8452",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "6. Rules for Summer Semester",
+            "page": 28,
+            "score": 0.6514085000000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.64106345,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-03",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.7080253400000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "aec7ae3fa0b2a89a32ef47b6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 30,
+            "score": 0.71605515,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f6419dc7c7036fca7b9be51c",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 28,
+            "score": 0.74464405,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.6615218,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.64493668,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "f6419dc7c7036fca7b9be51c",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 28,
+            "score": 0.69217962,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.62850332,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "aec7ae3fa0b2a89a32ef47b6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 30,
+            "score": 0.6292399799999999,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.5794305799999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "d3abac1c6cf26da83f995ca6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "4. Religious events with flexible",
+            "page": 47,
+            "score": 0.6007709999999999,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-04",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.75498033,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6856743000000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9548eedbc3f52093be26fbc5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.7328655,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6589341200000001,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "a6a9a1fd1b0d3c44a115f46b",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 26,
+            "score": 0.7243178,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.7564799799999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6930822,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9548eedbc3f52093be26fbc5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.7418671800000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "a6a9a1fd1b0d3c44a115f46b",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 26,
+            "score": 0.73117888,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.66196257,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-05",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.7339743400000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "65f5b447f525c6baf7ec1028",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "7. Awards and the Honor System",
+            "page": 30,
+            "score": 0.712969,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "0a0d11ae6f7f8df1305e8173",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "2. Grading and GPA Calculations",
+            "page": 11,
+            "score": 0.69747776,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "59992c945e116f86d3d13eea",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "7. Grade Point Average",
+            "page": 1,
+            "score": 0.68199396,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.6474470999999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.7080518,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "65f5b447f525c6baf7ec1028",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "7. Awards and the Honor System",
+            "page": 30,
+            "score": 0.7179542800000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "0a0d11ae6f7f8df1305e8173",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "2. Grading and GPA Calculations",
+            "page": 11,
+            "score": 0.6831277,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.63665968,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "59992c945e116f86d3d13eea",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "7. Grade Point Average",
+            "page": 1,
+            "score": 0.6574133600000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-06",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.6912639,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.68220568,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f7b718e3883442de360ad5af",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 17,
+            "score": 0.6516375999999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.66387814,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "fbd490e37f02e059f5bdf378",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "3. Admission Policy",
+            "page": 14,
+            "score": 0.63245207,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.66772705,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.65068042,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f7b718e3883442de360ad5af",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 17,
+            "score": 0.6369384499999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.64934623,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "8a36ee98e57af992013a0195",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 21,
+            "score": 0.6483232400000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-07",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 9
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7578169100000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3970b75f8298b30c75f502dc",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.75349921,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "c0519c05c6553634079e8452",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "6. Rules for Summer Semester",
+            "page": 28,
+            "score": 0.7470988000000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "69f05b3eaaaf06938497a3f5",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Registration",
+            "page": 19,
+            "score": 0.70652735,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "63db1258931c5b5cd6bfa0b5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "19. Rules for Summer Semester | \u00b7 Iddat",
+            "page": 3,
+            "score": 0.74894792,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7185816199999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3970b75f8298b30c75f502dc",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.71169794,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "c0519c05c6553634079e8452",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "6. Rules for Summer Semester",
+            "page": 28,
+            "score": 0.70520312,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "69f05b3eaaaf06938497a3f5",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Registration",
+            "page": 19,
+            "score": 0.68756896,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "63db1258931c5b5cd6bfa0b5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "19. Rules for Summer Semester | \u00b7 Iddat",
+            "page": 3,
+            "score": 0.71098304,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-08",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 19
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "69f05b3eaaaf06938497a3f5",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Registration",
+            "page": 19,
+            "score": 0.77740705,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.6520722999999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "449b96da63019ca4974e4a98",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Registration | 13",
+            "page": 5,
+            "score": 0.7083082199999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.6806397399999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8a36ee98e57af992013a0195",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 21,
+            "score": 0.6798401000000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "69f05b3eaaaf06938497a3f5",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Registration",
+            "page": 19,
+            "score": 0.77755368,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.65521932,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "449b96da63019ca4974e4a98",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Registration | 13",
+            "page": 5,
+            "score": 0.7114631,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8a36ee98e57af992013a0195",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 21,
+            "score": 0.6789071,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.67518747,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-09",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 19
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "69f05b3eaaaf06938497a3f5",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Registration",
+            "page": 19,
+            "score": 0.67702997,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.75113606,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "c0519c05c6553634079e8452",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "6. Rules for Summer Semester",
+            "page": 28,
+            "score": 0.74086893,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "7fbc590666b5f1a407dc9185",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "1. Introduction",
+            "page": 7,
+            "score": 0.6643548,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "69060d575e67cd1823ad1613",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 32,
+            "score": 0.67775846,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "69f05b3eaaaf06938497a3f5",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Registration",
+            "page": 19,
+            "score": 0.6716941599999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.7200348400000001,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "7fbc590666b5f1a407dc9185",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "1. Introduction",
+            "page": 7,
+            "score": 0.67075372,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "4805e0f6123b47bea894f22d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 20,
+            "score": 0.6535579,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "69060d575e67cd1823ad1613",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 32,
+            "score": 0.66719043,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-10",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 22
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "fac49b39f670d13fd40693ea",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "2 semesters along with prescribed \u2018Semester Freeze\u2019 charges.",
+            "page": 22,
+            "score": 0.79547083,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "ab1c1b1a9b135bf347b2af5c",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 22,
+            "score": 0.8138903399999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f7b718e3883442de360ad5af",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 17,
+            "score": 0.73900104,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.74997872,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "768129aae680c3b1b15c5a78",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "25. Closure of Admission",
+            "page": 4,
+            "score": 0.70108634,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "fac49b39f670d13fd40693ea",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "2 semesters along with prescribed \u2018Semester Freeze\u2019 charges.",
+            "page": 22,
+            "score": 0.72510087,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "ab1c1b1a9b135bf347b2af5c",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 22,
+            "score": 0.7685312,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f7b718e3883442de360ad5af",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 17,
+            "score": 0.7167290399999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "768129aae680c3b1b15c5a78",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "25. Closure of Admission",
+            "page": 4,
+            "score": 0.70919192,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "84c5d5eb060901f3dc5f0eb1",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 18,
+            "score": 0.73385674,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-11",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 22
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.6549213,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "fac49b39f670d13fd40693ea",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "2 semesters along with prescribed \u2018Semester Freeze\u2019 charges.",
+            "page": 22,
+            "score": 0.6535564700000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "df8a2321c2e74e8db0d41aff",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 23,
+            "score": 0.6843543599999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8a36ee98e57af992013a0195",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 21,
+            "score": 0.6461451,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.60657805,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "8a36ee98e57af992013a0195",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 21,
+            "score": 0.5922742999999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "df8a2321c2e74e8db0d41aff",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 23,
+            "score": 0.62174565,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "fac49b39f670d13fd40693ea",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "2 semesters along with prescribed \u2018Semester Freeze\u2019 charges.",
+            "page": 22,
+            "score": 0.58581257,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f51509fed36555d755208cba",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "24. Restoration of Suspended | 29. Readmission of Current Student",
+            "page": 4,
+            "score": 0.6046468,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "49f655befc6a36bc41f0a593",
+            "source": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.56507993,
+            "doc_id": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+            "doc_version": "2022-05"
+          }
+        ]
+      },
+      {
+        "id": "a3-12",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 23
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "df8a2321c2e74e8db0d41aff",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 23,
+            "score": 0.6833158699999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3970b75f8298b30c75f502dc",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.6189466699999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f7b718e3883442de360ad5af",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 17,
+            "score": 0.57766557,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "fac49b39f670d13fd40693ea",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "2 semesters along with prescribed \u2018Semester Freeze\u2019 charges.",
+            "page": 22,
+            "score": 0.5743395,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.568022,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "df8a2321c2e74e8db0d41aff",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 23,
+            "score": 0.58388722,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "68c90dabe4bfdf7df859a4f0",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Religious events with flexible",
+            "page": 38,
+            "score": 0.6159672700000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "1052cada4bfcb82b163b6df8",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 3,
+            "score": 0.584939,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.58711958,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.5852938999999999,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-13",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 23
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "df8a2321c2e74e8db0d41aff",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 23,
+            "score": 0.80566722,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3970b75f8298b30c75f502dc",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.78510803,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "fac49b39f670d13fd40693ea",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "2 semesters along with prescribed \u2018Semester Freeze\u2019 charges.",
+            "page": 22,
+            "score": 0.7367909,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f7b718e3883442de360ad5af",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 17,
+            "score": 0.7079997,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3a1b16c4e12dffa9098e2794",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 18,
+            "score": 0.6997711,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "df8a2321c2e74e8db0d41aff",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 23,
+            "score": 0.71758902,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3970b75f8298b30c75f502dc",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.73954862,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3a1b16c4e12dffa9098e2794",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 18,
+            "score": 0.7339787,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.71604073,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3c904fcf9de6ae7c6919e055",
+            "source": "annual-report-2019-20.pdf",
+            "section": "2. Study Loan",
+            "page": 31,
+            "score": 0.7090991,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          }
+        ]
+      },
+      {
+        "id": "a3-14",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 25
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "559dc64c1f6270b4e5fe68f9",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 25,
+            "score": 0.7586425,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.71756887,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.68081272,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.64257336,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "282c287c965b4dc5c7ab5e73",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "5. Academic Assessment",
+            "page": 24,
+            "score": 0.66933155,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "559dc64c1f6270b4e5fe68f9",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 25,
+            "score": 0.75527883,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.68971783,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.71522278,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "282c287c965b4dc5c7ab5e73",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "5. Academic Assessment",
+            "page": 24,
+            "score": 0.669644,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.64221472,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-15",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 25
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "559dc64c1f6270b4e5fe68f9",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 25,
+            "score": 0.84441817,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8f70984a51a7de5b794a0c66",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "17. Repeating a Course | any of the above four | 20. Transfer of Students between",
+            "page": 3,
+            "score": 0.7564097,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.71286094,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "52a104edb9778ce4f27b3810",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 13,
+            "score": 0.6894734,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "0a0d11ae6f7f8df1305e8173",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "2. Grading and GPA Calculations",
+            "page": 11,
+            "score": 0.6470544300000001,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "559dc64c1f6270b4e5fe68f9",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 25,
+            "score": 0.75658393,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8f70984a51a7de5b794a0c66",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "17. Repeating a Course | any of the above four | 20. Transfer of Students between",
+            "page": 3,
+            "score": 0.65406835,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6375036199999999,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "52a104edb9778ce4f27b3810",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 13,
+            "score": 0.6135785,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.604285,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-16",
+        "relevant": [
+          {
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "page": 1
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "9548eedbc3f52093be26fbc5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.66848844,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "68c90dabe4bfdf7df859a4f0",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Religious events with flexible",
+            "page": 38,
+            "score": 0.6494503,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "2f0d8c8a976fd7d712cd3e25",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "9. Policy on Retake Examination",
+            "page": 37,
+            "score": 0.63342232,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "7fbc590666b5f1a407dc9185",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "1. Introduction",
+            "page": 7,
+            "score": 0.632437,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "42189980cac51ca2ee2884f5",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6319728499999999,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "9548eedbc3f52093be26fbc5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.66865098,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "68c90dabe4bfdf7df859a4f0",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "4. Religious events with flexible",
+            "page": 38,
+            "score": 0.65574384,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "7fbc590666b5f1a407dc9185",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "1. Introduction",
+            "page": 7,
+            "score": 0.63883305,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "2f0d8c8a976fd7d712cd3e25",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "9. Policy on Retake Examination",
+            "page": 37,
+            "score": 0.62835544,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3109b9617512f31593c65a59",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 46,
+            "score": 0.6232873800000001,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-17",
+        "relevant": [
+          {
+            "source": "student-handbook-jun-2026.pdf",
+            "page": 31
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "c4f781f9970ab74733f254a5",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 31,
+            "score": 0.68158668,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8383101848f3c31e9f9c833a",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 32,
+            "score": 0.59716368,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "eec742d165492d0cc762e749",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 38,
+            "score": 0.59287798,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8f61664b5409fefa868fd396",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 37,
+            "score": 0.59061193,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "1c140bfb786e314121afc900",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "13. Students are advised to switch off mobiles in classrooms,",
+            "page": 11,
+            "score": 0.60228574,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "c4f781f9970ab74733f254a5",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 31,
+            "score": 0.6993268699999999,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8383101848f3c31e9f9c833a",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 32,
+            "score": 0.61556917,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8f61664b5409fefa868fd396",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 37,
+            "score": 0.6092621,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "eec742d165492d0cc762e749",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 38,
+            "score": 0.6057483,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b4e1395cb64e0a7f2ea17e94",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 33,
+            "score": 0.54254115,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-18",
+        "relevant": [
+          {
+            "source": "student-handbook-jun-2026.pdf",
+            "page": 13
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "f3155f482cee9697f0c2021e",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 53,
+            "score": 0.76087785,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "5602d58f78a9cbb977cf875c",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 52,
+            "score": 0.73055923,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "97a3c750b2681d67b0ed3bdb",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 51,
+            "score": 0.73746192,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b8ebf8706fe02a30c06db704",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 45,
+            "score": 0.7312554,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "61b5f71fe7f3717367370ae1",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 59,
+            "score": 0.7311976,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "f3155f482cee9697f0c2021e",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 53,
+            "score": 0.7580232,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b8ebf8706fe02a30c06db704",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 45,
+            "score": 0.7279093999999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "380b7220c4aa860bb4e49ab6",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 46,
+            "score": 0.7254198199999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "5602d58f78a9cbb977cf875c",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 52,
+            "score": 0.70985186,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "97a3c750b2681d67b0ed3bdb",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 51,
+            "score": 0.73284316,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-19",
+        "relevant": [
+          {
+            "source": "annual-report-2023-24.pdf",
+            "page": 65
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "cff70ffb65e08c2e59b9eab6",
+            "source": "annual-report-2019-20.pdf",
+            "section": "Unheaded section",
+            "page": 26,
+            "score": 0.70656586,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          },
+          {
+            "chunk_id": "b3e6b4e53604c9754afbfcfd",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 65,
+            "score": 0.6876359599999999,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "74fa412fb03a8c3039d21edc",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7174744,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "8ad5eeccb88dadf64f3fc918",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 66,
+            "score": 0.6686589000000001,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "ff6d20bc48382b26e46f00bb",
+            "source": "annual-report-2019-20.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7160995,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "cff70ffb65e08c2e59b9eab6",
+            "source": "annual-report-2019-20.pdf",
+            "section": "Unheaded section",
+            "page": 26,
+            "score": 0.6812235,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          },
+          {
+            "chunk_id": "74fa412fb03a8c3039d21edc",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7282731,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "ff6d20bc48382b26e46f00bb",
+            "source": "annual-report-2019-20.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7269246,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          },
+          {
+            "chunk_id": "c42c01de100abfdbd565df9b",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 7,
+            "score": 0.6981012799999999,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "8ad5eeccb88dadf64f3fc918",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 66,
+            "score": 0.6741475,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          }
+        ]
+      },
+      {
+        "id": "a3-20",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          },
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 24
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "282c287c965b4dc5c7ab5e73",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "5. Academic Assessment",
+            "page": 24,
+            "score": 0.77529305,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.76122439,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "559dc64c1f6270b4e5fe68f9",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 25,
+            "score": 0.75747418,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7281337999999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f7b718e3883442de360ad5af",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 17,
+            "score": 0.71181923,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "282c287c965b4dc5c7ab5e73",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "5. Academic Assessment",
+            "page": 24,
+            "score": 0.7754605999999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "0066dcddd2721318cc056925",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 10,
+            "score": 0.76157737,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "559dc64c1f6270b4e5fe68f9",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 25,
+            "score": 0.74852222,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "6cec66ce829e146c26ade12d",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.73686683,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f7b718e3883442de360ad5af",
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 17,
+            "score": 0.7005686799999999,
+            "doc_id": "academic-rules-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      }
+    ],
+    "rahbar-b-preview": [
+      {
+        "id": "a3-01",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 9
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.65443027,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.6362874000000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.61237884,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6084897499999999,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "dd4afde35cc51ec294ac9452",
+            "source": "batch-b-academic-rules-proposal.md",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.673195,
+            "doc_id": "batch-b-academic-rules-proposal.md",
+            "doc_version": "2026-11"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.6539824599999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.6354942299999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.6251711200000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6238718,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "dd4afde35cc51ec294ac9452",
+            "source": "batch-b-academic-rules-proposal.md",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6773435,
+            "doc_id": "batch-b-academic-rules-proposal.md",
+            "doc_version": "2026-11"
+          }
+        ]
+      },
+      {
+        "id": "a3-02",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.71948946,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.62567914,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "eec742d165492d0cc762e749",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 38,
+            "score": 0.65537572,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.64770806,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8f61664b5409fefa868fd396",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 37,
+            "score": 0.64254916,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.7323808700000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.64106345,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "eec742d165492d0cc762e749",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 38,
+            "score": 0.66344476,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8f61664b5409fefa868fd396",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 37,
+            "score": 0.6556455,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.6531714200000001,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-03",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.7080253400000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "aec7ae3fa0b2a89a32ef47b6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 30,
+            "score": 0.71605515,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f6419dc7c7036fca7b9be51c",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 28,
+            "score": 0.74464405,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.64493668,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.60473937,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "f6419dc7c7036fca7b9be51c",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 28,
+            "score": 0.69217962,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.62850332,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "aec7ae3fa0b2a89a32ef47b6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 30,
+            "score": 0.6292399799999999,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "d3abac1c6cf26da83f995ca6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "4. Religious events with flexible",
+            "page": 47,
+            "score": 0.6007709999999999,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "68d37a3a7fc326f26e0a382f",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.5959744499999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-04",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6856743000000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9548eedbc3f52093be26fbc5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.7328655,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6589341200000001,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "aec7ae3fa0b2a89a32ef47b6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 30,
+            "score": 0.6867106000000001,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.67593497,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6930822,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9548eedbc3f52093be26fbc5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.7418671800000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.66196257,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "aec7ae3fa0b2a89a32ef47b6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 30,
+            "score": 0.686323,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.69131005,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-05",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "59992c945e116f86d3d13eea",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "7. Grade Point Average",
+            "page": 1,
+            "score": 0.6819938400000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.6474470999999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6998945999999999,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.64648646,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.66623688,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.63665968,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "59992c945e116f86d3d13eea",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "7. Grade Point Average",
+            "page": 1,
+            "score": 0.6574133600000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.69315332,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "3b6047d56e5197630442155a",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 20,
+            "score": 0.61283094,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9548eedbc3f52093be26fbc5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6787362699999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-06",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.6912639,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.66387814,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "3a1b16c4e12dffa9098e2794",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 18,
+            "score": 0.6217625,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "debe351dcb114371bd9eeaa8",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 11,
+            "score": 0.6508275299999999,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "768129aae680c3b1b15c5a78",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "25. Closure of Admission",
+            "page": 4,
+            "score": 0.6442542,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.66772705,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.64934623,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "31310d19f195e25f2dfaa25c",
+            "source": "annual-report-2023-24.pdf",
+            "section": "2. Study Loan",
+            "page": 77,
+            "score": 0.61974537,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "3c904fcf9de6ae7c6919e055",
+            "source": "annual-report-2019-20.pdf",
+            "section": "2. Study Loan",
+            "page": 31,
+            "score": 0.61881053,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          },
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.61769104,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-07",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 9
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "63db1258931c5b5cd6bfa0b5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "19. Rules for Summer Semester | \u00b7 Iddat",
+            "page": 3,
+            "score": 0.74894792,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "dd4afde35cc51ec294ac9452",
+            "source": "batch-b-academic-rules-proposal.md",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.76297355,
+            "doc_id": "batch-b-academic-rules-proposal.md",
+            "doc_version": "2026-11"
+          },
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.6842324,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.68090105,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.64353222,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "63db1258931c5b5cd6bfa0b5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "19. Rules for Summer Semester | \u00b7 Iddat",
+            "page": 3,
+            "score": 0.71098304,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "dd4afde35cc51ec294ac9452",
+            "source": "batch-b-academic-rules-proposal.md",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.74037683,
+            "doc_id": "batch-b-academic-rules-proposal.md",
+            "doc_version": "2026-11"
+          },
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.67276406,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.6585633799999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.65245652,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-08",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 19
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.6520722999999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "3a1b16c4e12dffa9098e2794",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 18,
+            "score": 0.65407032,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.65182078,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b929052336394ec0cf42d5bb",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "13. Registration of Students under",
+            "page": 2,
+            "score": 0.65124744,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "dd4afde35cc51ec294ac9452",
+            "source": "batch-b-academic-rules-proposal.md",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6560409700000001,
+            "doc_id": "batch-b-academic-rules-proposal.md",
+            "doc_version": "2026-11"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.65521932,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "b929052336394ec0cf42d5bb",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "13. Registration of Students under",
+            "page": 2,
+            "score": 0.6580793300000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.6471076,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "dd4afde35cc51ec294ac9452",
+            "source": "batch-b-academic-rules-proposal.md",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6610585,
+            "doc_id": "batch-b-academic-rules-proposal.md",
+            "doc_version": "2026-11"
+          },
+          {
+            "chunk_id": "02ddf04bb1c6ecf203cd8a80",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 4,
+            "score": 0.68098438,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-09",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 19
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.75113606,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.62390184,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.6561428300000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "63db1258931c5b5cd6bfa0b5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "19. Rules for Summer Semester | \u00b7 Iddat",
+            "page": 3,
+            "score": 0.64851058,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6126312,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.7200348400000001,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.6307341,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.66733444,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "63db1258931c5b5cd6bfa0b5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "19. Rules for Summer Semester | \u00b7 Iddat",
+            "page": 3,
+            "score": 0.6446358,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "3b6047d56e5197630442155a",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 20,
+            "score": 0.6204756499999999,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-10",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 22
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.74997872,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "768129aae680c3b1b15c5a78",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "25. Closure of Admission",
+            "page": 4,
+            "score": 0.7010864,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.6912005,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "e4ffb00884f869343ff4676b",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 19,
+            "score": 0.63225156,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6563828,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "768129aae680c3b1b15c5a78",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "25. Closure of Admission",
+            "page": 4,
+            "score": 0.70919192,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.69950652,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.69873995,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "e4ffb00884f869343ff4676b",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 19,
+            "score": 0.6290841,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "d93da83f20f39da19a1ccda1",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "27. Readmission of Former FAST-",
+            "page": 4,
+            "score": 0.65894705,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-11",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 22
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.60657805,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.60428852,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.61548746,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "e0c39f189ed0b672d9b8a278",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "28. Readmission in a different",
+            "page": 4,
+            "score": 0.6474139,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.59492022,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "9bbc0d6c5b76c6d258845cf6",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "9. Rector's List of Honours | All students are required to | more than two courses are not",
+            "page": 2,
+            "score": 0.54945272,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "f51509fed36555d755208cba",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "24. Restoration of Suspended | 29. Readmission of Current Student",
+            "page": 4,
+            "score": 0.6046468,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "49f655befc6a36bc41f0a593",
+            "source": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.56507993,
+            "doc_id": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+            "doc_version": "2022-05"
+          },
+          {
+            "chunk_id": "768129aae680c3b1b15c5a78",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "25. Closure of Admission",
+            "page": 4,
+            "score": 0.55979216,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "fcb5c0773a9c847d2f27eff5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 5,
+            "score": 0.5593806,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-12",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 23
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.568022,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.57739723,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "f6419dc7c7036fca7b9be51c",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 28,
+            "score": 0.5696283,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b929052336394ec0cf42d5bb",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "13. Registration of Students under",
+            "page": 2,
+            "score": 0.56406486,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "220394c1b3d80d1964f65450",
+            "source": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+            "section": "8. Failure to abide the rules and regulation will lead to the immediate termination of the",
+            "page": 7,
+            "score": 0.6016651399999999,
+            "doc_id": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+            "doc_version": "2022-05"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.5852938999999999,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "220394c1b3d80d1964f65450",
+            "source": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+            "section": "8. Failure to abide the rules and regulation will lead to the immediate termination of the",
+            "page": 7,
+            "score": 0.62010157,
+            "doc_id": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+            "doc_version": "2022-05"
+          },
+          {
+            "chunk_id": "d3abac1c6cf26da83f995ca6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "4. Religious events with flexible",
+            "page": 47,
+            "score": 0.59706342,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "ca6acfe400dba831722d502d",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 3,
+            "score": 0.55385995,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b4e1395cb64e0a7f2ea17e94",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 33,
+            "score": 0.545079,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-13",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 23
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "3a1b16c4e12dffa9098e2794",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 18,
+            "score": 0.6997711,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.65864944,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.6999901,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b929052336394ec0cf42d5bb",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "13. Registration of Students under",
+            "page": 2,
+            "score": 0.6987068000000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.6871766,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "3a1b16c4e12dffa9098e2794",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 18,
+            "score": 0.7339787,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.71604073,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "3c904fcf9de6ae7c6919e055",
+            "source": "annual-report-2019-20.pdf",
+            "section": "2. Study Loan",
+            "page": 31,
+            "score": 0.7090991,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          },
+          {
+            "chunk_id": "31310d19f195e25f2dfaa25c",
+            "source": "annual-report-2023-24.pdf",
+            "section": "2. Study Loan",
+            "page": 77,
+            "score": 0.706164,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "3b6047d56e5197630442155a",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 20,
+            "score": 0.66464257,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-14",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 25
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.71756887,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.68081272,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.64257336,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.6387822599999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "768129aae680c3b1b15c5a78",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "25. Closure of Admission",
+            "page": 4,
+            "score": 0.6272775500000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.68971783,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.71522278,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "6c1b92577f1f2350fda41699",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "8. Dean's List ofHonors | required minimum, the Warning | completed in two regular",
+            "page": 2,
+            "score": 0.64221472,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.63997555,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "768129aae680c3b1b15c5a78",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "25. Closure of Admission",
+            "page": 4,
+            "score": 0.62484312,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-15",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 25
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "8f70984a51a7de5b794a0c66",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "17. Repeating a Course | any of the above four | 20. Transfer of Students between",
+            "page": 3,
+            "score": 0.7564096499999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.71286094,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.6497525,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.64454263,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "b929052336394ec0cf42d5bb",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "13. Registration of Students under",
+            "page": 2,
+            "score": 0.6397277,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "8f70984a51a7de5b794a0c66",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "17. Repeating a Course | any of the above four | 20. Transfer of Students between",
+            "page": 3,
+            "score": 0.65406823,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "af8fb684f61ea483d617048f",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6375036199999999,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.604285,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "9139542cbf73bfac6fad91ec",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "18. Missed Examinations | a regular semester). | disciplinary punishment.",
+            "page": 3,
+            "score": 0.5674951699999999,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "b929052336394ec0cf42d5bb",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "13. Registration of Students under",
+            "page": 2,
+            "score": 0.59416783,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          }
+        ]
+      },
+      {
+        "id": "a3-16",
+        "relevant": [
+          {
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "page": 1
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "9548eedbc3f52093be26fbc5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.66848844,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "42189980cac51ca2ee2884f5",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6319728499999999,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "3109b9617512f31593c65a59",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 46,
+            "score": 0.62650955,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b84e27b665cccddc823ee4f0",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 27,
+            "score": 0.58806854,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "71a3609b3225d27efe0df4ac",
+            "source": "fee-structure-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6183958,
+            "doc_id": "fee-structure-page.html",
+            "doc_version": "2026-27"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "9548eedbc3f52093be26fbc5",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.66865098,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "3109b9617512f31593c65a59",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 46,
+            "score": 0.62328732,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b84e27b665cccddc823ee4f0",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 27,
+            "score": 0.5916695000000001,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "42189980cac51ca2ee2884f5",
+            "source": "grading-page.html",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.62544942,
+            "doc_id": "grading-page.html",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d3abac1c6cf26da83f995ca6",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "4. Religious events with flexible",
+            "page": 47,
+            "score": 0.61967707,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-17",
+        "relevant": [
+          {
+            "source": "student-handbook-jun-2026.pdf",
+            "page": 31
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "c4f781f9970ab74733f254a5",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 31,
+            "score": 0.68158674,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8383101848f3c31e9f9c833a",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 32,
+            "score": 0.59716368,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "eec742d165492d0cc762e749",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 38,
+            "score": 0.59287798,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8f61664b5409fefa868fd396",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 37,
+            "score": 0.59061193,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "1c140bfb786e314121afc900",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "13. Students are advised to switch off mobiles in classrooms,",
+            "page": 11,
+            "score": 0.60228574,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "c4f781f9970ab74733f254a5",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 31,
+            "score": 0.6993268699999999,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8383101848f3c31e9f9c833a",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 32,
+            "score": 0.61556917,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "8f61664b5409fefa868fd396",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 37,
+            "score": 0.6092621,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "eec742d165492d0cc762e749",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 38,
+            "score": 0.6057483,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "b4e1395cb64e0a7f2ea17e94",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 33,
+            "score": 0.54254115,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-18",
+        "relevant": [
+          {
+            "source": "student-handbook-jun-2026.pdf",
+            "page": 13
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "f3155f482cee9697f0c2021e",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 53,
+            "score": 0.76087779,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "5602d58f78a9cbb977cf875c",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 52,
+            "score": 0.73055923,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "97a3c750b2681d67b0ed3bdb",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 51,
+            "score": 0.73746192,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "61b5f71fe7f3717367370ae1",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 59,
+            "score": 0.7311976,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "d731b6ed34cbc96ba5c608c5",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 54,
+            "score": 0.69027483,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "f3155f482cee9697f0c2021e",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 53,
+            "score": 0.75802314,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "5602d58f78a9cbb977cf875c",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 52,
+            "score": 0.70985186,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "97a3c750b2681d67b0ed3bdb",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 51,
+            "score": 0.73284316,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "61b5f71fe7f3717367370ae1",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 59,
+            "score": 0.7248631,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "d731b6ed34cbc96ba5c608c5",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 54,
+            "score": 0.6837808000000001,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      },
+      {
+        "id": "a3-19",
+        "relevant": [
+          {
+            "source": "annual-report-2023-24.pdf",
+            "page": 65
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "cff70ffb65e08c2e59b9eab6",
+            "source": "annual-report-2019-20.pdf",
+            "section": "Unheaded section",
+            "page": 26,
+            "score": 0.70656586,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          },
+          {
+            "chunk_id": "b3e6b4e53604c9754afbfcfd",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 65,
+            "score": 0.6876359599999999,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "74fa412fb03a8c3039d21edc",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7174744,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "8ad5eeccb88dadf64f3fc918",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 66,
+            "score": 0.6686589000000001,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "ff6d20bc48382b26e46f00bb",
+            "source": "annual-report-2019-20.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7160995,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "cff70ffb65e08c2e59b9eab6",
+            "source": "annual-report-2019-20.pdf",
+            "section": "Unheaded section",
+            "page": 26,
+            "score": 0.6812235,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          },
+          {
+            "chunk_id": "74fa412fb03a8c3039d21edc",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7282731,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "ff6d20bc48382b26e46f00bb",
+            "source": "annual-report-2019-20.pdf",
+            "section": "Unheaded section",
+            "page": 9,
+            "score": 0.7269246,
+            "doc_id": "annual-report-2019-20.pdf",
+            "doc_version": "2019-20"
+          },
+          {
+            "chunk_id": "c42c01de100abfdbd565df9b",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 7,
+            "score": 0.6981012799999999,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          },
+          {
+            "chunk_id": "8ad5eeccb88dadf64f3fc918",
+            "source": "annual-report-2023-24.pdf",
+            "section": "Unheaded section",
+            "page": 66,
+            "score": 0.6741475,
+            "doc_id": "annual-report-2023-24.pdf",
+            "doc_version": "2023-24"
+          }
+        ]
+      },
+      {
+        "id": "a3-20",
+        "relevant": [
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 10
+          },
+          {
+            "source": "academic-rules-handbook-jun-2026.pdf",
+            "page": 24
+          }
+        ],
+        "clean": [
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.69942713,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.69665182,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.69653964,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.720823,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "aa7c971083f0422085deff01",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 23,
+            "score": 0.68379736,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ],
+        "noisy": [
+          {
+            "chunk_id": "d2a5748d3f37e9915afc3f35",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 2,
+            "score": 0.7072674,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "bf4f50aa29acdfc2272e3e1b",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "11. Academic Warning/Probation | \ufb01ve courses.",
+            "page": 2,
+            "score": 0.7021682300000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "52d6acbb93e1a3cf7e0f29a0",
+            "source": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "section": "Unheaded section",
+            "page": 1,
+            "score": 0.6974584500000001,
+            "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+            "doc_version": "2026"
+          },
+          {
+            "chunk_id": "b961d2e96a50a3c076100ff7",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 29,
+            "score": 0.7196184400000001,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          },
+          {
+            "chunk_id": "aa7c971083f0422085deff01",
+            "source": "student-handbook-jun-2026.pdf",
+            "section": "Unheaded section",
+            "page": 23,
+            "score": 0.6830085,
+            "doc_id": "student-handbook-jun-2026.pdf",
+            "doc_version": "2026-06"
+          }
+        ]
+      }
+    ]
+  }
+}

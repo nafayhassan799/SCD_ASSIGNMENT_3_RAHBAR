@@ -1,0 +1,67 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: ragops-eval
+  namespace: rahbar
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels: {app: ragops-eval}
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+      containers:
+        - name: eval
+          image: rahbar-eval:assignment3
+          imagePullPolicy: IfNotPresent
+          command: ["/bin/sh", "-ec"]
+          args:
+            - |
+              mkdir -p /artifacts/eval/results
+              report="/artifacts/eval/results/${HOSTNAME}.json"
+              if [ -n "${EVAL_EXISTING_RESULT:-}" ]; then
+                report="$EVAL_EXISTING_RESULT"
+              else
+                set -- --api "$EVAL_API" --ollama "$OLLAMA_URL" \
+                  --corpus-manifest "$EVAL_CORPUS_MANIFEST" --out "$report" \
+                  --out-dir /artifacts/eval/results
+                if [ -n "${EVAL_GOLDEN:-}" ]; then set -- "$@" --golden "$EVAL_GOLDEN"; fi
+                if [ -n "${EVAL_REVIEWS:-}" ]; then set -- "$@" --reviews "$EVAL_REVIEWS"; fi
+                timing_source="${EVAL_TIMING_FROM:-${EVAL_BASELINE:-}}"
+                if [ -n "$timing_source" ]; then set -- "$@" --timing-from "$timing_source"; fi
+                if [ "${EVAL_PILOT:-0}" = 1 ]; then set -- "$@" --pilot; fi
+                python -m eval.run_ragops_eval "$@"
+              fi
+              if [ -n "${EVAL_BASELINE:-}" ]; then
+                python -m eval.release_gate --baseline "$EVAL_BASELINE" --candidate "$report" \
+                  --thresholds /gate/release_thresholds.json \
+                  --out "/artifacts/eval/results/${HOSTNAME}-gate.json"
+              fi
+          envFrom:
+            - configMapRef: {name: rahbar-config}
+          env:
+            - {name: EVAL_API, value: "http://api-candidate:8000"}
+            - {name: EVAL_CORPUS_MANIFEST, value: /corpus/_index.json}
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities: {drop: [ALL]}
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {cpu: 500m, memory: 512Mi}
+          volumeMounts:
+            - {name: corpus, mountPath: /corpus, readOnly: true}
+            - {name: artifacts, mountPath: /artifacts}
+            - {name: gate, mountPath: /gate, readOnly: true}
+      volumes:
+        - name: corpus
+          persistentVolumeClaim: {claimName: corpus-data}
+        - name: artifacts
+          persistentVolumeClaim: {claimName: ragops-artifacts}
+        - name: gate
+          configMap: {name: rahbar-release-gate}

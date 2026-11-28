@@ -8,6 +8,7 @@ import httpx
 from ...config import Settings
 from ...schemas import Answer, Passage
 from ...services.quantity import best_quantitative_evidence, is_quantity_question
+from ...trace import attempt as trace_attempt
 
 log = logging.getLogger('rahbar.ollama')
 
@@ -65,15 +66,18 @@ class OllamaProvider:
         # timeout for generation. Configurable without modifying the API image.
         read_timeout = max(60.0, float(os.environ.get('OLLAMA_READ_TIMEOUT', '300')))
         timeout = httpx.Timeout(connect=10.0, read=read_timeout, write=30.0, pool=10.0)
+        options = {'temperature': self.settings.temperature, 'num_ctx': 4096, 'num_predict': 420}
+        if self.settings.llm_seed is not None:
+            options['seed'] = self.settings.llm_seed
         with httpx.Client(timeout=timeout) as http:
             for attempt in range(2):
                 req={'model':self.settings.llm_model,'stream':False,'format':schema,
                      'keep_alive':'5m',
-                     'options':{'temperature':self.settings.temperature,
-                                'num_ctx':4096, 'num_predict':420},
+                     'options':options,
                      'messages':[{'role':'system','content':_SYSTEM},
                                  {'role':'user','content':prompt +
                                   ('\nPrevious output was invalid JSON for this schema. Correct it.' if attempt else '')}]}
+                trace_attempt(req["messages"], passages, options)
                 try:
                     start = time.perf_counter()
                     log.info('ollama generation started', extra={'model':self.settings.llm_model,

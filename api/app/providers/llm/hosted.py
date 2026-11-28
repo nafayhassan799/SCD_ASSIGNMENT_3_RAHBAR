@@ -3,6 +3,7 @@ from __future__ import annotations
 import httpx
 from ...config import Settings
 from ...schemas import Answer, Passage
+from ...trace import attempt as trace_attempt
 from .ollama import make_prompt, _SYSTEM
 
 class HostedProvider:
@@ -18,6 +19,7 @@ class HostedProvider:
                          {'role':'user','content':make_prompt(question,passages)}]}
         with httpx.Client(timeout=httpx.Timeout(90,connect=5)) as http:
             for attempt in range(2):
+                trace_attempt(req["messages"], passages, {"temperature": self.settings.temperature})
                 try:
                     response=http.post(url,json=req,headers={'Authorization':f'Bearer {self.settings.llm_api_key}'})
                     response.raise_for_status()

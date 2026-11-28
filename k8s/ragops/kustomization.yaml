@@ -1,0 +1,98 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: rahbar
+resources:
+  - ../base
+  - ../release-gate
+  - artifacts.yaml
+  - candidate.yaml
+  - network.yaml
+images:
+  - name: rahbar-api
+    newTag: assignment3
+  - name: rahbar-indexer
+    newTag: assignment3
+  - name: rahbar-ui
+    newTag: assignment3
+patches:
+  - patch: |-
+      apiVersion: v1
+      kind: ConfigMap
+      metadata:
+        name: rahbar-config
+      data:
+        RAGOPS_STATE_DIR: /artifacts/lake
+        RAGOPS_REPORT_DIR: /artifacts/eval/results
+        RAGOPS_TRACE_DIR: /artifacts/traces
+        NEAR_DUPLICATE_THRESHOLD: "0.995"
+        LLM_SEED: "4032"
+  - patch: |-
+      apiVersion: apps/v1
+      kind: Deployment
+      metadata:
+        name: api
+      spec:
+        template:
+          spec:
+            securityContext:
+              fsGroup: 10001
+            containers:
+              - name: api
+                volumeMounts:
+                  - name: artifacts
+                    mountPath: /artifacts
+            volumes:
+              - name: artifacts
+                persistentVolumeClaim:
+                  claimName: ragops-artifacts
+  - patch: |-
+      apiVersion: batch/v1
+      kind: CronJob
+      metadata:
+        name: reindex
+      spec:
+        successfulJobsHistoryLimit: 12
+        failedJobsHistoryLimit: 6
+        jobTemplate:
+          spec:
+            template:
+              spec:
+                securityContext:
+                  fsGroup: 10001
+                containers:
+                  - name: indexer
+                    volumeMounts:
+                      - name: artifacts
+                        mountPath: /artifacts
+                volumes:
+                  - name: artifacts
+                    persistentVolumeClaim:
+                      claimName: ragops-artifacts
+  - patch: |-
+      apiVersion: v1
+      kind: Pod
+      metadata:
+        name: corpus-loader
+      spec:
+        containers:
+          - name: loader
+            volumeMounts:
+              - name: artifacts
+                mountPath: /artifacts
+        volumes:
+          - name: artifacts
+            persistentVolumeClaim:
+              claimName: ragops-artifacts
+  - patch: |-
+      apiVersion: apps/v1
+      kind: StatefulSet
+      metadata:
+        name: chroma
+      spec:
+        template:
+          spec:
+            containers:
+              - name: chroma
+                resources:
+                  requests:
+                    memory: 640Mi

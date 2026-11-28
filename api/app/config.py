@@ -46,9 +46,14 @@ class Settings:
     llm_api_key: str = field(default="", repr=False)   # from the Secret; never log it
 
     log_level: str = "INFO"
+    evaluation_enabled: bool = False
+    llm_seed: int | None = None
+    trace_dir: str = ""
+    embed_model_version: str = ""
 
 
 def get_settings() -> Settings:
+    seed = os.environ.get("LLM_SEED")
     return Settings(
         retriever=os.environ.get("RETRIEVER", "stub"),
         llm_provider=os.environ.get("LLM_PROVIDER", "stub"),
@@ -67,4 +72,8 @@ def get_settings() -> Settings:
         hosted_base_url=os.environ.get("HOSTED_BASE_URL", ""),
         llm_api_key=os.environ.get("LLM_API_KEY", ""),
         log_level=os.environ.get("LOG_LEVEL", "INFO"),
+        evaluation_enabled=os.environ.get("RAGOPS_EVALUATION", "").lower() in {"1", "true"},
+        llm_seed=int(seed) if seed is not None else None,
+        trace_dir=os.environ.get("RAGOPS_TRACE_DIR", ""),
+        embed_model_version=os.environ.get("EMBED_MODEL_VERSION", ""),
     )

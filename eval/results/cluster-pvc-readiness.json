@@ -1,0 +1,8 @@
+{
+  "status": "ready",
+  "checks": {
+    "chroma": "ok (597 chunks)",
+    "embed_model": "ok",
+    "redis": "ok"
+  }
+}

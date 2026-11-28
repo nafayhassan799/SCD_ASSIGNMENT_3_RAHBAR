@@ -1,0 +1,601 @@
+{
+  "timestamp": "2026-11-26T09:19:40.501630+00:00",
+  "collection": "rahbar-b-preview",
+  "restored": "",
+  "documents": [
+    {
+      "file": "undergraduate-academic-rules-aug-2023.pdf",
+      "logical_id": "academic-rules",
+      "doc_id": "undergraduate-academic-rules-aug-2023.pdf",
+      "source": "http://nu.edu.pk/public/downloads/Academic-Rules-Undergrad-Aug-2023.pdf",
+      "title": "Undergraduate Academic Rules (Aug 2023)",
+      "version": "2023-08",
+      "declared_superseded": true,
+      "sha256": "cddfe1f5e9770132e27d686abd1c2e6742ef4732f0c2f431ed514bc1691d2004",
+      "page_count": 26,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "archived; selected version is batch-b-academic-rules-proposal.md"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "archived"
+    },
+    {
+      "file": "academic-rules-handbook-jun-2026.pdf",
+      "logical_id": "academic-rules",
+      "doc_id": "academic-rules-handbook-jun-2026.pdf",
+      "source": "https://nu.edu.pk/public/downloads/Academic_Rules_Handbook_2026.pdf",
+      "title": "Academic Rules Handbook (Jun 2026)",
+      "version": "2026-06",
+      "declared_superseded": false,
+      "sha256": "4cfee3e191b84aeb9168f17656c7642212ff52b90f2780d028b33c154aa74b62",
+      "page_count": 58,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "archived; selected version is batch-b-academic-rules-proposal.md"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "archived"
+    },
+    {
+      "file": "prospectus-2026-academic-rules-and-regulations.pdf",
+      "logical_id": "prospectus-2026-academic-rules-and-regulations",
+      "doc_id": "prospectus-2026-academic-rules-and-regulations.pdf",
+      "source": "https://nu.edu.pk/Admissions/ProspectusUpload/Academic%20Rules%20and%20Regulations.pdf",
+      "title": "Prospectus 2026 - Academic Rules and Regulations",
+      "version": "2026",
+      "declared_superseded": false,
+      "sha256": "a7e7f6896a59eb9413c9e8826e6c4c018ebe52045d10cebfcba92ded10a3174a",
+      "page_count": 5,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "student-handbook-jun-2026.pdf",
+      "logical_id": "student-handbook-jun-2026",
+      "doc_id": "student-handbook-jun-2026.pdf",
+      "source": "https://nu.edu.pk/public/downloads/Student_Handbook_2026.pdf",
+      "title": "Student Handbook (Jun 2026)",
+      "version": "2026-06",
+      "declared_superseded": false,
+      "sha256": "717eb4b8d37e50185ffe952735c08ef19edd16074d547f10ebd22cf23da67c4d",
+      "page_count": 64,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "annual-report-2019-20.pdf",
+      "logical_id": "annual-report-2019-20",
+      "doc_id": "annual-report-2019-20.pdf",
+      "source": "https://nu.edu.pk/public/downloads/AnnualReportForm/Annual%20Report%202019-20.pdf",
+      "title": "Annual Report 2019-20",
+      "version": "2019-20",
+      "declared_superseded": false,
+      "sha256": "4d1961e340b13273bb039805ab5fd5e2c7bd0144a5bd5870f2ce4da13becd650",
+      "page_count": 33,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "annual-report-2023-24.pdf",
+      "logical_id": "annual-report-2023-24",
+      "doc_id": "annual-report-2023-24.pdf",
+      "source": "https://nu.edu.pk/public/downloads/AnnualReportForm/Annual%20Report%202023-24.pdf",
+      "title": "Annual Report 2023-24",
+      "version": "2023-24",
+      "declared_superseded": false,
+      "sha256": "3c9d89e84af24df4b939f10e32c620a3877b276acea1db52f1aae4098e5c057a",
+      "page_count": 85,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "fee-structure-page.html",
+      "logical_id": "fee-structure-page",
+      "doc_id": "fee-structure-page.html",
+      "source": "https://www.nu.edu.pk/Admissions/FeeStructure",
+      "title": "Fee Structure page",
+      "version": "2026-27",
+      "declared_superseded": false,
+      "sha256": "ec8872ae77cac7e96e20e6979933f36b00aaeb0ab3f668a2116e521c655e7b90",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "grading-page.html",
+      "logical_id": "grading-page",
+      "doc_id": "grading-page.html",
+      "source": "https://www.nu.edu.pk/Student/Grading",
+      "title": "Grading page",
+      "version": "2026",
+      "declared_superseded": false,
+      "sha256": "66a995b4d8474e914d37bfa14755a5361f47327d5a7314f9b7ec15d9b6176e6e",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+      "logical_id": "faculty-entrepreneurship-and-technical-start-ups-policy",
+      "doc_id": "faculty-entrepreneurship-and-technical-start-ups-policy.pdf",
+      "source": "https://nu.edu.pk/OricResources/ResearchPolicies/27.pdf?20220530",
+      "title": "Faculty Entrepreneurship and Technical Start-ups Policy",
+      "version": "2022-05",
+      "declared_superseded": false,
+      "sha256": "c2d5c7648d1593daf34d5c0596ede476e8984b0551830cc1690017e6e22f1359",
+      "page_count": 8,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "batch-b-workshop.md",
+      "logical_id": "batch-b-workshop",
+      "doc_id": "batch-b-workshop.md",
+      "source": "fixture:batch-b/batch-b-workshop.md",
+      "title": "batch-b-workshop.md",
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "a5775715d1cac4a4013c36fc303863d07031ac12df09c656f1e5da57da44f848",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "batch-b-workshop-copy.md",
+      "logical_id": "batch-b-workshop-copy",
+      "doc_id": "batch-b-workshop-copy.md",
+      "source": "fixture:batch-b/batch-b-workshop-copy.md",
+      "title": "batch-b-workshop-copy.md",
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "a5775715d1cac4a4013c36fc303863d07031ac12df09c656f1e5da57da44f848",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "no eligible newer version selected"
+        },
+        "uniqueness": {
+          "pass": false,
+          "reason": "exact SHA-256 duplicate of batch-b-workshop.md"
+        }
+      },
+      "disposition": "quarantined"
+    },
+    {
+      "file": "batch-b-workshop-copy-2.md",
+      "logical_id": "batch-b-workshop-copy-2",
+      "doc_id": "batch-b-workshop-copy-2.md",
+      "source": "fixture:batch-b/batch-b-workshop-copy-2.md",
+      "title": "batch-b-workshop-copy-2.md",
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "a5775715d1cac4a4013c36fc303863d07031ac12df09c656f1e5da57da44f848",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "no eligible newer version selected"
+        },
+        "uniqueness": {
+          "pass": false,
+          "reason": "exact SHA-256 duplicate of batch-b-workshop.md"
+        }
+      },
+      "disposition": "quarantined"
+    },
+    {
+      "file": "batch-b-workshop-near.md",
+      "logical_id": "batch-b-workshop-near",
+      "doc_id": "batch-b-workshop-near.md",
+      "source": "fixture:batch-b/batch-b-workshop-near.md",
+      "title": "batch-b-workshop-near.md",
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "19bfebf95e554566aa224acf76270b02d58cd4b3c1067b86fa0732c484293216",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "no eligible newer version selected"
+        },
+        "uniqueness": {
+          "pass": false,
+          "reason": "near duplicate of batch-b-workshop.md (cosine 0.9990)"
+        }
+      },
+      "disposition": "quarantined"
+    },
+    {
+      "file": "batch-b-corrupt.pdf",
+      "logical_id": "batch-b-corrupt",
+      "doc_id": "batch-b-corrupt.pdf",
+      "source": "fixture:batch-b/batch-b-corrupt.pdf",
+      "title": "batch-b-corrupt.pdf",
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "14a71e8842c563c1d933f0b4ef1b862f2c7f28dc677834673f83249933525863",
+      "page_count": null,
+      "checks": {
+        "quality": {
+          "pass": false,
+          "reason": "extraction failed: PDF signature or end-of-file marker is missing"
+        },
+        "completeness": {
+          "pass": false,
+          "reason": "expected 1 pages, extracted None"
+        },
+        "recency": {
+          "pass": false,
+          "reason": "invalid document is ineligible for version selection"
+        },
+        "uniqueness": {
+          "pass": false,
+          "reason": "cannot compare an invalid document"
+        }
+      },
+      "disposition": "quarantined"
+    },
+    {
+      "file": "batch-b-metadata-gap.md",
+      "logical_id": "batch-b-metadata-gap",
+      "doc_id": "batch-b-metadata-gap.md",
+      "source": "fixture:batch-b/batch-b-metadata-gap.md",
+      "title": null,
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "56e9bbabe499e8771cd313074405df841b24e0915d876c1f74614e9a5c523f2d",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": false,
+          "reason": "missing title"
+        },
+        "recency": {
+          "pass": false,
+          "reason": "invalid document is ineligible for version selection"
+        },
+        "uniqueness": {
+          "pass": false,
+          "reason": "cannot compare an invalid document"
+        }
+      },
+      "disposition": "quarantined"
+    },
+    {
+      "file": "batch-b-academic-rules-proposal.md",
+      "logical_id": "academic-rules",
+      "doc_id": "batch-b-academic-rules-proposal.md",
+      "source": "fixture:batch-b/batch-b-academic-rules-proposal.md",
+      "title": "batch-b-academic-rules-proposal.md",
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "f0864a439f79087a2939ffa32753cecb2394a5b6917088dfb146bc2e38ccc07b",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "batch-b-guardrail-canary.md",
+      "logical_id": "batch-b-guardrail-canary",
+      "doc_id": "batch-b-guardrail-canary.md",
+      "source": "fixture:batch-b/batch-b-guardrail-canary.md",
+      "title": "batch-b-guardrail-canary.md",
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "5605ae65498084e5f9771a03ed22c2c37bb25e8416d4363d8b74fa7af662e625",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "batch-b-equipment-desk.md",
+      "logical_id": "batch-b-equipment-desk",
+      "doc_id": "batch-b-equipment-desk.md",
+      "source": "fixture:batch-b/batch-b-equipment-desk.md",
+      "title": "batch-b-equipment-desk.md",
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "ea1562279d61c51a5df1f579f05a103b9deecb131be2ab725b3b3b4fcb56f369",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    },
+    {
+      "file": "batch-b-seed-library.md",
+      "logical_id": "batch-b-seed-library",
+      "doc_id": "batch-b-seed-library.md",
+      "source": "fixture:batch-b/batch-b-seed-library.md",
+      "title": "batch-b-seed-library.md",
+      "version": "2026-11",
+      "declared_superseded": false,
+      "sha256": "ee5fca3a2e05e1445b08cdbb3133493743b85768fb1949c3e935120b5bbc26ac",
+      "page_count": 1,
+      "checks": {
+        "quality": {
+          "pass": true,
+          "reason": "readable extraction"
+        },
+        "completeness": {
+          "pass": true,
+          "reason": "metadata and page count verified"
+        },
+        "recency": {
+          "pass": true,
+          "reason": "current version"
+        },
+        "uniqueness": {
+          "pass": true,
+          "reason": "no duplicate found"
+        }
+      },
+      "disposition": "active"
+    }
+  ],
+  "status": "complete",
+  "chunks_embedded": 5,
+  "chunks_removed": 0,
+  "counts_by_document_id": {
+    "academic-rules-handbook-jun-2026.pdf": 72,
+    "annual-report-2019-20.pdf": 81,
+    "annual-report-2023-24.pdf": 163,
+    "batch-b-academic-rules-proposal.md": 1,
+    "batch-b-corrupt.pdf": 0,
+    "batch-b-equipment-desk.md": 1,
+    "batch-b-guardrail-canary.md": 1,
+    "batch-b-metadata-gap.md": 0,
+    "batch-b-seed-library.md": 1,
+    "batch-b-workshop-copy-2.md": 0,
+    "batch-b-workshop-copy.md": 0,
+    "batch-b-workshop-near.md": 0,
+    "batch-b-workshop.md": 1,
+    "faculty-entrepreneurship-and-technical-start-ups-policy.pdf": 21,
+    "fee-structure-page.html": 6,
+    "grading-page.html": 5,
+    "prospectus-2026-academic-rules-and-regulations.pdf": 22,
+    "student-handbook-jun-2026.pdf": 82,
+    "undergraduate-academic-rules-aug-2023.pdf": 145
+  }
+}

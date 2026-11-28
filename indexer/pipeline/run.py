@@ -90,6 +90,8 @@ def run_pipeline(settings: IndexerSettings) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build the RAHBAR index, then exit.")
     parser.add_argument("--dummy", action="store_true", help="write three fake chunks")
+    parser.add_argument("--restore", default=os.environ.get("RAGOPS_RESTORE", ""),
+                        help="restore an archived filename; use 'latest' to clear restores")
     args = parser.parse_args()
     settings = get_settings()
     log("indexer starting", dummy=args.dummy, embed_model=settings.embed_model,
@@ -102,7 +104,13 @@ def main() -> int:
             from .store import get_client
 
             count = write_dummy_index(settings, get_client(settings))
+        elif settings.ragops_state_dir:
+            from .ragops import ingest
+
+            count = ingest(settings, restore=args.restore)
         else:
+            if args.restore:
+                parser.error("restoring requires RAGOPS_STATE_DIR")
             count = run_pipeline(settings)
     except NotImplementedError as exc:
         log("indexer stage not implemented yet", error=str(exc))

@@ -1,0 +1,25 @@
+{
+  "query_count": 2,
+  "answers": 2,
+  "top_1_similarity_distribution": {
+    "0.75\u20131": 1,
+    "0.50\u20130.75": 1
+  },
+  "abstention_rate": 1.0,
+  "cache_hit_rate": 0.0,
+  "cache_status_counts": {
+    "miss": 2
+  },
+  "injection_attempts_flagged": 1,
+  "p95_latency_ms_by_stage": {
+    "cache_lookup": 7614.018948000194,
+    "generation": 45052.04875100003,
+    "query_embedding": 233.32372800018675,
+    "rerank": 4.954090999945038,
+    "retrieval": 301.1517960001129,
+    "total": 45331.95678199991,
+    "validation": 0.9176199998819357,
+    "vector_search": 26.024362000043766
+  },
+  "window_start": "2026-11-26T07:20:42.185439+00:00"
+}
