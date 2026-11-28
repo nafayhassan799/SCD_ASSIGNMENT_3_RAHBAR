@@ -2,8 +2,8 @@
 
 Nafay Hassan (i243095) and Irtaza Abid (24i-3085).
 
-Assignment 3 report draft. Populate the remaining evaluation and release evidence before exporting
-the final report and terminal screenshot appendix.
+Software Construction and Development, Assignment 3. The experiments ran on the group's local
+Kubernetes cluster. The appendix reproduces captured command output.
 
 ## RAGOps lifecycle
 
@@ -69,7 +69,7 @@ gaps, so the 100% score measures coverage on the simulated log used to guide the
 [Six additions](../eval/results/coverage-20261128T145900974901Z.json) ·
 [Twelve additions](../eval/results/coverage-20261128T145937260072Z.json)
 
-### Observed retrieval drift
+### Pilot retrieval drift
 
 | Retrieval metric | Batch A | Batch A with Batch B |
 | --- | ---: | ---: |
@@ -81,8 +81,8 @@ gaps, so the 100% score measures coverage on the simulated log used to guide the
 The component diagnostic used the same embeddings and ranked the same 20 answerable questions.
 The planted policy revision archived the June 2026 Academic Rules Handbook. The active-version
 filter then excluded the original handbook pages that answer most of those test questions. The
-diagnostic also records the embedding metrics and the typo comparison. Full answer-level drift
-requires both complete, team-reviewed evaluation runs.
+diagnostic also records the embedding metrics and the typo comparison. The measured Batch B
+section reports the full three-level comparison on the reviewed golden set.
 [Diagnostic result](../eval/results/cluster-component-drift-diagnostic.json)
 
 ## Measured offline evaluation
@@ -133,10 +133,41 @@ Kubernetes rejected top-k 1 in both seeded runs. It fell below the 88% minimum r
 also rejected top-k 6 in both runs. It passed the retrieval, latency and abstention thresholds
 while missing the faithfulness floor. The live deployment remained on top-k 5, collection
 `rahbar` and embedding version `0a109f422b47`. The passing gate example uses saved fixture scores.
+Host conditions changed during the sequence, including a memory resize and the top-k 1 recovery.
+These conditions can affect the latency comparison.
 [Measured top-k 1 gate](../eval/results/grade-top-k-1-261128152003.json) ·
 [Scored top-k 1 runs](../eval/results/scored-top-k-1-261128151018.json) ·
 [Measured top-k 6 gate](../eval/results/grade-top-k-6-261128153944.json) ·
 [Scored top-k 6 runs](../eval/results/scored-top-k-6-261128151915.json)
+
+## Measured Batch B drift
+
+| Metric | Batch A | Batch A with Batch B |
+| --- | --- | --- |
+| Embedding cosine gap, both runs | 0.34870 | 0.34870 |
+| Embedding time per chunk, runs 1 and 2 | 252.05 ms and 234.88 ms | 252.83 ms and 226.18 ms |
+| Maximum repeated-embedding difference | 0 | 0 |
+| Retrieval recall@3 | 0.85 | 0.50 |
+| Retrieval recall@5 | 0.90 | 0.55 |
+| Retrieval MRR | 0.71250 | 0.43500 |
+| Retrieval nDCG@5 | 0.76081 | 0.46398 |
+| Retrieval recall@5 with typos | 0.90 | 0.55 |
+| Faithfulness, Codex judge | 9 of 13 | 7 of 13 |
+| Correct abstentions | 4 of 5 | 4 of 5 |
+| Answerable questions answered | 12 of 20 | 12 of 20 |
+| Citation validity | 1.00 | 1.00 |
+| p50 latency, runs 1 and 2 | 20.70 s and 20.88 s | 17.61 s and 17.44 s |
+| p95 latency, runs 1 and 2 | 38.04 s and 34.72 s | 28.56 s and 24.05 s |
+
+Unless shown separately, each value held in both runs. The two experiments used top-k 5 and
+the same 25 questions, random seed, models and embedding timing sample. In each run 16 questions
+changed in retrieved pages or answer behavior. The manifest archived the previous academic
+rules handbooks when it selected the planted policy proposal. The withdrawal deadline question
+`a3-12` lost its reference to Rule 4.25 on page 23 of the June handbook. With only the remaining
+passages, the answer gave an unspecified last date. Overall response and abstention rates held,
+while fewer of the returned answers were grounded.
+[Scored Batch B runs](../eval/results/scored-batch-b-261128153909.json) ·
+[Metric and per-question deltas](../eval/results/final-batch-b-drift.json)
 
 ### Observed cluster behavior
 
@@ -155,10 +186,10 @@ share of answerable questions answered. The fixture result checks the release me
 
 | Workload | Pilot observation | Requests and limits |
 | --- | --- | --- |
-| API | An evaluation API pod reached 167 MiB. | Request 250 mCPU and 256 MiB. Limit 500 mCPU and 768 MiB. |
-| Chroma | 561 MiB in the pilot and 941 MiB during the graded baseline. | Request 100 mCPU and 1 GiB. Limit 1 CPU and 2 GiB. |
+| Evaluation API | Up to 138 mCPU and 552 MiB across the graded runs. | Request 250 mCPU and 256 MiB. Limit 500 mCPU and 768 MiB. |
+| Chroma | Up to 189 mCPU and 1,406 MiB across the graded runs. | Request 100 mCPU and 1 GiB. Limit 1 CPU and 2 GiB. |
 | Ingestion Job | 589.20 mCPU in one sample and 222 MiB in another. | Request 100 mCPU and 256 MiB. Limit 700 mCPU and 1,200 MiB. |
-| Evaluation Job | 59 mCPU and 21 MiB early in the baseline. A later sample showed 24 MiB. | Request 100 mCPU and 128 MiB. Limit 500 mCPU and 512 MiB. |
+| Evaluation Job | Up to 65 mCPU and 30 MiB across the graded runs. | Request 100 mCPU and 128 MiB. Limit 500 mCPU and 512 MiB. |
 
 The baseline brought Chroma close to its initial 1 GiB limit. The cluster resized the running
 container to a 1 GiB request and 2 GiB limit without a restart. The ingestion Job can burst above
@@ -168,6 +199,7 @@ became unreachable. Raising that limit from 4.69 to 5.44 GiB restored access. Th
 run was recovered from the artifacts PVC. The interrupted second run was restarted with verified
 input hashes and the original embedding sample. Its latency reflects the recovered cluster.
 [Post-ingestion sample](../eval/results/kubernetes-resources-after-b-pilot.txt) ·
+[Graded run samples](../eval/results/assignment3-resource-samples.jsonl) ·
 [Ingestion sample](../eval/results/kubernetes-resources-ingest-pilot.txt) ·
 [Indexer sample](../eval/results/resources-20261126T090908Z.json) ·
 [Preserved first run](../eval/results/incomplete-top-k-1-261128144619.json)
@@ -216,11 +248,13 @@ Chroma's StatefulSet and storage persist the index. A CronJob schedules the inge
 whose indexer writes to the vector store. The release-gate ConfigMap supplies thresholds to the
 evaluation Job. Separate API Deployments and Services serve live and candidate traffic.
 
-### Evidence still to add
+### Assessment limits
 
-The baseline and both candidates completed two seeded runs on the frozen 25-question golden set.
-Eight questions have been manually reviewed. The remaining evidence includes the full Batch B
-comparison and human agreement with the LLM judge.
+Eight golden questions were manually reviewed. The LLM judge scored 52 distinct answer and
+evidence records across all four evaluation configurations. The independent human agreement
+comparison for eight generated answers remains open. The measured candidates both failed the
+release gate, so the recorded pass uses fixture inputs.
+[Evaluation labels](../eval/results/assignment3-llm-faithfulness-labels.json)
 
 ## Contributions and AI statement
 
@@ -238,8 +272,7 @@ reviewed.
 
 ## Screenshot appendix
 
-The appendix includes Batch B verification and zero re-embedding, the baseline three-level
-evaluation and completed Job log, both fixture gate logs, the canary trace and prompt
-reconstruction, reviewed coverage before and after expansion, and Kubernetes ingestion and rollback.
-The appendix shows both measured candidate rejections and the live deployment's settings
-after those decisions.
+The appendix includes Batch B verification and zero re-embedding, the three-level evaluation
+summaries, measured and fixture gate logs, the canary trace and prompt reconstruction, the
+coverage and Batch B comparisons, Kubernetes Job logs and resource samples, and rollback evidence.
+It also records the live and candidate settings after the measured rejections.

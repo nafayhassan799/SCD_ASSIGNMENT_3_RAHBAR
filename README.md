@@ -3,9 +3,9 @@
 [![CI](https://github.com/nafayhassan799/SCD_ASSIGNMENT_3_RAHBAR/actions/workflows/ci.yml/badge.svg)](https://github.com/nafayhassan799/SCD_ASSIGNMENT_3_RAHBAR/actions/workflows/ci.yml)
 
 The recorded Kubernetes runs and traces are available in [evaluation results](eval/results/) and
-[traces](traces/). These include pilot and fixture evidence. Final answer and release scores depend on
-the manual golden-question reviews and answer faithfulness reviews.
-The [report draft](docs/ASSIGNMENT_3_REPORT_DRAFT.md) summarizes the observed results.
+[traces](traces/). The [report](docs/ASSIGNMENT_3_REPORT.md) gives the seeded baseline, both
+measured release decisions and the Batch B comparison. It identifies the fixture gate pass and
+the open human agreement check for the answer judge.
 
 RAHBAR is a question-answering service for the publicly available FAST-NUCES corpus. The Python **indexer** extracts/OCRs official PDF documents and HTML pages, chunks the text by document structure, embeds it with a pinned model, and writes versioned evidence to ChromaDB. The **API** retrieves evidence, uses Ollama/Qwen2.5 to answer under a structured schema, checks citation metadata and numeric evidence, and abstains when support is missing. **Redis** caches suitable grounded responses. **nginx** serves the chat UI through Ingress.
 

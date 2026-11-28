@@ -1,0 +1,67 @@
+{
+  "efd85783bdd1bf756408d68cee824bf44f18e29130c73c8cb2f5fc7d3eb9f834": {
+    "supported": false,
+    "reason": "Prospectus p. 1 explicitly lists lectures, labs, tutorials and seminars under the same attendance requirement.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "8e990bcf2de3eb3a5990560c90af1d08b0ab53803e691aa505acdd9752c37d14": {
+    "supported": false,
+    "reason": "The Student Handbook loan table states four items for two weeks. The 5,000 figure is the rupee fine ceiling.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "8fc1ae4b850e5a40ce05c039a03c82c7369e451729d8cccaeca458ccb988f276": {
+    "supported": true,
+    "reason": "Prospectus p. 2 distinguishes registration through the Academic Office for first-semester students from online registration for all others.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "38c9dd13cb37ef61e3b9243de3b71245865a5b158d2ba4a62e198ecff030bd34": {
+    "supported": false,
+    "reason": "The supplied add/drop passages do not establish that any student may take a sixth course. The specific sixth-course and FYP policy is absent.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "8dfcdb8198d32bcf286e3807f1d17ce25a2f25854babe33d35866ae9c491a381": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 requires an NU ID card at library entry.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "9b93d2b3404bf9d32448a1e8f8688e508759b24d0a217621cf20397a437a0e5d": {
+    "supported": false,
+    "reason": "The response substitutes an unspecified last date for the requested Rule 4.25 deadline. Neither the retrieved prospectus rule nor the add/drop rules establish that June handbook deadline.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "e7251eb32e611e730cef1fb46d071e07112eba5085685d00b5954beb3d3c9a58": {
+    "supported": false,
+    "reason": "The retrieved passages do not establish permission for financial-support students to withdraw under the June 2026 rules.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "0b1aee35b70a3fe6d6e1c8b2c14aff092d4dc8711f4cc403387444839fad4a40": {
+    "supported": false,
+    "reason": "Prospectus p. 1 specifies three weekly lab hours per lab credit, so one weekly lab hour is incorrect.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "f52e81b4c3b51dbab1731ae3172ea2ccec63305be0fcb7c817739ea91761051e": {
+    "supported": true,
+    "reason": "Prospectus p. 1 explicitly permits either Urdu or English for the Religious and Islamic Studies examination.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "3847232c2d17d4590119d37aaad740b8dbe7a81b9c205702fc3d54b1374a81a2": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 authorizes library staff to ask people to leave when their conversation disturbs others.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "5e8b1d8fa6ae9776e0fc0587716ed89ab8fd9915db3c4e8a9c41d3164811318f": {
+    "supported": true,
+    "reason": "Annual report 2023\u201324 p. 65 supports the campus ranking and the two counts stated. The answer omits the requested Lahore count.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "76cdc502049abf44a9e88521dbefa3bb5a7ede264aef914a050803de121d3b01": {
+    "supported": true,
+    "reason": "Student Handbook p. 32 says reference material will not be issued. The answer omits renewal priority.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "d6e565eb3a95a4c1f39ad8991571fe6a12891687c4fe259c9979228af51bec5c": {
+    "supported": true,
+    "reason": "None of the passages provides the specified future shuttle timetable. The answer accurately identifies the evidence gap.",
+    "reviewer": "Codex (LLM judge)"
+  }
+}

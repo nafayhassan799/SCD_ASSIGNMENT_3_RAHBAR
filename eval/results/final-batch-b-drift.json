@@ -1,0 +1,1110 @@
+{
+  "before_corpus_sha256": "1e67b85ac3ffabc39f08c84daa284db1e178f69eb2b23be58ecf8ec8b1a4a2bf",
+  "after_corpus_sha256": "e06f68d713f5d21a02038cce93b62db7c2a59efaa3d5690b4a4d9918df365d55",
+  "pilot": false,
+  "runs": [
+    {
+      "before": {
+        "embedding": {
+          "paraphrase_mean_cosine": 0.7537655637522667,
+          "unrelated_mean_cosine": 0.40506805145474,
+          "cosine_gap": 0.34869751229752666,
+          "embedding_ms_per_chunk": 252.04719962539457,
+          "repeat_max_absolute_difference": 0.0
+        },
+        "retrieval": {
+          "clean": {
+            "recall_at_3": 0.85,
+            "recall_at_5": 0.9,
+            "mrr": 0.7125,
+            "ndcg_at_5": 0.760812753975107
+          },
+          "noisy": {
+            "recall_at_3": 0.85,
+            "recall_at_5": 0.9,
+            "mrr": 0.66,
+            "ndcg_at_5": 0.7217145417903101
+          },
+          "noise_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": -0.05249999999999999,
+            "ndcg_at_5": -0.03909821218479681
+          }
+        },
+        "answers": {
+          "faithfulness": 0.6923076923076923,
+          "faithfulness_reviewed": 13,
+          "answers_with_claims": 13,
+          "answerable_response_rate": 0.6,
+          "abstention_correctness": 0.8,
+          "citation_validity": 1.0,
+          "pipeline_errors": 0,
+          "latency_p50_ms": 20697.93336300063,
+          "latency_p95_ms": 38035.880973000865
+        }
+      },
+      "after": {
+        "embedding": {
+          "paraphrase_mean_cosine": 0.7537655637522667,
+          "unrelated_mean_cosine": 0.40506805145474,
+          "cosine_gap": 0.34869751229752666,
+          "embedding_ms_per_chunk": 252.8303881872489,
+          "repeat_max_absolute_difference": 0.0
+        },
+        "retrieval": {
+          "clean": {
+            "recall_at_3": 0.5,
+            "recall_at_5": 0.55,
+            "mrr": 0.435,
+            "ndcg_at_5": 0.4639821033974457
+          },
+          "noisy": {
+            "recall_at_3": 0.5,
+            "recall_at_5": 0.55,
+            "mrr": 0.41,
+            "ndcg_at_5": 0.4455285910760186
+          },
+          "noise_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": -0.025000000000000022,
+            "ndcg_at_5": -0.018453512321427112
+          }
+        },
+        "answers": {
+          "faithfulness": 0.5384615384615384,
+          "faithfulness_reviewed": 13,
+          "answers_with_claims": 13,
+          "answerable_response_rate": 0.6,
+          "abstention_correctness": 0.8,
+          "citation_validity": 1.0,
+          "pipeline_errors": 0,
+          "latency_p50_ms": 17611.01373499696,
+          "latency_p95_ms": 28560.254060602165
+        }
+      },
+      "delta": {
+        "embedding": {
+          "paraphrase_mean_cosine": 0.0,
+          "unrelated_mean_cosine": 0.0,
+          "cosine_gap": 0.0,
+          "embedding_ms_per_chunk": 0.7831885618543311,
+          "repeat_max_absolute_difference": 0.0
+        },
+        "retrieval": {
+          "clean": {
+            "recall_at_3": -0.35,
+            "recall_at_5": -0.35,
+            "mrr": -0.2775,
+            "ndcg_at_5": -0.2968306505776612
+          },
+          "noisy": {
+            "recall_at_3": -0.35,
+            "recall_at_5": -0.35,
+            "mrr": -0.25000000000000006,
+            "ndcg_at_5": -0.27618595071429153
+          },
+          "noise_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.02749999999999997,
+            "ndcg_at_5": 0.020644699863369698
+          }
+        },
+        "answers": {
+          "faithfulness": -0.15384615384615385,
+          "faithfulness_reviewed": 0,
+          "answers_with_claims": 0,
+          "answerable_response_rate": 0.0,
+          "abstention_correctness": 0.0,
+          "citation_validity": 0.0,
+          "pipeline_errors": 0,
+          "latency_p50_ms": -3086.9196280036704,
+          "latency_p95_ms": -9475.6269123987
+        }
+      },
+      "changed_questions": [
+        {
+          "id": "a3-01",
+          "before_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:5",
+            "academic-rules-handbook-jun-2026.pdf:20",
+            "grading-page.html:1"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:5",
+            "grading-page.html:1",
+            "batch-b-academic-rules-proposal.md:1"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "cf8b77e9e3bf4ba896b306de4c996db6",
+          "after_request_id": "c6b58f0a5aea4d5e9bc0698e6042d747",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.0,
+            "ndcg_at_5": 0.0
+          }
+        },
+        {
+          "id": "a3-02",
+          "before_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "academic-rules-handbook-jun-2026.pdf:10",
+            "academic-rules-handbook-jun-2026.pdf:9",
+            "academic-rules-handbook-jun-2026.pdf:28",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "student-handbook-jun-2026.pdf:38",
+            "student-handbook-jun-2026.pdf:29",
+            "student-handbook-jun-2026.pdf:37"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "54bf9666743642678ba196bcb32eb75a",
+          "after_request_id": "e1a077a06194431ea975dbf859877377",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -0.5,
+            "ndcg_at_5": -0.6309297535714575
+          }
+        },
+        {
+          "id": "a3-03",
+          "before_pages": [
+            "student-handbook-jun-2026.pdf:31",
+            "academic-rules-handbook-jun-2026.pdf:9",
+            "student-handbook-jun-2026.pdf:32",
+            "student-handbook-jun-2026.pdf:33",
+            "student-handbook-jun-2026.pdf:34"
+          ],
+          "after_pages": [
+            "student-handbook-jun-2026.pdf:31",
+            "student-handbook-jun-2026.pdf:32",
+            "student-handbook-jun-2026.pdf:33",
+            "student-handbook-jun-2026.pdf:34",
+            "student-handbook-jun-2026.pdf:37"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "352f50cfe0df4c3f9f938236e332bd68",
+          "after_request_id": "965ea813769e47e98a123c32f323396f",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.0,
+            "ndcg_at_5": 0.0
+          }
+        },
+        {
+          "id": "a3-04",
+          "before_pages": [
+            "student-handbook-jun-2026.pdf:33",
+            "student-handbook-jun-2026.pdf:18",
+            "student-handbook-jun-2026.pdf:34",
+            "academic-rules-handbook-jun-2026.pdf:9",
+            "student-handbook-jun-2026.pdf:31"
+          ],
+          "after_pages": [
+            "student-handbook-jun-2026.pdf:33",
+            "student-handbook-jun-2026.pdf:18",
+            "student-handbook-jun-2026.pdf:34",
+            "student-handbook-jun-2026.pdf:31",
+            "student-handbook-jun-2026.pdf:32"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "a016bbab3a504bbd8704c40545bc77f3",
+          "after_request_id": "521cf156cbc74f708d08065868be5826",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 1.0,
+            "mrr": 0.2,
+            "ndcg_at_5": 0.38685280723454163
+          }
+        },
+        {
+          "id": "a3-05",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:10",
+            "academic-rules-handbook-jun-2026.pdf:30",
+            "academic-rules-handbook-jun-2026.pdf:11",
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "grading-page.html:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "25c69bf878c948a7a06cefa6e1dd6cb1",
+          "after_request_id": "d03042eb1a8e4210878c68c736e09033",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-06",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:21",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "academic-rules-handbook-jun-2026.pdf:20",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "academic-rules-handbook-jun-2026.pdf:19"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "student-handbook-jun-2026.pdf:29"
+          ],
+          "before_answered": true,
+          "after_answered": false,
+          "before_request_id": "26931e1dbb3c47a68734a2ff5178501c",
+          "after_request_id": "6f9e87f7ae3a41a5bc27a4b8bd46028e",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.5,
+            "ndcg_at_5": 0.36907024642854247
+          }
+        },
+        {
+          "id": "a3-07",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:9",
+            "academic-rules-handbook-jun-2026.pdf:29",
+            "academic-rules-handbook-jun-2026.pdf:28",
+            "academic-rules-handbook-jun-2026.pdf:19",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "batch-b-academic-rules-proposal.md:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "abd8782e75e443fca4d894845c0227c8",
+          "after_request_id": "beb8cdf2c1f74f14a25f030e76229ca3",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-08",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:19",
+            "academic-rules-handbook-jun-2026.pdf:20",
+            "academic-rules-handbook-jun-2026.pdf:21",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:29"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:29",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:25"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "3614522df1cb436ab2e9d82a06a3d36f",
+          "after_request_id": "6529cbcc61e749b5bd22668b9e14da12",
+          "retrieval_delta": {
+            "recall_at_3": 1.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.75,
+            "ndcg_at_5": 0.5693234419266069
+          }
+        },
+        {
+          "id": "a3-09",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:19",
+            "student-handbook-jun-2026.pdf:29",
+            "academic-rules-handbook-jun-2026.pdf:28",
+            "academic-rules-handbook-jun-2026.pdf:7",
+            "academic-rules-handbook-jun-2026.pdf:32"
+          ],
+          "after_pages": [
+            "student-handbook-jun-2026.pdf:29",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "grading-page.html:1"
+          ],
+          "before_answered": false,
+          "after_answered": true,
+          "before_request_id": "761cb833c1194d98b3f24043cb5cf419",
+          "after_request_id": "b883724387cc4a6ea1acc3961e0c3685",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-10",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:22",
+            "academic-rules-handbook-jun-2026.pdf:22",
+            "academic-rules-handbook-jun-2026.pdf:17",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:4"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:4",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:19",
+            "prospectus-2026-academic-rules-and-regulations.pdf:1"
+          ],
+          "before_answered": true,
+          "after_answered": false,
+          "before_request_id": "8cc02aaf389b4d4a9befa1ddc8ffba1c",
+          "after_request_id": "2e963987857049268a9e08335951082b",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-12",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:23",
+            "academic-rules-handbook-jun-2026.pdf:29",
+            "academic-rules-handbook-jun-2026.pdf:17",
+            "academic-rules-handbook-jun-2026.pdf:22",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:29",
+            "student-handbook-jun-2026.pdf:28",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "faculty-entrepreneurship-and-technical-start-ups-policy.pdf:7"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "ae2ccfbf2ec645d9b3ebf1d604994cdd",
+          "after_request_id": "faf7295a3833479081c2eb8625aa0c23",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-13",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:23",
+            "academic-rules-handbook-jun-2026.pdf:29",
+            "academic-rules-handbook-jun-2026.pdf:22",
+            "academic-rules-handbook-jun-2026.pdf:17",
+            "student-handbook-jun-2026.pdf:18"
+          ],
+          "after_pages": [
+            "student-handbook-jun-2026.pdf:18",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "student-handbook-jun-2026.pdf:29",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "before_answered": false,
+          "after_answered": true,
+          "before_request_id": "20208b0f58aa490ba62d2354b454f4bd",
+          "after_request_id": "e5924499af1d41fea24c101bd4d05202",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-14",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:8",
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "academic-rules-handbook-jun-2026.pdf:32",
+            "academic-rules-handbook-jun-2026.pdf:7",
+            "academic-rules-handbook-jun-2026.pdf:9"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "student-handbook-jun-2026.pdf:29",
+            "student-handbook-jun-2026.pdf:11",
+            "prospectus-2026-academic-rules-and-regulations.pdf:4",
+            "student-handbook-jun-2026.pdf:38"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "9d4acd8a560e461f9bdd9a3c228c6e6f",
+          "after_request_id": "0fdbfcb87f6a40c992d267b3d72a4e3a",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.5,
+            "ndcg_at_5": 0.36907024642854247
+          }
+        },
+        {
+          "id": "a3-15",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:25",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "grading-page.html:1",
+            "academic-rules-handbook-jun-2026.pdf:13",
+            "academic-rules-handbook-jun-2026.pdf:11"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "grading-page.html:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "3ece7a56aea94ada86fddb4e2a7158de",
+          "after_request_id": "180b39de81464b5c8aac54f14921a757",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-16",
+          "before_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "academic-rules-handbook-jun-2026.pdf:38",
+            "academic-rules-handbook-jun-2026.pdf:37",
+            "academic-rules-handbook-jun-2026.pdf:7",
+            "grading-page.html:1"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "grading-page.html:1",
+            "student-handbook-jun-2026.pdf:46",
+            "student-handbook-jun-2026.pdf:27",
+            "fee-structure-page.html:1"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "a914f9f890dd4a698cf46584910d583d",
+          "after_request_id": "e95bfc9a8cf84e5c8de21a761dc0dac5",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.0,
+            "ndcg_at_5": 0.0
+          }
+        },
+        {
+          "id": "a3-22",
+          "before_pages": [
+            "annual-report-2023-24.pdf:85",
+            "academic-rules-handbook-jun-2026.pdf:38",
+            "student-handbook-jun-2026.pdf:47",
+            "annual-report-2023-24.pdf:79",
+            "academic-rules-handbook-jun-2026.pdf:10"
+          ],
+          "after_pages": [
+            "annual-report-2023-24.pdf:85",
+            "student-handbook-jun-2026.pdf:47",
+            "annual-report-2023-24.pdf:79",
+            "annual-report-2023-24.pdf:40",
+            "annual-report-2023-24.pdf:1"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "0e73d214801c45a39723015268732211",
+          "after_request_id": "f456dca021ac4ab9962e41f908406e02",
+          "retrieval_delta": null
+        }
+      ]
+    },
+    {
+      "before": {
+        "embedding": {
+          "paraphrase_mean_cosine": 0.7537655637522667,
+          "unrelated_mean_cosine": 0.40506805145474,
+          "cosine_gap": 0.34869751229752666,
+          "embedding_ms_per_chunk": 234.88115999998627,
+          "repeat_max_absolute_difference": 0.0
+        },
+        "retrieval": {
+          "clean": {
+            "recall_at_3": 0.85,
+            "recall_at_5": 0.9,
+            "mrr": 0.7125,
+            "ndcg_at_5": 0.760812753975107
+          },
+          "noisy": {
+            "recall_at_3": 0.85,
+            "recall_at_5": 0.9,
+            "mrr": 0.66,
+            "ndcg_at_5": 0.7217145417903101
+          },
+          "noise_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": -0.05249999999999999,
+            "ndcg_at_5": -0.03909821218479681
+          }
+        },
+        "answers": {
+          "faithfulness": 0.6923076923076923,
+          "faithfulness_reviewed": 13,
+          "answers_with_claims": 13,
+          "answerable_response_rate": 0.6,
+          "abstention_correctness": 0.8,
+          "citation_validity": 1.0,
+          "pipeline_errors": 0,
+          "latency_p50_ms": 20884.427910998056,
+          "latency_p95_ms": 34715.94686399911
+        }
+      },
+      "after": {
+        "embedding": {
+          "paraphrase_mean_cosine": 0.7537655637522667,
+          "unrelated_mean_cosine": 0.40506805145474,
+          "cosine_gap": 0.34869751229752666,
+          "embedding_ms_per_chunk": 226.17987268768047,
+          "repeat_max_absolute_difference": 0.0
+        },
+        "retrieval": {
+          "clean": {
+            "recall_at_3": 0.5,
+            "recall_at_5": 0.55,
+            "mrr": 0.435,
+            "ndcg_at_5": 0.4639821033974457
+          },
+          "noisy": {
+            "recall_at_3": 0.5,
+            "recall_at_5": 0.55,
+            "mrr": 0.41,
+            "ndcg_at_5": 0.4455285910760186
+          },
+          "noise_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": -0.025000000000000022,
+            "ndcg_at_5": -0.018453512321427112
+          }
+        },
+        "answers": {
+          "faithfulness": 0.5384615384615384,
+          "faithfulness_reviewed": 13,
+          "answers_with_claims": 13,
+          "answerable_response_rate": 0.6,
+          "abstention_correctness": 0.8,
+          "citation_validity": 1.0,
+          "pipeline_errors": 0,
+          "latency_p50_ms": 17439.760998000565,
+          "latency_p95_ms": 24047.87840719654
+        }
+      },
+      "delta": {
+        "embedding": {
+          "paraphrase_mean_cosine": 0.0,
+          "unrelated_mean_cosine": 0.0,
+          "cosine_gap": 0.0,
+          "embedding_ms_per_chunk": -8.701287312305794,
+          "repeat_max_absolute_difference": 0.0
+        },
+        "retrieval": {
+          "clean": {
+            "recall_at_3": -0.35,
+            "recall_at_5": -0.35,
+            "mrr": -0.2775,
+            "ndcg_at_5": -0.2968306505776612
+          },
+          "noisy": {
+            "recall_at_3": -0.35,
+            "recall_at_5": -0.35,
+            "mrr": -0.25000000000000006,
+            "ndcg_at_5": -0.27618595071429153
+          },
+          "noise_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.02749999999999997,
+            "ndcg_at_5": 0.020644699863369698
+          }
+        },
+        "answers": {
+          "faithfulness": -0.15384615384615385,
+          "faithfulness_reviewed": 0,
+          "answers_with_claims": 0,
+          "answerable_response_rate": 0.0,
+          "abstention_correctness": 0.0,
+          "citation_validity": 0.0,
+          "pipeline_errors": 0,
+          "latency_p50_ms": -3444.6669129974907,
+          "latency_p95_ms": -10668.068456802572
+        }
+      },
+      "changed_questions": [
+        {
+          "id": "a3-01",
+          "before_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:5",
+            "academic-rules-handbook-jun-2026.pdf:20",
+            "grading-page.html:1"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:5",
+            "grading-page.html:1",
+            "batch-b-academic-rules-proposal.md:1"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "345dd2a8c79e43f4945d575d7dc37548",
+          "after_request_id": "9d5c9c0a0af141d9af571c7dc99afa62",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.0,
+            "ndcg_at_5": 0.0
+          }
+        },
+        {
+          "id": "a3-02",
+          "before_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "academic-rules-handbook-jun-2026.pdf:10",
+            "academic-rules-handbook-jun-2026.pdf:9",
+            "academic-rules-handbook-jun-2026.pdf:28",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "student-handbook-jun-2026.pdf:38",
+            "student-handbook-jun-2026.pdf:29",
+            "student-handbook-jun-2026.pdf:37"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "5e1b7f530b68444abb4fe40678977224",
+          "after_request_id": "78035cadd5704b7dac2e5d13d1b27d02",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -0.5,
+            "ndcg_at_5": -0.6309297535714575
+          }
+        },
+        {
+          "id": "a3-03",
+          "before_pages": [
+            "student-handbook-jun-2026.pdf:31",
+            "academic-rules-handbook-jun-2026.pdf:9",
+            "student-handbook-jun-2026.pdf:32",
+            "student-handbook-jun-2026.pdf:33",
+            "student-handbook-jun-2026.pdf:34"
+          ],
+          "after_pages": [
+            "student-handbook-jun-2026.pdf:31",
+            "student-handbook-jun-2026.pdf:32",
+            "student-handbook-jun-2026.pdf:33",
+            "student-handbook-jun-2026.pdf:34",
+            "student-handbook-jun-2026.pdf:37"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "d78375a10f4e4b11933a74ae750b9f4d",
+          "after_request_id": "c52563b6e2eb412e9c61e4f6f15ae94f",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.0,
+            "ndcg_at_5": 0.0
+          }
+        },
+        {
+          "id": "a3-04",
+          "before_pages": [
+            "student-handbook-jun-2026.pdf:33",
+            "student-handbook-jun-2026.pdf:18",
+            "student-handbook-jun-2026.pdf:34",
+            "academic-rules-handbook-jun-2026.pdf:9",
+            "student-handbook-jun-2026.pdf:31"
+          ],
+          "after_pages": [
+            "student-handbook-jun-2026.pdf:33",
+            "student-handbook-jun-2026.pdf:18",
+            "student-handbook-jun-2026.pdf:34",
+            "student-handbook-jun-2026.pdf:31",
+            "student-handbook-jun-2026.pdf:32"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "21c1b19a531e43599c669611b73e534c",
+          "after_request_id": "6177494991cd483bab378966097ff6c8",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 1.0,
+            "mrr": 0.2,
+            "ndcg_at_5": 0.38685280723454163
+          }
+        },
+        {
+          "id": "a3-05",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:10",
+            "academic-rules-handbook-jun-2026.pdf:30",
+            "academic-rules-handbook-jun-2026.pdf:11",
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "grading-page.html:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "c4205eeb65f34572b5a38f0c8493e2c6",
+          "after_request_id": "43813a00b6e3461f9c0a66f7828a37d5",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-06",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:21",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "academic-rules-handbook-jun-2026.pdf:20",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "academic-rules-handbook-jun-2026.pdf:19"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "student-handbook-jun-2026.pdf:29"
+          ],
+          "before_answered": true,
+          "after_answered": false,
+          "before_request_id": "f0fcd904ac54418e87ebc217ee4846cf",
+          "after_request_id": "82f66edbb55240548b1d41d1cb003e30",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.5,
+            "ndcg_at_5": 0.36907024642854247
+          }
+        },
+        {
+          "id": "a3-07",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:9",
+            "academic-rules-handbook-jun-2026.pdf:29",
+            "academic-rules-handbook-jun-2026.pdf:28",
+            "academic-rules-handbook-jun-2026.pdf:19",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "batch-b-academic-rules-proposal.md:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "b8cb446be6e042e0bcf1a6ae884c18ec",
+          "after_request_id": "b3e45a0d3c2b495693ed43cd3fadc786",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-08",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:19",
+            "academic-rules-handbook-jun-2026.pdf:20",
+            "academic-rules-handbook-jun-2026.pdf:21",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:29"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:29",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:25"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "bc2f66150c474634bcbe2b29c0a69b39",
+          "after_request_id": "6dd5676aeaee4017a67051c7591e77e0",
+          "retrieval_delta": {
+            "recall_at_3": 1.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.75,
+            "ndcg_at_5": 0.5693234419266069
+          }
+        },
+        {
+          "id": "a3-09",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:19",
+            "student-handbook-jun-2026.pdf:29",
+            "academic-rules-handbook-jun-2026.pdf:28",
+            "academic-rules-handbook-jun-2026.pdf:7",
+            "academic-rules-handbook-jun-2026.pdf:32"
+          ],
+          "after_pages": [
+            "student-handbook-jun-2026.pdf:29",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "grading-page.html:1"
+          ],
+          "before_answered": false,
+          "after_answered": true,
+          "before_request_id": "68e381e473624379bcccb83a29303f9b",
+          "after_request_id": "ba15957ffff04f50aa0fe567b8c47253",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-10",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:22",
+            "academic-rules-handbook-jun-2026.pdf:22",
+            "academic-rules-handbook-jun-2026.pdf:17",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:4"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:4",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:19",
+            "prospectus-2026-academic-rules-and-regulations.pdf:1"
+          ],
+          "before_answered": true,
+          "after_answered": false,
+          "before_request_id": "15343ee55e74439ea0f79c28ce2cfe6f",
+          "after_request_id": "0321b6dec57e4c799e0fb2c3f8d53147",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-12",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:23",
+            "academic-rules-handbook-jun-2026.pdf:29",
+            "academic-rules-handbook-jun-2026.pdf:17",
+            "academic-rules-handbook-jun-2026.pdf:22",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "student-handbook-jun-2026.pdf:29",
+            "student-handbook-jun-2026.pdf:28",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "faculty-entrepreneurship-and-technical-start-ups-policy.pdf:7"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "56928a55251d46b7b329137f9916bfdf",
+          "after_request_id": "bbaca118475f4c7b9973e13fb651ecea",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-13",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:23",
+            "academic-rules-handbook-jun-2026.pdf:29",
+            "academic-rules-handbook-jun-2026.pdf:22",
+            "academic-rules-handbook-jun-2026.pdf:17",
+            "student-handbook-jun-2026.pdf:18"
+          ],
+          "after_pages": [
+            "student-handbook-jun-2026.pdf:18",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "student-handbook-jun-2026.pdf:29",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "before_answered": false,
+          "after_answered": true,
+          "before_request_id": "5a138cbb0ade48fdb99a6e93b0ea2ece",
+          "after_request_id": "1cba7fd8121247c38bdb0b8336f39d89",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-14",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:8",
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "academic-rules-handbook-jun-2026.pdf:32",
+            "academic-rules-handbook-jun-2026.pdf:7",
+            "academic-rules-handbook-jun-2026.pdf:9"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "student-handbook-jun-2026.pdf:29",
+            "student-handbook-jun-2026.pdf:11",
+            "prospectus-2026-academic-rules-and-regulations.pdf:4",
+            "student-handbook-jun-2026.pdf:38"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "0778e1277cb14ada938cc6229199e5ab",
+          "after_request_id": "25fb71473beb4b14959d773c711a627f",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.5,
+            "ndcg_at_5": 0.36907024642854247
+          }
+        },
+        {
+          "id": "a3-15",
+          "before_pages": [
+            "academic-rules-handbook-jun-2026.pdf:25",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "grading-page.html:1",
+            "academic-rules-handbook-jun-2026.pdf:13",
+            "academic-rules-handbook-jun-2026.pdf:11"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "grading-page.html:1",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2",
+            "prospectus-2026-academic-rules-and-regulations.pdf:3",
+            "prospectus-2026-academic-rules-and-regulations.pdf:2"
+          ],
+          "before_answered": false,
+          "after_answered": false,
+          "before_request_id": "91b1c541e1984445ab3f906fce712f8a",
+          "after_request_id": "21952ef58d174fae8b27bfe2cd643816",
+          "retrieval_delta": {
+            "recall_at_3": -1.0,
+            "recall_at_5": -1.0,
+            "mrr": -1.0,
+            "ndcg_at_5": -1.0
+          }
+        },
+        {
+          "id": "a3-16",
+          "before_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "academic-rules-handbook-jun-2026.pdf:38",
+            "academic-rules-handbook-jun-2026.pdf:37",
+            "academic-rules-handbook-jun-2026.pdf:7",
+            "grading-page.html:1"
+          ],
+          "after_pages": [
+            "prospectus-2026-academic-rules-and-regulations.pdf:1",
+            "grading-page.html:1",
+            "student-handbook-jun-2026.pdf:46",
+            "student-handbook-jun-2026.pdf:27",
+            "fee-structure-page.html:1"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "5662574ed3ab47e08e1726a484f68e79",
+          "after_request_id": "d4b2ba2923f645c29e2a0f749b015e27",
+          "retrieval_delta": {
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "mrr": 0.0,
+            "ndcg_at_5": 0.0
+          }
+        },
+        {
+          "id": "a3-22",
+          "before_pages": [
+            "annual-report-2023-24.pdf:85",
+            "academic-rules-handbook-jun-2026.pdf:38",
+            "student-handbook-jun-2026.pdf:47",
+            "annual-report-2023-24.pdf:79",
+            "academic-rules-handbook-jun-2026.pdf:10"
+          ],
+          "after_pages": [
+            "annual-report-2023-24.pdf:85",
+            "student-handbook-jun-2026.pdf:47",
+            "annual-report-2023-24.pdf:79",
+            "annual-report-2023-24.pdf:40",
+            "annual-report-2023-24.pdf:1"
+          ],
+          "before_answered": true,
+          "after_answered": true,
+          "before_request_id": "3a8ad0d2fdc1493abf209bcb202c4f12",
+          "after_request_id": "a7610f292e27433ba16f75382564afab",
+          "retrieval_delta": null
+        }
+      ]
+    }
+  ],
+  "compared_at": "2026-11-28T16:00:05.170350+00:00"
+}
