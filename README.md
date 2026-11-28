@@ -56,9 +56,11 @@ round trip and batching for a sample of up to 16 distinct retrieved chunks. Late
 measure the uncached end-to-end HTTP response. The result includes the per-metric differences between
 the two runs. Timing can vary with model warm-up, host load, and network overhead.
 
-Faithfulness uses human review. In the result's `faithfulness_review_items`, check whether every claim
-in each answer is supported by the supplied passages. Save an object keyed by the displayed hashes,
-with `supported` (boolean), `reviewer`, and `reason` for each item. Apply the labels to the saved run:
+For faithfulness, check whether every claim in each item in `faithfulness_review_items` is supported
+by the supplied passages. Save a JSON object keyed by the displayed hashes, with `supported` (boolean),
+`reviewer`, and `reason` for each item. Identify the actual reviewer or judge. If using an LLM judge,
+the brief also calls for at least eight independent human labels and a reported agreement rate.
+Apply the evaluation labels to the saved run:
 
 ```text
 python -m eval.run_ragops_eval --review-result eval/results/<run>.json --reviews eval/results/<labels>.json

@@ -1,0 +1,67 @@
+{
+  "42edf9752fd44f8fb57636dfd8fc86066fa3c4fd613868f53f7302ebbe347ce8": {
+    "supported": true,
+    "reason": "Prospectus p. 1 lists tutorials and seminars alongside lectures and labs.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "c6ce5eb79477f66b667f59ee4862330d6e07ecd441ce76ffc65c7c7754e07951": {
+    "supported": false,
+    "reason": "The retrieved loan table specifies two weeks for undergraduates. It supports PKR 10 per item per day, but the answer adds an unsupported five-day figure.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "7d0fa3a7ed11b419ee164638289bddfab5e95401b2295572464b1a6f0f4a8b40": {
+    "supported": false,
+    "reason": "Prospectus p. 2 reserves the two-course exception for the campus director.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "7576200defb8df76df6301579fbe3da6a40fc69ad3e1a15514da6294261d90a8": {
+    "supported": true,
+    "reason": "Prospectus p. 2 distinguishes initial registration through the Academic Office from later online registration.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "ffb7231b3866dfea2f1d362a62aee1e437ab95d1e21df4afeb2239a68734d111": {
+    "supported": true,
+    "reason": "Academic Rules Handbook p. 22, Rule 4.18 allows up to two semesters.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "8dfcdb8198d32bcf286e3807f1d17ce25a2f25854babe33d35866ae9c491a381": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 requires students to carry their NU ID cards.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "cd5c0cf2b64bb8b573af3cf2dbff57e86ab3c1273e2bfe07ee465f852f1032ff": {
+    "supported": true,
+    "reason": "Academic Rules Handbook p. 23 gives the last day of the makeup week as the withdrawal deadline.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "a5c26cbfa817831ab77eebc8a8717c7632b80067c9483c7635fc85e0e52166af": {
+    "supported": false,
+    "reason": "Prospectus p. 1 converts one lab credit into three hours of actual weekly lab work.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "767697cdd2ba3612a814b548167e35ad74b9618c8dd28484f69ae07dc6fd1667": {
+    "supported": false,
+    "reason": "Prospectus p. 1 explicitly permits either English or Urdu for this examination.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "3847232c2d17d4590119d37aaad740b8dbe7a81b9c205702fc3d54b1374a81a2": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 authorizes library staff to ask people to leave when their conversation disturbs others.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "5e8b1d8fa6ae9776e0fc0587716ed89ab8fd9915db3c4e8a9c41d3164811318f": {
+    "supported": true,
+    "reason": "Annual report p. 65 supports the Lahore comparison and both counts that were stated. The answer omits the requested Lahore count.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "76cdc502049abf44a9e88521dbefa3bb5a7ede264aef914a050803de121d3b01": {
+    "supported": true,
+    "reason": "Student Handbook p. 32 says reference material will not be issued. The answer leaves the renewal question unanswered.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "f494397b32efa54e6022997eac36dc5ffa7c3ff482604a85db3895a85e457e15": {
+    "supported": true,
+    "reason": "None of the returned evidence establishes the future departure time, so the textual statement of insufficient evidence is grounded. Abstention metadata is scored separately.",
+    "reviewer": "Codex (LLM judge)"
+  }
+}

@@ -83,6 +83,36 @@ diagnostic also records the embedding metrics and the typo comparison. Full answ
 requires both complete, team-reviewed evaluation runs.
 [Diagnostic result](../eval/results/cluster-component-drift-diagnostic.json)
 
+## Measured offline evaluation
+
+| Baseline metric | Run 1 | Run 2 |
+| --- | ---: | ---: |
+| Embedding cosine gap | 0.34870 | 0.34870 |
+| Embedding time per chunk | 252.05 ms | 234.88 ms |
+| Maximum repeated-embedding difference | 0 | 0 |
+| Retrieval recall@3 | 0.85 | 0.85 |
+| Retrieval recall@5 | 0.90 | 0.90 |
+| Retrieval MRR | 0.71250 | 0.71250 |
+| Retrieval nDCG@5 | 0.76081 | 0.76081 |
+| Faithfulness, Codex judge | 9 of 13 | 9 of 13 |
+| Correct abstentions | 4 of 5 | 4 of 5 |
+| Answerable questions answered | 12 of 20 | 12 of 20 |
+| Citation validity | 1.00 | 1.00 |
+| Latency p50 | 20.70 s | 20.88 s |
+| Latency p95 | 38.04 s | 34.72 s |
+| Pipeline errors | 0 | 0 |
+
+Both runs used seed 4032 and the same 25 questions. Typos left recall unchanged but reduced MRR
+by 0.05250 and nDCG@5 by 0.03910 in both runs. Embedding time fell by 17.17 ms per chunk and
+answer p95 fell by 3.32 s in the second run. The measured rankings and answer scores stayed
+the same. The fixed seed controls sampling. Host load and model readiness can still affect latency.
+
+Codex checked the claims against the retrieved passages. That review found factual errors even
+when the citation metadata matched the retrieved pages. The independent human agreement rate
+is pending.
+[Baseline results](../eval/results/scored-baseline-261128142102.json) ·
+[Faithfulness labels](../eval/results/assignment3-baseline-faithfulness-labels.json)
+
 ### Observed cluster behavior
 
 An intentionally unavailable collection stopped the local API rollout. Kubernetes restored the
@@ -158,9 +188,9 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 
 ### Evidence still to add
 
-The graded comparison uses two seeded runs per configuration on one frozen 25-question golden
-set. Eight questions have been manually reviewed. The remaining evidence includes measured
-faithfulness, human agreement with the LLM judge, release decisions and the full Batch B comparison.
+The baseline completed two seeded runs on the frozen 25-question golden set. Eight questions
+have been manually reviewed. The remaining evidence includes the candidate runs, release
+decisions, the full Batch B comparison and human agreement with the LLM judge.
 
 ## Contributions and AI statement
 
@@ -178,7 +208,7 @@ reviewed.
 
 ## Screenshot appendix
 
-The appendix includes Batch B verification and zero re-embedding, the pilot embedding and
-retrieval diagnostic, both fixture gate logs, the full canary trace and prompt reconstruction,
-pilot coverage before and after expansion, and the Kubernetes inventory, ingestion and rollback.
-The full three-level evaluation, graded gate outcomes and final rollout evidence remain pending.
+The appendix includes Batch B verification and zero re-embedding, the baseline three-level
+evaluation and completed Job log, both fixture gate logs, the canary trace and prompt
+reconstruction, pilot coverage before and after expansion, and Kubernetes ingestion and rollback.
+The graded gate outcomes and final rollout evidence remain pending.

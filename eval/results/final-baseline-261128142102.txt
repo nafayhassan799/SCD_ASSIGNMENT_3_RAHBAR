@@ -1,0 +1,38 @@
+Run 1/2: 25 questions
+Run 2/2: 25 questions
+
+Metric                                        Run 1        Run 2 Run 2 - Run 1
+embedding
+  paraphrase_mean_cosine                    0.75377      0.75377            0
+  unrelated_mean_cosine                     0.40507      0.40507            0
+  cosine_gap                                 0.3487       0.3487            0
+  embedding_ms_per_chunk                     252.05       234.88      -17.166
+  repeat_max_absolute_difference                  0            0            0
+retrieval
+  clean
+    recall_at_3                                0.85         0.85            0
+    recall_at_5                                 0.9          0.9            0
+    mrr                                      0.7125       0.7125            0
+    ndcg_at_5                               0.76081      0.76081            0
+  noisy
+    recall_at_3                                0.85         0.85            0
+    recall_at_5                                 0.9          0.9            0
+    mrr                                        0.66         0.66            0
+    ndcg_at_5                               0.72171      0.72171            0
+  noise_delta
+    recall_at_3                                   0            0            0
+    recall_at_5                                   0            0            0
+    mrr                                     -0.0525      -0.0525            0
+    ndcg_at_5                             -0.039098    -0.039098            0
+answers
+  faithfulness                              pending      pending      pending
+  faithfulness_reviewed                           0            0            0
+  answers_with_claims                            13           13            0
+  answerable_response_rate                      0.6          0.6            0
+  abstention_correctness                        0.8          0.8            0
+  citation_validity                               1            1            0
+  pipeline_errors                                 0            0            0
+  latency_p50_ms                              20698        20884       186.49
+  latency_p95_ms                              38036        34716      -3319.9
+
+Results saved to /artifacts/eval/results/final-baseline-261128142102-qn79h.json
