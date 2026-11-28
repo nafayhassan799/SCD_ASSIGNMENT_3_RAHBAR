@@ -117,22 +117,26 @@ is pending.
 
 ## Measured release decision
 
-| Metric | Baseline top-k 5 | Restrictive top-k 1 |
-| --- | --- | --- |
-| Embedding cosine gap, both runs | 0.3487 | 0.3487 |
-| Recall@5, both runs | 90% | 55% |
-| Recall@5 after typos, both runs | 90% | 45% |
-| Faithfulness, both runs | 69.2% | 64.7% |
-| Correct abstention, both runs | 80% | 80% |
-| Answerable response rate, both runs | 60% | 80% |
-| Citation validity, both runs | 100% | 100% |
-| p95 latency, runs 1 and 2 | 38.04 s and 34.72 s | 24.30 s and 18.10 s |
+| Metric | Baseline top-k 5 | Restrictive top-k 1 | Expanded top-k 6 |
+| --- | --- | --- | --- |
+| Embedding cosine gap, both runs | 0.3487 | 0.3487 | 0.3487 |
+| Recall@5, both runs | 90% | 55% | 90% |
+| Recall@5 after typos, both runs | 90% | 45% | 90% |
+| Faithfulness, both runs | 69.2% | 64.7% | 64.3% |
+| Correct abstention, both runs | 80% | 80% | 80% |
+| Answerable response rate, both runs | 60% | 80% | 65% |
+| Citation validity, both runs | 100% | 100% | 100% |
+| p95 latency, runs 1 and 2 | 38.04 s and 34.72 s | 24.30 s and 18.10 s | 23.38 s and 23.16 s |
 
 Kubernetes rejected top-k 1 in both seeded runs. It fell below the 88% minimum recall@5 and
-90% minimum faithfulness despite improving latency and producing more answers. The live
-deployment kept top-k 5. Top-k 6 is still under evaluation.
+90% minimum faithfulness despite improving latency and producing more answers. Kubernetes
+also rejected top-k 6 in both runs. It passed the retrieval, latency and abstention thresholds
+while missing the faithfulness floor. The live deployment remained on top-k 5, collection
+`rahbar` and embedding version `0a109f422b47`. The passing gate example uses saved fixture scores.
 [Measured top-k 1 gate](../eval/results/grade-top-k-1-261128152003.json) ·
-[Scored top-k 1 runs](../eval/results/scored-top-k-1-261128151018.json)
+[Scored top-k 1 runs](../eval/results/scored-top-k-1-261128151018.json) ·
+[Measured top-k 6 gate](../eval/results/grade-top-k-6-261128153944.json) ·
+[Scored top-k 6 runs](../eval/results/scored-top-k-6-261128151915.json)
 
 ### Observed cluster behavior
 
@@ -214,9 +218,9 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 
 ### Evidence still to add
 
-The baseline and top-k 1 each completed two seeded runs on the frozen 25-question golden set.
-Eight questions have been manually reviewed. The remaining evidence includes the top-k 6
-decision, the full Batch B comparison and human agreement with the LLM judge.
+The baseline and both candidates completed two seeded runs on the frozen 25-question golden set.
+Eight questions have been manually reviewed. The remaining evidence includes the full Batch B
+comparison and human agreement with the LLM judge.
 
 ## Contributions and AI statement
 
@@ -237,5 +241,5 @@ reviewed.
 The appendix includes Batch B verification and zero re-embedding, the baseline three-level
 evaluation and completed Job log, both fixture gate logs, the canary trace and prompt
 reconstruction, reviewed coverage before and after expansion, and Kubernetes ingestion and rollback.
-The appendix shows the measured top-k 1 rejection. The top-k 6 decision and any resulting
-promotion remain pending.
+The appendix shows both measured candidate rejections and the live deployment's settings
+after those decisions.

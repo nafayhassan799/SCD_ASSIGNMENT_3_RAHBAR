@@ -1,0 +1,7 @@
+GATE FAILED: reject candidate
+TOP_K 5 -> 6
+Run 1: 9/10 checks passed
+  faithfulness: 0.6428571428571429 (at_least 0.9)
+Run 2: 9/10 checks passed
+  faithfulness: 0.6428571428571429 (at_least 0.9)
+All three evaluation levels and metric deltas saved to /artifacts/eval/results/grade-top-k-6-261128153944-52cpr-gate.json

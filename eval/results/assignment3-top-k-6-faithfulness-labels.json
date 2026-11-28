@@ -1,0 +1,72 @@
+{
+  "fbfb2a960ac611c9b2b3cdac65985b623822f5ea0f0a2201ff779d01110a70b0": {
+    "supported": false,
+    "reason": "The six retrieved passages discuss FYP-I eligibility, semester registration and grading. None supplies the general rule for passing all course prerequisites.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "1d089c1e0351d5e3645059497efb39d85800f81dbd970c0475d087e3363e7122": {
+    "supported": true,
+    "reason": "Prospectus p. 1 and Academic Rules Handbook p. 10 explicitly include lectures, labs, tutorials and seminars in the attendance rule.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "2ca6c427a4c81cdbe330c4ca2a2c63dd67f1522731384ffa14578c19f45c8e97": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 gives the minimum of three people, the one-hour slot and possible extension when there is no other booking.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "e3e020a178371dac72b549aa52a19f7bad37b2d29c9d2e452f17c5d46687a7a2": {
+    "supported": false,
+    "reason": "The undergraduates row is four items for two weeks with PKR 10 per item per day. The answer confuses numbers in the fine columns with the loan limit and period.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "fea5dfea2f25cb611019f6c732a0acfe194c1487ff4f0c20fb0430faa8f21d9a": {
+    "supported": true,
+    "reason": "Academic Rules Handbook p. 10, Rule 1.25 says bachelor\u2019s graduation requires a 2.00 CGPA.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "ffb7231b3866dfea2f1d362a62aee1e437ab95d1e21df4afeb2239a68734d111": {
+    "supported": true,
+    "reason": "Academic Rules Handbook p. 22, Rule 4.18 explicitly permits a freeze of up to two semesters.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "74ee24517c476c2f2211bfc6e1175fbf810bc55249c4f79df7c1c735ad66cdb1": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 requires an NU ID card at library entry.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "7c37b330f0bc31abb026fc2426dc1ec9cacea767f61c997e6a12e2e0a479fc4a": {
+    "supported": true,
+    "reason": "Academic Rules Handbook p. 23, Rule 4.25 gives the last day of the makeup week.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "24baed50a29400da9471d2939ab6688fc6e3c09f45b52fc4506a0a2412a95425": {
+    "supported": false,
+    "reason": "The prospectus gives three weekly lecture hours and three weekly lab hours. A bare one confuses lab credits with hours and does not state either requested quantity.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "a7caa27c538885660e6a9f559d6b026e94722402b1b63139984f2ca114e2979f": {
+    "supported": true,
+    "reason": "Rule 5.11 on Academic Rules Handbook p. 25 confirms that the new grade is used for repeating the same failed course.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "a957f32d757b188d29a3846a7d410480cc83e9cbefa8ecd5fb0a3298e8d4f7ae": {
+    "supported": false,
+    "reason": "Prospectus p. 1 explicitly permits the Religious and Islamic Studies examination in English or Urdu.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "8d000fe081fec3ba09553737055bb10f6c67f875460e5354a91bfb15a7d52fc7": {
+    "supported": false,
+    "reason": "Annual report 2023\u201324 p. 65 gives Lahore 132 and Islamabad 119. Neither the ranking nor the stated counts matches that evidence.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "cee83cb7c469450c104febb962e2adb84b5921d5b80a08d648bacb5409608d69": {
+    "supported": true,
+    "reason": "Student Handbook p. 32 says reference material will not be issued. The answer omits the waiting-list question.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "482c97d2c017906c4f83e0702554e9f08a2353ca4178500d958d4f9c294bed41": {
+    "supported": true,
+    "reason": "The retrieved material describes general facilities and has no date-specific cafeteria menu. The response accurately reports the evidence gap.",
+    "reviewer": "Codex (LLM judge)"
+  }
+}
