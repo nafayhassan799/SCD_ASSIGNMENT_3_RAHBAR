@@ -54,18 +54,20 @@ the instruction separately.
 
 ### Observed query coverage
 
-| Cosine floor | Original golden set | Expanded set | 85% coverage gate |
-| --- | ---: | ---: | --- |
-| 0.75, starting point | 19 of 40 | 27 of 40 | Reject |
-| 0.64, calibrated on baseline simulated queries | 27 of 40 | 36 of 40 | Pass |
+| Reviewed golden set | Queries covered | 85% coverage gate |
+| --- | ---: | --- |
+| Original 25 questions | 22 of 40 (55.0%) | Reject |
+| With six topic additions | 31 of 40 (77.5%) | Reject |
+| With twelve topic additions | 40 of 40 (100.0%) | Pass |
 
-Both runs used the same 40 simulated queries and the deployment's `nomic-embed-text` model.
-The selected floor is the lowest setting on the tested grid with at most one baseline match
-among the 12 held-out queries. Treat the calibration as specific to this simulated query set.
-The four remaining gaps include two lost-property queries, one registration query and one
-campus rules query.
-[Starting run](../eval/results/coverage-20261126T090713826742Z.json) ·
-[Calibrated run](../eval/results/coverage-20261126T090828016099Z.json)
+Every run used the same 40 simulated queries and the deployment's `nomic-embed-text` model at
+the pilot-calibrated cosine floor of 0.64. The initial six additions targeted emerging topics.
+Afterward, the uncovered queries grouped into course registration, attendance, academic standing,
+campus rules and lost property. Six more questions addressed those topics. The full expansion
+increased coverage by 45 percentage points on this log. The additions were chosen from observed
+gaps, so the 100% score measures coverage on the simulated log used to guide the expansion.
+[Six additions](../eval/results/coverage-20261128T145900974901Z.json) ·
+[Twelve additions](../eval/results/coverage-20261128T145937260072Z.json)
 
 ### Observed retrieval drift
 
@@ -210,5 +212,5 @@ reviewed.
 
 The appendix includes Batch B verification and zero re-embedding, the baseline three-level
 evaluation and completed Job log, both fixture gate logs, the canary trace and prompt
-reconstruction, pilot coverage before and after expansion, and Kubernetes ingestion and rollback.
+reconstruction, reviewed coverage before and after expansion, and Kubernetes ingestion and rollback.
 The graded gate outcomes and final rollout evidence remain pending.
