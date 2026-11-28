@@ -101,29 +101,29 @@ share of answerable questions answered. The fixture result checks the release me
 | Workload | Pilot observation | Requests and limits |
 | --- | --- | --- |
 | API | An evaluation API pod reached 167 MiB. | Request 250 mCPU and 256 MiB. Limit 500 mCPU and 768 MiB. |
-| Chroma | 20 mCPU and 561 MiB after loading multiple collections. | Request 100 mCPU and 640 MiB. Limit 1 CPU and 1 GiB. |
+| Chroma | 561 MiB in the pilot and 941 MiB during the graded baseline. | Request 100 mCPU and 1 GiB. Limit 1 CPU and 2 GiB. |
 | Ingestion Job | 589.20 mCPU in one sample and 222 MiB in another. | Request 100 mCPU and 256 MiB. Limit 700 mCPU and 1,200 MiB. |
-| Evaluation Job | Full-run resource measurement pending. | Request 100 mCPU and 128 MiB. Limit 500 mCPU and 512 MiB. |
+| Evaluation Job | 59 mCPU and 21 MiB early in the baseline. A later sample showed 24 MiB. | Request 100 mCPU and 128 MiB. Limit 500 mCPU and 512 MiB. |
 
-The Chroma memory request leaves room above the observed loaded sample. The ingestion Job can
-burst above its CPU request during indexing. These point-in-time samples leave peak usage unverified.
+The baseline brought Chroma close to its initial 1 GiB limit. The cluster resized the running
+container to a 1 GiB request and 2 GiB limit without a restart. The ingestion Job can burst above
+its CPU request during indexing. These samples measure usage at discrete moments during the run.
 [Post-ingestion sample](../eval/results/kubernetes-resources-after-b-pilot.txt) ·
 [Ingestion sample](../eval/results/kubernetes-resources-ingest-pilot.txt) ·
 [Indexer sample](../eval/results/resources-20261126T090908Z.json)
 
-### Trace diagnosis for Part B question a3-01
+### Trace diagnosis for Part B question a3-06
 
-The trace records collection `rahbar` with the superseded-document filter applied.
+The graded baseline trace records collection `rahbar` and the query about entering FYP-I with two courses missing.
 
-The highest-ranked passages came from page 2 of the prospectus.
+The Academic Rules Handbook page 21 mentions general approval by the Head of Department under Rule 4.12.
 
-The retrieved handbook chunk was from page 20, and the trace contains no handbook chunk from page 9.
+The same passage distinguishes the one-course exception in Rule 4.13 from the campus director's two-course exception in Rule 4.14.
 
-The citation validator rejected one model citation.
+The retrieved prospectus page 2 also gives two-course approval to the campus director.
 
-The API consequently abstained. In the separate Batch B canary trace, the retrieval guard also
-flagged and excluded the planted instruction.
-[Question trace](../traces/part-b-abstention-pilot.jsonl) ·
+The answer used the general approval language for the two-course case despite retrieving the specific exception.
+[Question trace](../traces/assignment3-baseline-fyp-approver.jsonl) ·
 [Canary trace](../traces/injection-canary-pilot.jsonl)
 
 ### Short answers
@@ -158,9 +158,9 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 
 ### Evidence still to add
 
-The graded comparison uses two seeded runs per evaluated configuration on one frozen 25-question
-golden set. The group must complete the golden-question and answer-faithfulness reviews before the
-measured release decision, final Batch B drift comparison and any gate-approved promotion.
+The graded comparison uses two seeded runs per configuration on one frozen 25-question golden
+set. Eight questions have been manually reviewed. The remaining evidence includes measured
+faithfulness, human agreement with the LLM judge, release decisions and the full Batch B comparison.
 
 ## Contributions and AI statement
 
@@ -172,9 +172,9 @@ measured release decision, final Batch B drift comparison and any gate-approved 
 The group is responsible for checking the golden questions and the generated answers against their evidence.
 GitHub repository [SCD_ASSIGNMENT_3_RAHBAR](https://github.com/nafayhassan799/SCD_ASSIGNMENT_3_RAHBAR).
 
-**AI statement.** Codex assisted with implementation, evaluation preparation, test execution and
-report drafting. The screenshots display captured cluster output. Human reviews are pending in
-this draft.
+**AI statement.** Codex assisted with implementation, evaluation, test execution and report
+drafting. The screenshots display captured cluster output. Eight golden questions were manually
+reviewed.
 
 ## Screenshot appendix
 
