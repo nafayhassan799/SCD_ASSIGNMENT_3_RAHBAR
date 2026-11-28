@@ -117,23 +117,55 @@ flagged and excluded the planted instruction.
 [Question trace](../traces/part-b-abstention-pilot.jsonl) ·
 [Canary trace](../traces/injection-canary-pilot.jsonl)
 
+### Short answers
+
+**a. Verification.** Uniqueness caught three planted problems, two exact copies and one near copy.
+The injected instruction passed document verification. The retrieval guard flagged and excluded
+that instruction when the passage reached the query pipeline.
+
+**b. Testing levels.** The pilot embedding gap stayed at 0.349, and repeating the embedding
+produced a maximum difference of 0. After Batch B, retrieval recall@5 fell from 0.90 to 0.15
+because the current-version filter excluded the handbook pages referenced by the test questions.
+The embedding metric cannot reveal a document excluded by a retrieval filter.
+
+**c. Version history.** Superseded documents are archived and excluded from current retrieval.
+The restore demonstration reinstated the earlier rules by switching version metadata with zero
+new embeddings. Permanent deletion would remove the archived source and, if its chunks were
+also deleted, would require recovering and re-embedding that document before serving it again.
+
+**d. Metric confidence.** In the pilot, absolute p95 latency has the most uncertainty.
+A few slow requests can move the percentile in a small run. Model warm-up and CPU contention
+on the local cluster can also change it between runs with identical seeds.
+
+**e. Design choice.** Query coverage was the hardest to translate into a local threshold.
+The report applies the paper's coverage idea using the deployment's own embedding model.
+Calibrating on the simulated baseline and the 12 held-out queries moved the cosine floor from
+0.75 to 0.64. The coverage gate remains at 85 percent.
+
+**f. Kubernetes ownership.** The artifacts PVC persists documents, archived versions and reports.
+Chroma's StatefulSet and storage persist the index. A CronJob schedules the ingestion Job,
+whose indexer writes to the vector store. The release-gate ConfigMap supplies thresholds to the
+evaluation Job. Separate API Deployments and Services serve live and candidate traffic.
+
 ### Evidence still to add
 
-Include both team-reviewed Part B runs, the measured C release decision and a successful promotion
-if the gate passes. Compare all three Part B levels across Batch A and Batch B while keeping the
-golden set fixed. Explain remaining run-to-run variation and include the trace diagnosis in the
-final report.
-
-Answer the six brief prompts from the assignment using your measurements and implementation.
-Discuss which verification check caught the most issues and what slipped through. Contrast the
-three testing levels in one measured example. Explain how archived bytes support rollback,
-which metric is least dependable and why, and which RAGOps design choice was hardest to apply.
-Map ownership of persistence, scheduling, release thresholds and serving to the Kubernetes objects.
+The graded comparison requires two seeded runs per evaluated configuration on one frozen,
+team-reviewed golden set. The resulting answers also need faithfulness review before the
+measured release decision, final Batch B drift comparison and any gate-approved promotion.
 
 ## Contributions and AI statement
 
-Fill the contribution table with each member's verified commits and actual work. Add the team's
-two- or three-line AI statement. Verify that both members can explain the whole system.
+| Member | Assigned parts | Assigned responsibilities |
+| --- | --- | --- |
+| Irtaza Abid (24i-3085) | A, D and F | Verify and incrementally index documents, validate traces and guardrail evidence, and demonstrate Kubernetes Jobs and rollback. |
+| Nafay Hassan (i243095) | B, C, E and G | Own the offline evaluation, release-gate comparison, drift and coverage analysis, and report assembly. |
+
+The group is responsible for authoring and reviewing the required golden questions.
+GitHub repository [SCD_ASSIGNMENT_3_RAHBAR](https://github.com/nafayhassan799/SCD_ASSIGNMENT_3_RAHBAR).
+
+**AI statement.** Codex assisted with implementation, test execution, report drafting and formatting
+screenshots from captured cluster output. The required group-authored questions and human reviews
+are pending in this draft.
 
 ## Screenshot appendix
 
