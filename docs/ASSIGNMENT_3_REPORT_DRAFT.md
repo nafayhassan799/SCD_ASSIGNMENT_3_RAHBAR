@@ -22,9 +22,9 @@ the final report and terminal screenshot appendix.
 | Quality | Measurement and threshold | Evidence |
 | --- | --- | --- |
 | Adaptability | Chunk embeddings on unchanged data must be zero. Deleted IDs must have zero live chunks. | Ingestion reports |
-| Monitorability | The gate limits recall@5 and p95 latency changes. The coverage gate uses the documented similarity and coverage thresholds. | Gate JSON and coverage JSON |
-| Observability | Look for the intentionally placed canary and answer or abstention guard actions. | Windowed metrics and the canary trace |
-| Traceability | Reconstruct the messages and context for a selected trace ID. Verify the collection and embedding version after rollback. | Full trace and reconstruction output |
+| Monitorability | Allow a recall@5 drop of at most 0.02 and p95 latency of at most 1.25 times baseline. Require coverage of at least 85% at a cosine floor of 0.64. | Release thresholds and measured pilot coverage |
+| Observability | Require at least one flag on the deliberate instruction canary and a corresponding guard action. Report similarity, abstention, cache behavior and p95 stage latency. | Windowed metrics and the canary trace |
+| Traceability | Reconstruct the messages and context for a selected trace ID. Require the previous collection and embedding version after rollback. | Full trace and reconstruction output |
 | Reliability | Use a zero-unavailable rolling update. Size the workload from observed CPU and memory. | Rollout status, rollback and resource measurements |
 
 ## Results and interpretation
@@ -90,16 +90,25 @@ previous Deployment revision, and the next recorded trace identified collection 
 embedding version `0a109f422b47`. That query abstained after the citation validator rejected one
 model citation. Its captured provider messages and retrieved chunk metadata are available for
 inspection. The fixture gate passed with its saved thresholds and failed after tightening the
-ConfigMap's p95 latency multiplier on the same fixture reports. Its numeric inputs are synthetic.
+ConfigMap's p95 latency multiplier on the same fixture reports. The failing limit was 105 ms
+against a fixture score of 110 ms. Both seeded runs must pass the actual gate. It requires at
+least 90% faithfulness and 95% citation validity, with no drop in correct abstentions or in the
+share of answerable questions answered. The fixture result checks the release mechanism.
 [Rollback transcript](../eval/results/kubernetes-rollback-pilot.txt) ·
 [Trace and prompt](../eval/results/cluster-rollback-prompt.json) ·
 [ConfigMap fixture run](../eval/results/cluster-gate-fixture-smoke.txt)
 
-The resource samples include 561 MiB for Chroma after multiple collections were loaded, 167 MiB for
-an evaluation API pod, and 589.20 millicores for the indexer during ingestion. The overlay sets
-Chroma's memory request to 640 MiB to allow room above the observed sample. Collect peak Job and
-serving measurements before finalizing the remaining resource decisions.
+| Workload | Pilot observation | Requests and limits |
+| --- | --- | --- |
+| API | An evaluation API pod reached 167 MiB. | Request 250 mCPU and 256 MiB. Limit 500 mCPU and 768 MiB. |
+| Chroma | 20 mCPU and 561 MiB after loading multiple collections. | Request 100 mCPU and 640 MiB. Limit 1 CPU and 1 GiB. |
+| Ingestion Job | 589.20 mCPU in one sample and 222 MiB in another. | Request 100 mCPU and 256 MiB. Limit 700 mCPU and 1,200 MiB. |
+| Evaluation Job | Full-run resource measurement pending. | Request 100 mCPU and 128 MiB. Limit 500 mCPU and 512 MiB. |
+
+The Chroma memory request leaves room above the observed loaded sample. The ingestion Job can
+burst above its CPU request during indexing. These point-in-time samples leave peak usage unverified.
 [Post-ingestion sample](../eval/results/kubernetes-resources-after-b-pilot.txt) ·
+[Ingestion sample](../eval/results/kubernetes-resources-ingest-pilot.txt) ·
 [Indexer sample](../eval/results/resources-20261126T090908Z.json)
 
 ### Trace diagnosis for Part B question a3-01
@@ -169,7 +178,7 @@ are pending in this draft.
 
 ## Screenshot appendix
 
-Capture A verification and zero re-embedding, B three-level summary, C gate fail and pass,
-D full trace and reconstruction, E coverage before and after, and F cluster inventory, Job logs,
-the ConfigMap threshold change, rollout status, undo and the trace after undo. Include each terminal
-command and all relevant output in the corresponding screenshot.
+The appendix includes Batch B verification and zero re-embedding, the pilot embedding and
+retrieval diagnostic, both fixture gate logs, the full canary trace and prompt reconstruction,
+pilot coverage before and after expansion, and the Kubernetes inventory, ingestion and rollback.
+The full three-level evaluation, graded gate outcomes and final rollout evidence remain pending.
