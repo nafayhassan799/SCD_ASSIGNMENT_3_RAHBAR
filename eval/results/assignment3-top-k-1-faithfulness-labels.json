@@ -1,0 +1,87 @@
+{
+  "d50bf8cae8f65731e5f960455441e6d5d96cb020ccfdff1ebf5d0752284a34c8": {
+    "supported": false,
+    "reason": "The single prospectus passage discusses specific FYP-I and semester rules. It does not establish the general prerequisite assertion.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "8b45f08c59bbb33cb6ae3c6cb5469df17be9b42c06f6aa10a9f1042b7c87a527": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 sets a minimum of three for booking a group study room. The answer omits extension rules.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "780c6d30d4402765e3605a7856da3467a2565310f6f539ca48dcb7c0430d90a1": {
+    "supported": true,
+    "reason": "Academic Rules Handbook p. 10, Rule 1.25 states the required CGPA is 2.00.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "37484c90435589638ffc0d03ad4a95dc45ac46b02b6c5f558ed77e4dce7c6069": {
+    "supported": true,
+    "reason": "Academic Rules Handbook p. 9, Rule 1.19 allows a maximum of two summer courses.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "777dc5dd08781e15d8879dc26e4f3af1d61b76105552bd99994a908ea2fb62bd": {
+    "supported": false,
+    "reason": "Academic Rules Handbook p. 19 states a general online procedure. It does not support the claim that first-semester students use the same channel under the prospectus.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "c64e28d64bd3c6ff676af4c6b225f6359dd46c4f40a1bd776016792595cfa43d": {
+    "supported": false,
+    "reason": "Academic Rules Handbook p. 19 gives the extra-course exception to final-year students, includes the FYP in the load, and caps students on warning at five.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "f2c0ea76ef89723f1c397de043b8a4d61b5327cc8ba80bd811d632b3ef647e20": {
+    "supported": true,
+    "reason": "The retrieved Academic Rules Handbook p. 22 passage states two semesters alongside the prescribed semester-freeze charges.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "2bf5d42de373553b6b81ee1f089b8bb6aebbcbf96dacdf7e9a8334e78cff410c": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 explicitly requires the NU ID card.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "5306ca12a0d67daee4560e68014866db2ac639c0026e72f1cadd880155c7e1c0": {
+    "supported": true,
+    "reason": "Academic Rules Handbook p. 23 says withdrawal closes on the last day of the makeup week.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "44abe0ad86694419117b0efe21daa10ae3798dee9e7fc7cceda27ef20bd95b3b": {
+    "supported": true,
+    "reason": "Academic Rules Handbook p. 23, Rule 4.26 prohibits course withdrawal for students receiving financial support.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "cf9664685c8c978c7344bd91b1f77d01c8cb5bf6887e6ad6df67a6f14685b33e": {
+    "supported": false,
+    "reason": "Academic Rules Handbook p. 8 defines one lab credit as three hours of practical work per week, rather than one.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "d8c804ac3f8f3b42851846b548cb4d44cdc8b2c8c748471ddbd9b753ee7aa5c2": {
+    "supported": false,
+    "reason": "Under Rule 5.11 only the new grade counts for a repeat of the same failed course. Both grades count when a different course replaces it.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "9ed83847bacf33257a93ef89d1669b9bfe28c91240eacff88528bf49affc82eb": {
+    "supported": true,
+    "reason": "Prospectus p. 1 explicitly permits English or Urdu in the Religious and Islamic Studies examination.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "ec5daefac062e30e4553ec3339c2b42176f73d2c8783d052c2a0dd2d97441861": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 allows staff to ask disruptive talkers to leave.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "ea9ec9470450fad3c0bee0373e787fe2be086206722c4d02335a045259c668c0": {
+    "supported": false,
+    "reason": "The response is an unresolved citation placeholder. The single passage is from the 2019\u201320 report and supplies no answer for 2023\u201324.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "4ae611723b0f535ac4f32269436edafaf5bb7e3c23ae0a38dec97638b90ae149": {
+    "supported": true,
+    "reason": "Student Handbook p. 33 supports a two-week undergraduate loan period. The response leaves both requested questions unanswered.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "eb84b823f33b9618d6ecd2b53ea6307e0c6ca1a78c3b736083953f1a9ee34a7d": {
+    "supported": true,
+    "reason": "The evidence gives no future shuttle timetable. The answer accurately states that the retrieved context is insufficient. Abstention correctness is scored separately.",
+    "reviewer": "Codex (LLM judge)"
+  }
+}

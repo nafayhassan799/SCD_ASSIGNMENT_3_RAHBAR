@@ -1,0 +1,9 @@
+GATE FAILED: reject candidate
+TOP_K 5 -> 1
+Run 1: 8/10 checks passed
+  recall_at_5: 0.55 (at_least 0.88)
+  faithfulness: 0.6470588235294118 (at_least 0.9)
+Run 2: 8/10 checks passed
+  recall_at_5: 0.55 (at_least 0.88)
+  faithfulness: 0.6470588235294118 (at_least 0.9)
+All three evaluation levels and metric deltas saved to /artifacts/eval/results/grade-top-k-1-261128152003-d6x7n-gate.json

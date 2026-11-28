@@ -115,6 +115,25 @@ is pending.
 [Baseline results](../eval/results/scored-baseline-261128142102.json) ·
 [Faithfulness labels](../eval/results/assignment3-baseline-faithfulness-labels.json)
 
+## Measured release decision
+
+| Metric | Baseline top-k 5 | Restrictive top-k 1 |
+| --- | --- | --- |
+| Embedding cosine gap, both runs | 0.3487 | 0.3487 |
+| Recall@5, both runs | 90% | 55% |
+| Recall@5 after typos, both runs | 90% | 45% |
+| Faithfulness, both runs | 69.2% | 64.7% |
+| Correct abstention, both runs | 80% | 80% |
+| Answerable response rate, both runs | 60% | 80% |
+| Citation validity, both runs | 100% | 100% |
+| p95 latency, runs 1 and 2 | 38.04 s and 34.72 s | 24.30 s and 18.10 s |
+
+Kubernetes rejected top-k 1 in both seeded runs. It fell below the 88% minimum recall@5 and
+90% minimum faithfulness despite improving latency and producing more answers. The live
+deployment kept top-k 5. Top-k 6 is still under evaluation.
+[Measured top-k 1 gate](../eval/results/grade-top-k-1-261128152003.json) ·
+[Scored top-k 1 runs](../eval/results/scored-top-k-1-261128151018.json)
+
 ### Observed cluster behavior
 
 An intentionally unavailable collection stopped the local API rollout. Kubernetes restored the
@@ -195,9 +214,9 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 
 ### Evidence still to add
 
-The baseline completed two seeded runs on the frozen 25-question golden set. Eight questions
-have been manually reviewed. The remaining evidence includes the candidate runs, release
-decisions, the full Batch B comparison and human agreement with the LLM judge.
+The baseline and top-k 1 each completed two seeded runs on the frozen 25-question golden set.
+Eight questions have been manually reviewed. The remaining evidence includes the top-k 6
+decision, the full Batch B comparison and human agreement with the LLM judge.
 
 ## Contributions and AI statement
 
@@ -218,4 +237,5 @@ reviewed.
 The appendix includes Batch B verification and zero re-embedding, the baseline three-level
 evaluation and completed Job log, both fixture gate logs, the canary trace and prompt
 reconstruction, reviewed coverage before and after expansion, and Kubernetes ingestion and rollback.
-The graded gate outcomes and final rollout evidence remain pending.
+The appendix shows the measured top-k 1 rejection. The top-k 6 decision and any resulting
+promotion remain pending.
