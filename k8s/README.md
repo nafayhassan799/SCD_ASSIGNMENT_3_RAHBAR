@@ -138,6 +138,11 @@ review file with `EVAL_REVIEWS` when replaying a known evaluation. To gate a sco
 on the PVC, pass `EVAL_EXISTING_RESULT` and the scored baseline. Edit the threshold ConfigMap and
 run the same gate under a different Job name to record changed behavior.
 
+If an evaluation stops after its first run, copy the incomplete report from the path printed in the
+Job log. Reuse it with `python -m scripts.final_evaluations <case> --resume-from <partial.json>`
+and the original golden, timing and review-policy arguments. The evaluator checks the input hashes,
+runtime configuration and embedding timing sample before combining the two runs.
+
 ```sh
 python scripts/render_eval_job.py gate-k6 --set EVAL_BASELINE=/artifacts/eval/results/baseline-scored.json --set EVAL_EXISTING_RESULT=/artifacts/eval/results/k6-scored.json | kubectl apply -f -
 kubectl -n rahbar logs -f job/gate-k6

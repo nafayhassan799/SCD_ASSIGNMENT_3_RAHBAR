@@ -33,6 +33,19 @@ def kubectl(context: str, *args: str, payload: str | None = None) -> str:
     return process.stdout.strip()
 
 
+def evaluation_status(context: str, name: str) -> dict:
+    transient = ("timeout", "timed out", "connection lost", "context deadline exceeded",
+                 "unable to connect to the server")
+    for attempt in range(6):
+        try:
+            output = kubectl(context, "--request-timeout=15s", "get", f"job/{name}", "-o", "json")
+            return json.loads(output)["status"]
+        except RuntimeError as error:
+            if attempt == 5 or not any(message in str(error).lower() for message in transient):
+                raise
+            time.sleep(5)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("case", choices=CASES)
@@ -41,6 +54,8 @@ def main() -> int:
     parser.add_argument("--allow-synthetic-authorship", action="store_true")
     parser.add_argument("--defer-question-review", action="store_true")
     parser.add_argument("--timing-from", type=Path, help="Downloaded baseline result for non-baseline cases")
+    parser.add_argument("--resume-from", type=Path,
+                        help="Downloaded incomplete report with the completed first run")
     parser.add_argument("--out", type=Path, default=Path("eval/results"))
     args = parser.parse_args()
     ctx = args.context
@@ -77,6 +92,9 @@ def main() -> int:
         if args.timing_from:
             kubectl(ctx, "cp", os.path.relpath(args.timing_from), f"corpus-loader:{remote}/baseline.json")
             overrides.append(f"EVAL_TIMING_FROM={remote}/baseline.json")
+        if args.resume_from:
+            kubectl(ctx, "cp", os.path.relpath(args.resume_from), f"corpus-loader:{remote}/partial.json")
+            overrides.append(f"EVAL_RESUME_FROM={remote}/partial.json")
         rendered = subprocess.check_output([sys.executable, "scripts/render_eval_job.py", name,
                                             *[part for setting in overrides for part in ("--set", setting)]],
                                            text=True)
@@ -88,7 +106,7 @@ def main() -> int:
         print(kubectl(ctx, "apply", "-f", "-", payload=json.dumps(job)), flush=True)
         # Wait in short intervals so a failed Job can be collected promptly.
         while True:
-            status = json.loads(kubectl(ctx, "get", f"job/{name}", "-o", "json"))["status"]
+            status = evaluation_status(ctx, name)
             conditions = {item["type"] for item in status.get("conditions", []) if item["status"] == "True"}
             if conditions & {"Complete", "Failed"}:
                 break

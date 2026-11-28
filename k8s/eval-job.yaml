@@ -32,6 +32,7 @@ spec:
                   --out-dir /artifacts/eval/results
                 if [ -n "${EVAL_GOLDEN:-}" ]; then set -- "$@" --golden "$EVAL_GOLDEN"; fi
                 if [ -n "${EVAL_REVIEWS:-}" ]; then set -- "$@" --reviews "$EVAL_REVIEWS"; fi
+                if [ -n "${EVAL_RESUME_FROM:-}" ]; then set -- "$@" --resume-from "$EVAL_RESUME_FROM"; fi
                 timing_source="${EVAL_TIMING_FROM:-${EVAL_BASELINE:-}}"
                 if [ -n "$timing_source" ]; then set -- "$@" --timing-from "$timing_source"; fi
                 if [ "${EVAL_PILOT:-0}" = 1 ]; then set -- "$@" --pilot; fi

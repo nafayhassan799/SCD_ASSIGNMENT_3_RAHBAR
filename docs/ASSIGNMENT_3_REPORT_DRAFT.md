@@ -140,9 +140,14 @@ share of answerable questions answered. The fixture result checks the release me
 The baseline brought Chroma close to its initial 1 GiB limit. The cluster resized the running
 container to a 1 GiB request and 2 GiB limit without a restart. The ingestion Job can burst above
 its CPU request during indexing. These samples measure usage at discrete moments during the run.
+During top-k 1, the Minikube node reached about 95% of its enclosing container limit and the API
+became unreachable. Raising that limit from 4.69 to 5.44 GiB restored access. The first seeded
+run was recovered from the artifacts PVC. The interrupted second run was restarted with verified
+input hashes and the original embedding sample. Its latency reflects the recovered cluster.
 [Post-ingestion sample](../eval/results/kubernetes-resources-after-b-pilot.txt) ·
 [Ingestion sample](../eval/results/kubernetes-resources-ingest-pilot.txt) ·
-[Indexer sample](../eval/results/resources-20261126T090908Z.json)
+[Indexer sample](../eval/results/resources-20261126T090908Z.json) ·
+[Preserved first run](../eval/results/incomplete-top-k-1-261128144619.json)
 
 ### Trace diagnosis for Part B question a3-06
 

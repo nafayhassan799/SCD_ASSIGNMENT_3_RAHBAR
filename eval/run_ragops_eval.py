@@ -303,6 +303,8 @@ def main() -> int:
     parser.add_argument("--out-dir", type=Path, default=HERE / "results")
     parser.add_argument("--out", type=Path, help="Use an explicit path for the resulting JSON")
     parser.add_argument("--timing-from", type=Path, help="Time the same chunks as this baseline report")
+    parser.add_argument("--resume-from", type=Path,
+                        help="Reuse a completed first run from an incomplete evaluation")
     parser.add_argument("--timeout", type=float, default=390)
     parser.add_argument("--validate-golden", action="store_true")
     parser.add_argument("--pilot", action="store_true", help="Allow unreviewed draft questions")
@@ -317,6 +319,8 @@ def main() -> int:
     args = parser.parse_args()
     if args.reviewed_golden and not args.review_result:
         parser.error("--reviewed-golden requires --review-result")
+    if args.resume_from and (args.review_result or args.validate_golden):
+        parser.error("--resume-from requires a live evaluation")
     if args.defer_question_review and (args.pilot or args.review_result):
         parser.error("--defer-question-review applies to a non-pilot measurement")
     report = None
@@ -368,9 +372,24 @@ def main() -> int:
                 "evaluated_at": datetime.now(UTC).isoformat(),
                 "runs": [],
             }
+            if args.resume_from:
+                partial = json.loads(args.resume_from.read_text(encoding="utf-8"))
+                same_keys = ("schema_version", "pilot", "seed", "golden_sha256", "pairs_sha256",
+                             "corpus_manifest_sha256", "allow_synthetic_authorship", "golden_review_pending")
+                if (partial.get("status") != "incomplete" or len(partial.get("runs", [])) != 1
+                        or any(partial.get(key) != report[key] for key in same_keys)):
+                    raise ValueError("Resume requires one completed run with the same evaluation inputs")
+                if fixed_sample is None:
+                    fixed_sample = timing_sample(partial)
+                sample_hash = hashlib.sha256(json.dumps(fixed_sample, sort_keys=True).encode()).hexdigest()
+                if sample_hash != partial.get("timing_chunks_sha256"):
+                    raise ValueError("Resume requires the same embedding timing sample")
+                report.update(runs=partial["runs"], configuration=partial["configuration"],
+                              timing_chunks_sha256=sample_hash, evaluated_at=partial["evaluated_at"],
+                              resumed_at=datetime.now(UTC).isoformat())
             headers = {"Host": args.host} if args.host else {}
             with httpx.Client(timeout=httpx.Timeout(args.timeout, connect=15), headers=headers) as client:
-                for number in (1, 2):
+                for number in range(len(report["runs"]) + 1, 3):
                     print(f"Run {number}/2: {len(questions)} questions", flush=True)
                     rows, config, sample = measure_answers(
                         client, args.api.rstrip("/"), questions, args.seed, args.pilot
