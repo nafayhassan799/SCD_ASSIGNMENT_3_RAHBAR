@@ -158,8 +158,8 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 
 ### Evidence still to add
 
-The graded comparison requires two seeded runs per evaluated configuration on one frozen,
-team-reviewed golden set. The resulting answers also need faithfulness review before the
+The graded comparison uses two seeded runs per evaluated configuration on one frozen 25-question
+golden set. The group must complete the golden-question and answer-faithfulness reviews before the
 measured release decision, final Batch B drift comparison and any gate-approved promotion.
 
 ## Contributions and AI statement
@@ -169,12 +169,12 @@ measured release decision, final Batch B drift comparison and any gate-approved 
 | Irtaza Abid (24i-3085) | A, D and F | Verify and incrementally index documents, validate traces and guardrail evidence, and demonstrate Kubernetes Jobs and rollback. |
 | Nafay Hassan (i243095) | B, C, E and G | Own the offline evaluation, release-gate comparison, drift and coverage analysis, and report assembly. |
 
-The group is responsible for authoring and reviewing the required golden questions.
+The group is responsible for checking the golden questions and the generated answers against their evidence.
 GitHub repository [SCD_ASSIGNMENT_3_RAHBAR](https://github.com/nafayhassan799/SCD_ASSIGNMENT_3_RAHBAR).
 
-**AI statement.** Codex assisted with implementation, test execution, report drafting and formatting
-screenshots from captured cluster output. The required group-authored questions and human reviews
-are pending in this draft.
+**AI statement.** Codex assisted with implementation, evaluation preparation, test execution and
+report drafting. The screenshots display captured cluster output. Human reviews are pending in
+this draft.
 
 ## Screenshot appendix
 

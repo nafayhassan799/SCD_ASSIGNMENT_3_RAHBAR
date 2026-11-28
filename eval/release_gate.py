@@ -72,6 +72,8 @@ def validate_report(report: dict, label: str) -> None:
     if (report.get("schema_version") != 1 or report.get("pilot") is not False
             or report.get("status") != "complete"):
         raise ValueError(f"{label} must be a completed, non-pilot Part B report")
+    if report.get("golden_review_pending"):
+        raise ValueError(f"{label} still needs the manual golden question reviews")
     if type(report.get("seed")) is not int:
         raise ValueError(f"{label} is missing the seed")
     for key in INPUT_HASHES:

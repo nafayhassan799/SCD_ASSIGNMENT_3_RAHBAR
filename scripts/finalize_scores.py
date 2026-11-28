@@ -53,6 +53,8 @@ def main() -> int:
     for case in CASES:
         parser.add_argument(f"--{case}", type=Path, required=True)
     parser.add_argument("--reviews", type=Path, required=True)
+    parser.add_argument("--reviewed-golden", type=Path,
+                        help="Required when golden question reviews were deferred")
     parser.add_argument("--context", default="rahbar-a3")
     parser.add_argument("--out", type=Path, default=Path("eval/results"))
     parser.add_argument("--promote", action="store_true", help="Roll out the passing top-k 6 candidate")
@@ -66,8 +68,12 @@ def main() -> int:
             raw = json.loads(source.read_text(encoding="utf-8"))
             if raw.get("pilot") is not False or raw.get("status") != "complete":
                 raise ValueError(f"{source} must be a complete graded evaluation")
+            if raw.get("golden_review_pending") and not args.reviewed_golden:
+                raise ValueError("Provide --reviewed-golden for the deferred question reviews")
+            golden_args = (["--reviewed-golden", str(args.reviewed_golden)]
+                           if raw.get("golden_review_pending") else [])
             run_module("eval.run_ragops_eval", "--review-result", str(source), "--reviews",
-                       str(args.reviews), "--out", str(outputs[case]))
+                       str(args.reviews), "--out", str(outputs[case]), *golden_args)
             reviewed = json.loads(outputs[case].read_text(encoding="utf-8"))
             if any(run["metrics"]["answers"]["faithfulness"] is None for run in reviewed["runs"]):
                 raise ValueError(f"{case} still needs human labels for one or more answers")

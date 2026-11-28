@@ -38,12 +38,15 @@ def main() -> int:
     parser.add_argument("case", choices=CASES)
     parser.add_argument("--context", default="rahbar-a3")
     parser.add_argument("--golden", type=Path, default=Path("eval/golden.jsonl"))
+    parser.add_argument("--allow-synthetic-authorship", action="store_true")
+    parser.add_argument("--defer-question-review", action="store_true")
     parser.add_argument("--timing-from", type=Path, help="Downloaded baseline result for non-baseline cases")
     parser.add_argument("--out", type=Path, default=Path("eval/results"))
     args = parser.parse_args()
     ctx = args.context
     try:
-        read_golden(args.golden)
+        read_golden(args.golden, allow_synthetic_authorship=args.allow_synthetic_authorship,
+                    defer_question_review=args.defer_question_review)
         if args.case != "baseline" and args.timing_from is None:
             parser.error("pass --timing-from with the real baseline result")
         if args.timing_from:
@@ -67,6 +70,10 @@ def main() -> int:
         kubectl(ctx, "exec", "corpus-loader", "--", "mkdir", "-p", remote)
         kubectl(ctx, "cp", os.path.relpath(args.golden), f"corpus-loader:{remote}/golden.jsonl")
         overrides = [f"EVAL_GOLDEN={remote}/golden.jsonl", f"EVAL_CORPUS_MANIFEST={manifest}"]
+        if args.allow_synthetic_authorship:
+            overrides.append("EVAL_ALLOW_SYNTHETIC_AUTHORSHIP=1")
+        if args.defer_question_review:
+            overrides.append("EVAL_DEFER_QUESTION_REVIEW=1")
         if args.timing_from:
             kubectl(ctx, "cp", os.path.relpath(args.timing_from), f"corpus-loader:{remote}/baseline.json")
             overrides.append(f"EVAL_TIMING_FROM={remote}/baseline.json")

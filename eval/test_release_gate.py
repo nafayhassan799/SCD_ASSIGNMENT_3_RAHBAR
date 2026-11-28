@@ -93,6 +93,8 @@ def test_mismatched_inputs_and_pilots_cannot_be_compared():
     candidate = report(6, "candidate")
     with pytest.raises(ValueError, match="non-pilot"):
         evaluate_gate(baseline, {**candidate, "pilot": True}, thresholds)
+    with pytest.raises(ValueError, match="manual golden question reviews"):
+        evaluate_gate(baseline, {**candidate, "golden_review_pending": True}, thresholds)
     with pytest.raises(ValueError, match="corpus_manifest_sha256"):
         evaluate_gate(baseline, {**candidate, "corpus_manifest_sha256": "d" * 64}, thresholds)
     candidate["configuration"]["temperature"] = 0.3

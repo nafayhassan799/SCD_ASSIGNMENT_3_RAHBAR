@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 from eval.ragops_metrics import ranking
-from eval.run_ragops_eval import answer_review_key, read_golden, score_answers
+from eval.run_ragops_eval import answer_review_key, golden_content_hash, read_golden, score_answers
 
 
 def test_repeated_chunks_from_one_page_only_earn_gain_once():
@@ -29,6 +29,16 @@ def test_draft_golden_does_not_pass_submission_validation(tmp_path):
     path.write_text("\n".join(json.dumps(row) for row in questions), encoding="utf-8")
     with pytest.raises(ValueError, match="human-written 0/8, human-reviewed synthetic 0/8"):
         read_golden(path)
+    with pytest.raises(ValueError, match="human-reviewed synthetic 0/8"):
+        read_golden(path, allow_synthetic_authorship=True)
+    measured = read_golden(path, allow_synthetic_authorship=True, defer_question_review=True)
+    for row in questions[:8]:
+        row["reviewed_by"] = "Test reviewer"
+    path.write_text("\n".join(json.dumps(row) for row in questions), encoding="utf-8")
+    reviewed = read_golden(path, allow_synthetic_authorship=True)
+    assert golden_content_hash(measured) == golden_content_hash(reviewed)
+    reviewed[0]["relevant"][0]["page"] += 1
+    assert golden_content_hash(measured) != golden_content_hash(reviewed)
 
 
 def test_abstention_during_service_failure_does_not_count_as_correct():

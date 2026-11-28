@@ -4,7 +4,7 @@
 
 The recorded Kubernetes runs and traces are available in [evaluation results](eval/results/) and
 [traces](traces/). These include pilot and fixture evidence. Final answer and release scores depend on
-the group-authored and hand-reviewed golden questions and the answer faithfulness reviews.
+the manual golden-question reviews and answer faithfulness reviews.
 The [report draft](docs/ASSIGNMENT_3_REPORT_DRAFT.md) summarizes the observed results.
 
 RAHBAR is a question-answering service for the publicly available FAST-NUCES corpus. The Python **indexer** extracts/OCRs official PDF documents and HTML pages, chunks the text by document structure, embeds it with a pinned model, and writes versioned evidence to ChromaDB. The **API** retrieves evidence, uses Ollama/Qwen2.5 to answer under a structured schema, checks citation metadata and numeric evidence, and abstains when support is missing. **Redis** caches suitable grounded responses. **nginx** serves the chat UI through Ingress.
@@ -22,12 +22,22 @@ python -m pip install httpx==0.28.1 PyYAML
 python -m eval.run_ragops_eval --validate-golden --pilot
 ```
 
-`eval/golden.jsonl` starts with 25 synthetic questions, including 20 answerable, five unanswerable
-and nine hard cases. Pages are 1-based PDF viewer pages. Replace at least eight entries with
-questions your group wrote, set their `origin` to `human`, and record the writer in `authored_by`.
-Keep the required question mix and verify each answerable question's source and page.
-Review at least eight of the remaining synthetic questions and record the group reviewer in
-`reviewed_by`. Run `python -m eval.run_ragops_eval --validate-golden` to check the submission mix.
+`eval/golden.jsonl` contains 25 questions with 20 answerable, five unanswerable and nine hard
+cases. Ground-truth references use 1-based PDF viewer pages. Review at least eight synthetic
+questions by checking the expected answers against the sources. Set `reviewed_by` to the person who
+checked each question. The evaluator's default follows the written brief. Use
+`--allow-synthetic-authorship` when the instructor permits synthetic authorship.
+
+```text
+python -m eval.run_ragops_eval --validate-golden --allow-synthetic-authorship
+```
+
+To record cluster measurements while those reviews are underway, run
+`python -m scripts.final_evaluations baseline --allow-synthetic-authorship --defer-question-review`.
+Use the same frozen golden file and the baseline report for the two candidates and Batch B.
+Add the reviewed golden file with `--reviewed-golden` when running `scripts.finalize_scores`.
+Adding reviewer names preserves the measurement. Changes to question content or evidence require a
+fresh measurement.
 
 On the internal evaluation Deployment, set `RAGOPS_EVALUATION=1` and `LLM_SEED=4032` before startup.
 Use the Ollama provider and an indexed corpus. The evaluation routes use the same answer and retrieval

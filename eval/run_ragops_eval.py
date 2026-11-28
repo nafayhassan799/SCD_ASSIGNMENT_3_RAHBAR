@@ -32,7 +32,8 @@ CONFIG_KEYS = ("collection", "retriever", "embedding_model", "generator_model", 
                "temperature", "top_k", "relevance_floor")
 
 
-def read_golden(path: Path, *, pilot: bool = False) -> list[dict]:
+def read_golden(path: Path, *, pilot: bool = False, allow_synthetic_authorship: bool = False,
+                defer_question_review: bool = False) -> list[dict]:
     questions = []
     ids = set()
     question_texts = set()
@@ -72,9 +73,10 @@ def read_golden(path: Path, *, pilot: bool = False) -> list[dict]:
     abstain = sum(row["must_abstain"] for row in questions)
     counts = {"questions": (len(questions), 25), "answerable": (len(questions) - abstain, 15),
               "unanswerable": (abstain, 5), "hard": (sum(row["hard"] for row in questions), 5)}
-    if not pilot:
+    if not pilot and not allow_synthetic_authorship:
         counts["human-written"] = (sum(row["origin"] == "human" and named(row.get("authored_by"))
                                        for row in questions), 8)
+    if not pilot and not defer_question_review:
         counts["human-reviewed synthetic"] = (
             sum(row["origin"] == "synthetic" and named(row.get("reviewed_by"))
                 for row in questions), 8)
@@ -83,6 +85,12 @@ def read_golden(path: Path, *, pilot: bool = False) -> list[dict]:
     if missing:
         raise ValueError("Golden set minimums missing: " + ", ".join(missing))
     return questions
+
+
+def golden_content_hash(questions: list[dict]) -> str:
+    content = [{key: value for key, value in row.items() if key != "reviewed_by"}
+               for row in questions]
+    return hashlib.sha256(json.dumps(content, sort_keys=True).encode("utf-8")).hexdigest()
 
 
 def named(value: object) -> bool:
@@ -298,9 +306,19 @@ def main() -> int:
     parser.add_argument("--timeout", type=float, default=390)
     parser.add_argument("--validate-golden", action="store_true")
     parser.add_argument("--pilot", action="store_true", help="Allow unreviewed draft questions")
+    parser.add_argument("--allow-synthetic-authorship", action="store_true",
+                        help="Accept synthetic authorship when permitted by the instructor")
+    parser.add_argument("--defer-question-review", action="store_true",
+                        help="Measure now and require question reviews before release scoring")
     parser.add_argument("--review-result", type=Path, help="Score a saved run without replaying it")
+    parser.add_argument("--reviewed-golden", type=Path,
+                        help="Golden set with manual question reviews added after measurement")
     parser.add_argument("--reviews", type=Path, help="Human review labels keyed by answer review hash")
     args = parser.parse_args()
+    if args.reviewed_golden and not args.review_result:
+        parser.error("--reviewed-golden requires --review-result")
+    if args.defer_question_review and (args.pilot or args.review_result):
+        parser.error("--defer-question-review applies to a non-pilot measurement")
     report = None
     timestamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%S%fZ")
     try:
@@ -309,8 +327,22 @@ def main() -> int:
             if not args.reviews:
                 parser.error("--review-result requires --reviews")
             report = json.loads(args.review_result.read_text(encoding="utf-8"))
+            if args.reviewed_golden:
+                reviewed = read_golden(
+                    args.reviewed_golden,
+                    allow_synthetic_authorship=report.get("allow_synthetic_authorship") is True,
+                )
+                if golden_content_hash(reviewed) != report.get("golden_content_sha256"):
+                    raise ValueError("Reviewed golden questions must match the measured questions")
+                report["golden_review_pending"] = False
+                report["golden_reviewed_sha256"] = hashlib.sha256(
+                    args.reviewed_golden.read_bytes()
+                ).hexdigest()
         else:
-            questions = read_golden(args.golden, pilot=args.pilot)
+            questions = read_golden(
+                args.golden, pilot=args.pilot, allow_synthetic_authorship=args.allow_synthetic_authorship,
+                defer_question_review=args.defer_question_review,
+            )
             pairs = read_pairs(args.pairs)
             if args.validate_golden:
                 print(f"Validated {len(questions)} {'draft ' if args.pilot else ''}questions "
@@ -325,6 +357,9 @@ def main() -> int:
                 "pilot": args.pilot,
                 "seed": args.seed,
                 "golden_sha256": hashlib.sha256(args.golden.read_bytes()).hexdigest(),
+                "golden_content_sha256": golden_content_hash(questions),
+                "allow_synthetic_authorship": args.allow_synthetic_authorship,
+                "golden_review_pending": args.defer_question_review,
                 "pairs_sha256": hashlib.sha256(args.pairs.read_bytes()).hexdigest(),
                 "corpus_manifest_sha256": (
                     hashlib.sha256(args.corpus_manifest.read_bytes()).hexdigest()

@@ -35,6 +35,12 @@ spec:
                 timing_source="${EVAL_TIMING_FROM:-${EVAL_BASELINE:-}}"
                 if [ -n "$timing_source" ]; then set -- "$@" --timing-from "$timing_source"; fi
                 if [ "${EVAL_PILOT:-0}" = 1 ]; then set -- "$@" --pilot; fi
+                if [ "${EVAL_ALLOW_SYNTHETIC_AUTHORSHIP:-0}" = 1 ]; then
+                  set -- "$@" --allow-synthetic-authorship
+                fi
+                if [ "${EVAL_DEFER_QUESTION_REVIEW:-0}" = 1 ]; then
+                  set -- "$@" --defer-question-review
+                fi
                 python -m eval.run_ragops_eval "$@"
               fi
               if [ -n "${EVAL_BASELINE:-}" ]; then
