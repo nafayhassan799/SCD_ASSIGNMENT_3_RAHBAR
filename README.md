@@ -62,6 +62,11 @@ by the supplied passages. Save a JSON object keyed by the displayed hashes, with
 the brief also calls for at least eight independent human labels and a reported agreement rate.
 Apply the evaluation labels to the saved run:
 
+For the human agreement check, record at least eight independent labels using the same answer
+hashes and label format. Compare them with the scored report using
+`python -m eval.compare_faithfulness --result <scored.json> --human-labels <human.json>`.
+The command prints the agreement rate and identifies the answers where the labels differ.
+
 ```text
 python -m eval.run_ragops_eval --review-result eval/results/<run>.json --reviews eval/results/<labels>.json
 ```
