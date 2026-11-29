@@ -13,7 +13,7 @@ Kubernetes cluster. The appendix reproduces captured command output.
 | Verify | The Job records quality, completeness, recency and uniqueness per document. `indexer/pipeline/ragops.py` | Batch B verification report, including quarantine reasons |
 | Update data lake | The artifacts PVC stores verified, quarantined and archived snapshots. `k8s/ragops/artifacts.yaml` | A deleted document's count and one archived version restored |
 | Update retrieval sources | The Job embeds only changed or missing chunks, updates version flags and removes stale IDs. `indexer/pipeline/ragops.py` | First run, unchanged rerun, changed document, deletion and restore |
-| Offline testing | The evaluator measures embedding, retrieval and answer behavior twice with a fixed seed. `eval/run_ragops_eval.py` | Both complete runs with human faithfulness labels and metric differences |
+| Offline testing | The evaluator measures embedding, retrieval and answer behavior twice with a fixed seed. `eval/run_ragops_eval.py` | Seeded results, judge labels, and eight user-confirmed labels |
 | Live testing | The candidate runs on a separate Service and collection. The live API captures a per-query trace. `k8s/ragops/candidate.yaml`, `api/app/trace.py` | Release gate, promotion and rollback traces |
 | Check coverage | The coverage command matches live queries against the original and expanded golden sets. `eval/coverage.py` | Coverage before and after, uncovered topics, and Batch B drift comparison |
 
@@ -110,12 +110,13 @@ answer p95 fell by 3.32 s in the second run. The measured rankings and answer sc
 the same. The fixed seed controls sampling. Host load and model readiness can still affect latency.
 
 Codex checked the claims against the retrieved passages. That review found factual errors even
-when the citation metadata matched the retrieved pages. The human reviewer agreed with the
-judge on all eight reviewed baseline answers (100%). The sample included six supported answers
-and two unsupported answers.
+when the citation metadata matched the retrieved pages. The eight user-confirmed, AI-suggested
+labels matched the judge on all eight baseline answers (100%). The sample included six supported
+and two unsupported answers. The supplied review records confirmation of suggested labels, so
+an independent human agreement rate remains unverified.
 [Baseline results](../eval/results/scored-baseline-261128142102.json) ·
 [Faithfulness labels](../eval/results/assignment3-baseline-faithfulness-labels.json) ·
-[Human labels](../eval/results/assignment3-human-faithfulness-labels.json) ·
+[User-confirmed labels](../eval/results/assignment3-human-faithfulness-labels.json) ·
 [Agreement result](../eval/results/assignment3-faithfulness-agreement.json)
 
 ## Measured release decision
@@ -263,8 +264,8 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 ### Assessment limits
 
 Eight golden questions were manually reviewed. The LLM judge scored 52 distinct answer and
-evidence records across all four evaluation configurations. Human agreement was measured on
-eight baseline answers. All measured candidates failed the release gate, so the recorded
+evidence records across the original four evaluation configurations. Eight baseline answer
+labels were confirmed by the user after AI suggestions. All measured candidates failed the release gate, so the recorded
 pass uses fixture inputs.
 [Evaluation labels](../eval/results/assignment3-llm-faithfulness-labels.json)
 

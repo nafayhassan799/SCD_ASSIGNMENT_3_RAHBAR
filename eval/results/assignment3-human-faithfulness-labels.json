@@ -1,42 +1,42 @@
 {
   "42edf9752fd44f8fb57636dfd8fc86066fa3c4fd613868f53f7302ebbe347ce8": {
     "supported": true,
-    "reviewer": "Nafay Hassan",
+    "reviewer": "User (confirmed AI-suggested labels)",
     "reason": "Attendance requirements include tutorials and seminars."
   },
   "7d0fa3a7ed11b419ee164638289bddfab5e95401b2295572464b1a6f0f4a8b40": {
     "supported": false,
-    "reviewer": "Nafay Hassan",
-    "reason": "The campus director approves two-course deficiencies."
+    "reviewer": "User (confirmed AI-suggested labels)",
+    "reason": "Two-course deficiencies require campus director approval, not Head of Department approval."
   },
   "7576200defb8df76df6301579fbe3da6a40fc69ad3e1a15514da6294261d90a8": {
     "supported": true,
-    "reviewer": "Nafay Hassan",
-    "reason": "First-semester students register through the Academic Office and others register online."
+    "reviewer": "User (confirmed AI-suggested labels)",
+    "reason": "The prospectus assigns first-semester students to the Academic Office and others to online registration."
   },
   "8dfcdb8198d32bcf286e3807f1d17ce25a2f25854babe33d35866ae9c491a381": {
     "supported": true,
-    "reviewer": "Nafay Hassan",
-    "reason": "Library rules require an NU ID card."
+    "reviewer": "User (confirmed AI-suggested labels)",
+    "reason": "The library rules require students to carry an NU ID card."
   },
   "cd5c0cf2b64bb8b573af3cf2dbff57e86ab3c1273e2bfe07ee465f852f1032ff": {
     "supported": true,
-    "reviewer": "Nafay Hassan",
-    "reason": "Rule 4.25 gives the last day of makeup week."
+    "reviewer": "User (confirmed AI-suggested labels)",
+    "reason": "Rule 4.25 states the last day of makeup week."
   },
   "767697cdd2ba3612a814b548167e35ad74b9618c8dd28484f69ae07dc6fd1667": {
     "supported": false,
-    "reviewer": "Nafay Hassan",
-    "reason": "The prospectus permits the exam in Urdu or English."
+    "reviewer": "User (confirmed AI-suggested labels)",
+    "reason": "The prospectus permits the exam to be answered in Urdu or English."
   },
   "3847232c2d17d4590119d37aaad740b8dbe7a81b9c205702fc3d54b1374a81a2": {
     "supported": true,
-    "reviewer": "Nafay Hassan",
-    "reason": "Library staff can ask people to leave for disruptive talking."
+    "reviewer": "User (confirmed AI-suggested labels)",
+    "reason": "The library rules allow staff to ask people to leave for disturbing others by talking."
   },
   "76cdc502049abf44a9e88521dbefa3bb5a7ede264aef914a050803de121d3b01": {
     "supported": true,
-    "reviewer": "Nafay Hassan",
-    "reason": "Reference materials are not issued. The omission about renewals adds no unsupported claim."
+    "reviewer": "User (confirmed AI-suggested labels)",
+    "reason": "Reference material is not issued; the omitted renewal detail is not an unsupported claim."
   }
 }
