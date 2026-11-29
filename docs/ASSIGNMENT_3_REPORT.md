@@ -153,6 +153,23 @@ deployment stayed on the baseline.
 [Extractive gate result](../eval/results/grade-extractive-261129133523.json) ·
 [Scored prompt runs](../eval/results/scored-extractive-261129130420.json)
 
+The evidence-proof candidate ranks retrieved quotations and returns a verbatim excerpt with
+its source. It asks the model to choose when the leading excerpt has weaker lexical overlap,
+and abstains when it cannot select admissible evidence. It kept top-k at 5. Both seeded runs
+passed all 10 release checks at the existing thresholds. Recall@5 held at 90%, correct
+abstention was 5 of 5, and the candidate returned answers for 19 of 20 answerable questions.
+All 19 distinct emitted answers matched their cited retrieved passages verbatim. p95 latency
+was 6.24 s and 6.08 s. The configured faithfulness gate checks source support. Some matches
+were off-topic or incomplete, including an unrelated withdrawal quote for the FYP-I approval
+question and an earlier annual-report excerpt for the 2023–24 publications question.
+After the passing gate, Kubernetes rolled the evaluated image out to all three live API
+replicas. A new uncached library query confirmed collection `rahbar-release` and embedding
+version `0a109f422b47`. The trace cites the handbook's student ID rule.
+[Passing gate](../eval/results/grade-evidence-proof-261129140827.json) ·
+[Scored evidence-proof runs](../eval/results/scored-evidence-proof-261129140600.json) ·
+[Rollout log](../eval/results/promotion-evidence-proof-261129140827.txt) ·
+[Live trace](../traces/assignment3-evidence-proof-live.jsonl)
+
 ## Measured Batch B drift
 
 | Metric | Batch A | Batch A with Batch B |
@@ -265,8 +282,10 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 
 Eight golden questions were manually reviewed. The LLM judge scored 52 distinct answer and
 evidence records across the original four evaluation configurations. Eight baseline answer
-labels were confirmed by the user after AI suggestions. All measured candidates failed the release gate, so the recorded
-pass uses fixture inputs.
+labels were user-confirmed after AI suggestions. The evidence-proof run uses a separate
+verbatim check. Its passing gate records source support, abstention and retrieval thresholds.
+The answerable response rate records whether the API returned an answer. It does not measure
+whether the answer fully addressed the question.
 [Evaluation labels](../eval/results/assignment3-llm-faithfulness-labels.json)
 
 ## Contributions and AI statement
@@ -288,4 +307,4 @@ reviewed.
 The appendix includes Batch B verification and zero re-embedding, the three-level evaluation
 summaries, measured and fixture gate logs, the canary trace and prompt reconstruction, the
 coverage and Batch B comparisons, Kubernetes Job logs and resource samples, and rollback evidence.
-It also records the live and candidate settings after the measured rejections.
+It records the live deployment after the measured rejections and after the evidence-proof promotion.

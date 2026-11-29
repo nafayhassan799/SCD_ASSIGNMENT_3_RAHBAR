@@ -1,0 +1,5 @@
+GATE PASSED: release candidate
+PROMPT_TEMPLATE standard -> evidence-proof
+Run 1: 10/10 checks passed
+Run 2: 10/10 checks passed
+All three evaluation levels and metric deltas saved to /artifacts/eval/results/grade-evidence-proof-261129140827-bxj6p-gate.json

@@ -4,7 +4,7 @@
 
 The recorded Kubernetes runs and traces are available in [evaluation results](eval/results/) and
 [traces](traces/). The [report](docs/ASSIGNMENT_3_REPORT.md) gives the seeded baseline, both
-measured release decisions and the Batch B comparison. It identifies the fixture gate pass and
+measured release experiments, the evidence-proof rollout and the Batch B comparison. It identifies the fixture gate pass and
 the agreement between the judge and eight user-confirmed, AI-suggested labels.
 
 RAHBAR is a question-answering service for the publicly available FAST-NUCES corpus. The Python **indexer** extracts/OCRs official PDF documents and HTML pages, chunks the text by document structure, embeds it with a pinned model, and writes versioned evidence to ChromaDB. The **API** retrieves evidence, uses Ollama/Qwen2.5 to answer under a structured schema, checks citation metadata and numeric evidence, and abstains when support is missing. **Redis** caches suitable grounded responses. **nginx** serves the chat UI through Ingress.
@@ -82,6 +82,12 @@ top-k at 5 and uses the optional `RAHBAR_PROMPT_TEMPLATE=extractive` prompt on t
 Deployment. It asks the same generator for short evidence quotations and preserves the
 release thresholds. The evaluator records the prompt template so the gate can verify it is
 the only pipeline setting that changed.
+
+The evidence-proof follow-up selects verbatim excerpts and uses the same release thresholds.
+Score a completed evidence-proof report with `python -m eval.verify_evidence_quotes --report <report.json>
+--out <labels.json>`, then apply the labels using the standard review command. This verifies
+the citation and quotation against the retrieved context. Relevance and completeness are
+discussed in the report. See the recorded Kubernetes gate and rollout output before promoting.
 
 Use the existing `TOP_K=5` as the baseline, `TOP_K=6` as the release candidate and `TOP_K=1` as
 the deliberately restrictive candidate. These are experiment settings. The gate decides the outcome

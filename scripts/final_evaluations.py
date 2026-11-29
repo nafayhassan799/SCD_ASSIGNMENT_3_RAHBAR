@@ -22,6 +22,7 @@ CASES = {
     "top-k-1": ("rahbar-release", 1, "/corpus/_index.json"),
     "top-k-6": ("rahbar-release", 6, "/corpus/_index.json"),
     "extractive": ("rahbar-release", 5, "/corpus/_index.json"),
+    "evidence-proof": ("rahbar-release", 5, "/corpus/_index.json"),
     "batch-b": ("rahbar-b-preview", 5, "/corpus/batch-b/_index.json"),
 }
 
@@ -83,7 +84,8 @@ def main() -> int:
         name = f"final-{args.case}-{stamp}"
         remote = f"/artifacts/{name}"
         collection, top_k, manifest = CASES[args.case]
-        template = "RAHBAR_PROMPT_TEMPLATE=extractive" if args.case == "extractive" else "RAHBAR_PROMPT_TEMPLATE-"
+        template = (f"RAHBAR_PROMPT_TEMPLATE={args.case}" if args.case in ("extractive", "evidence-proof")
+                    else "RAHBAR_PROMPT_TEMPLATE-")
         kubectl(ctx, "exec", "corpus-loader", "--", "mkdir", "-p", remote)
         kubectl(ctx, "cp", os.path.relpath(args.golden), f"corpus-loader:{remote}/golden.jsonl")
         overrides = [f"EVAL_GOLDEN={remote}/golden.jsonl", f"EVAL_CORPUS_MANIFEST={manifest}"]
