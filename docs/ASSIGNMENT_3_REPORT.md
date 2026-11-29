@@ -110,10 +110,13 @@ answer p95 fell by 3.32 s in the second run. The measured rankings and answer sc
 the same. The fixed seed controls sampling. Host load and model readiness can still affect latency.
 
 Codex checked the claims against the retrieved passages. That review found factual errors even
-when the citation metadata matched the retrieved pages. The independent human agreement rate
-is pending.
+when the citation metadata matched the retrieved pages. The human reviewer agreed with the
+judge on all eight reviewed baseline answers (100%). The sample included six supported answers
+and two unsupported answers.
 [Baseline results](../eval/results/scored-baseline-261128142102.json) ·
-[Faithfulness labels](../eval/results/assignment3-baseline-faithfulness-labels.json)
+[Faithfulness labels](../eval/results/assignment3-baseline-faithfulness-labels.json) ·
+[Human labels](../eval/results/assignment3-human-faithfulness-labels.json) ·
+[Agreement result](../eval/results/assignment3-faithfulness-agreement.json)
 
 ## Measured release decision
 
@@ -251,9 +254,9 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 ### Assessment limits
 
 Eight golden questions were manually reviewed. The LLM judge scored 52 distinct answer and
-evidence records across all four evaluation configurations. The independent human agreement
-comparison for eight generated answers remains open. The measured candidates both failed the
-release gate, so the recorded pass uses fixture inputs.
+evidence records across all four evaluation configurations. Human agreement was measured on
+eight baseline answers. The measured candidates both failed the release gate, so the recorded
+pass uses fixture inputs.
 [Evaluation labels](../eval/results/assignment3-llm-faithfulness-labels.json)
 
 ## Contributions and AI statement
