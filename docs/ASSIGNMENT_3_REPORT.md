@@ -143,6 +143,15 @@ These conditions can affect the latency comparison.
 [Measured top-k 6 gate](../eval/results/grade-top-k-6-261128153944.json) ·
 [Scored top-k 6 runs](../eval/results/scored-top-k-6-261128151915.json)
 
+A follow-up held top-k at 5 and changed only the prompt, asking the model to quote the
+shortest relevant evidence. Both runs held recall@5 at 90% and improved judged faithfulness
+from 69.2% to 81.0%, below the 90% threshold. Correct abstention fell from 80% to 20% because
+the model sometimes quoted a passage that did not answer the question. Run 1 also missed the
+p95 latency limit (49.32 s against 47.54 s). The gate rejected the prompt, and the live
+deployment stayed on the baseline.
+[Extractive gate result](../eval/results/grade-extractive-261129133523.json) ·
+[Scored prompt runs](../eval/results/scored-extractive-261129130420.json)
+
 ## Measured Batch B drift
 
 | Metric | Batch A | Batch A with Batch B |
@@ -255,7 +264,7 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 
 Eight golden questions were manually reviewed. The LLM judge scored 52 distinct answer and
 evidence records across all four evaluation configurations. Human agreement was measured on
-eight baseline answers. The measured candidates both failed the release gate, so the recorded
+eight baseline answers. All measured candidates failed the release gate, so the recorded
 pass uses fixture inputs.
 [Evaluation labels](../eval/results/assignment3-llm-faithfulness-labels.json)
 

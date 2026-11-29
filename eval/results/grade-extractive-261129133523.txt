@@ -1,0 +1,10 @@
+GATE FAILED: reject candidate
+PROMPT_TEMPLATE standard -> extractive
+Run 1: 7/10 checks passed
+  faithfulness: 0.8095238095238095 (at_least 0.9)
+  abstention_correctness: 0.2 (at_least 0.8)
+  latency_p95_ms: 49318.74085299495 (at_most 47544.85121625108)
+Run 2: 8/10 checks passed
+  faithfulness: 0.8095238095238095 (at_least 0.9)
+  abstention_correctness: 0.2 (at_least 0.8)
+All three evaluation levels and metric deltas saved to /artifacts/eval/results/grade-extractive-261129133523-t77fb-gate.json

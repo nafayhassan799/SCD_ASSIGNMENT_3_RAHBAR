@@ -21,6 +21,7 @@ CASES = {
     "baseline": ("rahbar", 5, "/corpus/_index.json"),
     "top-k-1": ("rahbar-release", 1, "/corpus/_index.json"),
     "top-k-6": ("rahbar-release", 6, "/corpus/_index.json"),
+    "extractive": ("rahbar-release", 5, "/corpus/_index.json"),
     "batch-b": ("rahbar-b-preview", 5, "/corpus/batch-b/_index.json"),
 }
 
@@ -82,6 +83,7 @@ def main() -> int:
         name = f"final-{args.case}-{stamp}"
         remote = f"/artifacts/{name}"
         collection, top_k, manifest = CASES[args.case]
+        template = "RAHBAR_PROMPT_TEMPLATE=extractive" if args.case == "extractive" else "RAHBAR_PROMPT_TEMPLATE-"
         kubectl(ctx, "exec", "corpus-loader", "--", "mkdir", "-p", remote)
         kubectl(ctx, "cp", os.path.relpath(args.golden), f"corpus-loader:{remote}/golden.jsonl")
         overrides = [f"EVAL_GOLDEN={remote}/golden.jsonl", f"EVAL_CORPUS_MANIFEST={manifest}"]
@@ -101,7 +103,7 @@ def main() -> int:
         job = yaml.safe_load(rendered)
         job["metadata"]["labels"] = {"app": "ragops-final-eval"}
         kubectl(ctx, "set", "env", "deployment/api-candidate", f"CHROMA_COLLECTION={collection}",
-                f"TOP_K={top_k}", "RELEVANCE_FLOOR-")
+                f"TOP_K={top_k}", "RELEVANCE_FLOOR-", template)
         print(kubectl(ctx, "rollout", "status", "deployment/api-candidate", "--timeout=180s"), flush=True)
         print(kubectl(ctx, "apply", "-f", "-", payload=json.dumps(job)), flush=True)
         # Wait in short intervals so a failed Job can be collected promptly.

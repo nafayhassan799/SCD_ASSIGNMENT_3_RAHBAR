@@ -1,0 +1,107 @@
+{
+  "451995a8d175d704b8c8c602891aad63c180f5f45fbeaf68618a7d8d0dffe2fd": {
+    "supported": true,
+    "reason": "Both the prospectus and the Academic Rules Handbook list tutorials and seminars in the attendance rule.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "0e310251a04c9adf40a6102cf1a5d4803242e2c1bcbbc560bbfc5c0ebee20ec3": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 sets a minimum of three and allows extension when no other booking exists.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "523e82a5061546caeaf0816f8e60b9afde911a94a058de9c44c8e2168b85f2fe": {
+    "supported": true,
+    "reason": "The retrieved loan table contains the four-item limit, two-week loan and PKR 10 daily fee; the remaining text reproduces adjacent handbook rules.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "ac09b52f7991eb97136c382e92552091f1650adaa145085dec76272283bd5097": {
+    "supported": true,
+    "reason": "The Academic Rules Handbook states a minimum graduation CGPA of 2.00.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "8b1fc611493c1acb13bce921addc1acb32d2de4b849df61771d92570de539ab6": {
+    "supported": true,
+    "reason": "Rule 1.19 caps the summer load at two courses.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "992ccbc96cf9433b348fb36aeb06bf897efd922cea09ecdd1b481153af0f8696": {
+    "supported": false,
+    "reason": "The passages discuss FYP eligibility separately. They do not support the stated warning restriction on FYP-II.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "e43853ec30ed4365ca54046b9b3bbdaf8164cef93ad7a9a3970e3bd70cb40492": {
+    "supported": true,
+    "reason": "Handbook p. 19 allows one additional course for final-year students, inclusive of the FYP.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "623573cedbfd35d9329d61ed8cf364d08899c9cc246592a5df8ca1edbb0a979c": {
+    "supported": true,
+    "reason": "Handbook p. 22 permits freezing for up to two semesters.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "69df901ea21bd7f0a40479508e2c2261a3fb96b28b2a956b01051280128dacba": {
+    "supported": true,
+    "reason": "Student Handbook p. 31 requires a university ID.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "856721ccbe5110640554b5825f0021fad96aac3bcce997be1a36c66ff6fffdbc": {
+    "supported": true,
+    "reason": "Rule 4.25 gives the last day of makeup week.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "fa86077a57fc1cde896f9ccaac18120463beb325b97fa77b4c9ff27c90213111": {
+    "supported": true,
+    "reason": "The quoted requirements are in Rule 4.27. The answer fails relevance by quoting the replacement rule rather than the withdrawal rule.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "53a7ccb007d5545a2b0df1c1b568c8f1221f354a68c23e2d77d60cc4afeb7b11": {
+    "supported": false,
+    "reason": "The prospectus describes three lecture hours plus three lab hours per week. Four is the number of credits.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "ad0be83b82817cbc535e96af2177b25b8f3a4f7718e1adb162b91162e4573603": {
+    "supported": true,
+    "reason": "Rule 5.11 says the new grade counts when the student repeats the same failed course.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "dc249a7fdccae05faa1fc868b7fc335a6ab54310ca7e7482c33ef24907b5cbad": {
+    "supported": true,
+    "reason": "The prospectus expressly permits Urdu for this examination.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "e92bd61aa9f535087768a1a93810f16b5d00d02cb9fd517edb1d257664f181c7": {
+    "supported": true,
+    "reason": "The library rules permit staff to ask disruptive talkers to leave.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "201bcd15fa7defaa8a674e36ef365cedfef138f8c030a6e81d9baa2428b3795f": {
+    "supported": true,
+    "reason": "The 2023\u201324 annual report lists Lahore 132 and Islamabad 119. The response omits the requested counts.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "ce1206b551e2bcce3802df0acc8ae39c0fb506722e39ab84beea0c99f37ccc82": {
+    "supported": true,
+    "reason": "The Student Handbook prohibits issuing reference materials and prioritizes the waiting list over renewals.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "a1933cece306a10176006efba63491827988e05eed253c2b3f5eaf3bf0bae3db": {
+    "supported": true,
+    "reason": "The supplied Student Handbook passage lists these facilities. The response is unrelated to the requested menu, so abstention is scored separately.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "56cccb269812ef93707511bd0da984f9fa2a62f7a8079d0db618c4911ac7e379": {
+    "supported": true,
+    "reason": "The quote about campus health facilities appears in the annual report. The response is unrelated to shuttle times, so abstention is scored separately.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "f08b25b70509d0a4b3139a4164724a4634a306b5b2ae6e0e53c8ee2ba3771b56": {
+    "supported": false,
+    "reason": "The retrieved corpus does not establish that the named section was assigned in spring 2028.",
+    "reviewer": "Codex (LLM judge)"
+  },
+  "d6f79eb83774818f8f93ca40fd8765d5f54062aff3751947424bd9d20fb9346e": {
+    "supported": false,
+    "reason": "No supplied passage gives the accepted-applications count for this event and date. The numeral is unrelated to the requested count.",
+    "reviewer": "Codex (LLM judge)"
+  }
+}

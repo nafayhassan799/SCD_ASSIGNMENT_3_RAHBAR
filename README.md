@@ -77,6 +77,12 @@ are marked in the filename and JSON so they can be identified before reporting r
 
 ## Assignment 3 · Part C top-k release experiment
 
+The top-k experiments rejected both measured candidates. The follow-up experiment keeps
+top-k at 5 and uses the optional `RAHBAR_PROMPT_TEMPLATE=extractive` prompt on the candidate
+Deployment. It asks the same generator for short evidence quotations and preserves the
+release thresholds. The evaluator records the prompt template so the gate can verify it is
+the only pipeline setting that changed.
+
 Use the existing `TOP_K=5` as the baseline, `TOP_K=6` as the release candidate and `TOP_K=1` as
 the deliberately restrictive candidate. These are experiment settings. The gate decides the outcome
 from measured results.
