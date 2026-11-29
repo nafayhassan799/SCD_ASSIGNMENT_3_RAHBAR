@@ -24,18 +24,19 @@ def cosine(left: list[float], right: list[float]) -> float:
 def ranking(relevant: list[dict], retrieved: list[dict]) -> dict[str, float]:
     # A page contributes gain only at its first appearance in the ranking.
     targets = {(ref["source"], ref["page"]) for ref in relevant}
+    target_count = len(targets)
     hits = []
     for rank, chunk in enumerate(retrieved, start=1):
         target = (chunk["source"], chunk["page"])
         if target in targets:
             hits.append(rank)
             targets.remove(target)
-    ideal = sum(1 / math.log2(rank + 1) for rank in range(1, min(5, len(relevant)) + 1))
+    ideal = sum(1 / math.log2(rank + 1) for rank in range(1, min(5, target_count) + 1))
     return {
         "recall_at_3": recall_at_k(relevant, retrieved, 3) or 0.0,
         "recall_at_5": recall_at_k(relevant, retrieved, 5) or 0.0,
         "mrr": 1 / hits[0] if hits else 0.0,
-        "ndcg_at_5": sum(1 / math.log2(rank + 1) for rank in hits if rank <= 5) / ideal,
+        "ndcg_at_5": sum(1 / math.log2(rank + 1) for rank in hits if rank <= 5) / ideal if ideal else 0.0,
     }
 
 

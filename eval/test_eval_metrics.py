@@ -24,6 +24,14 @@ def test_recall_topk_and_granularity():
     assert ev.recall_at_k([{'source': 'handbook.pdf', 'page': 11}], [R], 5) == 0.0
 
 
+def test_ragops_ranking_deduplicates_golden_pages_and_handles_no_targets():
+    from eval.ragops_metrics import ranking
+
+    ref = {'source': 'handbook.pdf', 'page': 10}
+    assert ranking([ref, ref], [R])['ndcg_at_5'] == 1.0
+    assert ranking([], [R])['ndcg_at_5'] == 0.0
+
+
 def test_citations_require_exact_section_and_page():
     data = {'retrieved': [R], 'citations': [
         {'source': 'handbook.pdf', 'section': 'Attendance', 'page': 10},
