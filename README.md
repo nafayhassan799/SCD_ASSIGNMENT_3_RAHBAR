@@ -4,8 +4,8 @@
 
 The recorded Kubernetes runs and traces are available in [evaluation results](eval/results/) and
 [traces](traces/). The [report](docs/ASSIGNMENT_3_REPORT.md) gives the seeded baseline, both
-measured release decisions and the Batch B comparison. It identifies the fixture gate pass and
-the open human agreement check for the answer judge.
+measured release experiments, the evidence-proof rollout and the Batch B comparison. It identifies the fixture gate pass and
+the agreement between the judge and eight user-confirmed, AI-suggested labels.
 
 RAHBAR is a question-answering service for the publicly available FAST-NUCES corpus. The Python **indexer** extracts/OCRs official PDF documents and HTML pages, chunks the text by document structure, embeds it with a pinned model, and writes versioned evidence to ChromaDB. The **API** retrieves evidence, uses Ollama/Qwen2.5 to answer under a structured schema, checks citation metadata and numeric evidence, and abstains when support is missing. **Redis** caches suitable grounded responses. **nginx** serves the chat UI through Ingress.
 
@@ -62,6 +62,11 @@ by the supplied passages. Save a JSON object keyed by the displayed hashes, with
 the brief also calls for at least eight independent human labels and a reported agreement rate.
 Apply the evaluation labels to the saved run:
 
+For the human agreement check, record at least eight independent labels using the same answer
+hashes and label format. Compare them with the scored report using
+`python -m eval.compare_faithfulness --result <scored.json> --human-labels <human.json>`.
+The command prints the agreement rate and identifies the answers where the labels differ.
+
 ```text
 python -m eval.run_ragops_eval --review-result eval/results/<run>.json --reviews eval/results/<labels>.json
 ```
@@ -71,6 +76,18 @@ across the two runs share a label. Run with `--pilot` while the questions are st
 are marked in the filename and JSON so they can be identified before reporting results.
 
 ## Assignment 3 · Part C top-k release experiment
+
+The top-k experiments rejected both measured candidates. The follow-up experiment keeps
+top-k at 5 and uses the optional `RAHBAR_PROMPT_TEMPLATE=extractive` prompt on the candidate
+Deployment. It asks the same generator for short evidence quotations and preserves the
+release thresholds. The evaluator records the prompt template so the gate can verify it is
+the only pipeline setting that changed.
+
+The evidence-proof follow-up selects verbatim excerpts and uses the same release thresholds.
+Score a completed evidence-proof report with `python -m eval.verify_evidence_quotes --report <report.json>
+--out <labels.json>`, then apply the labels using the standard review command. This verifies
+the citation and quotation against the retrieved context. Relevance and completeness are
+discussed in the report. See the recorded Kubernetes gate and rollout output before promoting.
 
 Use the existing `TOP_K=5` as the baseline, `TOP_K=6` as the release candidate and `TOP_K=1` as
 the deliberately restrictive candidate. These are experiment settings. The gate decides the outcome

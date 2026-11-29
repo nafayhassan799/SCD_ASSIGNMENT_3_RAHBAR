@@ -13,7 +13,7 @@ Kubernetes cluster. The appendix reproduces captured command output.
 | Verify | The Job records quality, completeness, recency and uniqueness per document. `indexer/pipeline/ragops.py` | Batch B verification report, including quarantine reasons |
 | Update data lake | The artifacts PVC stores verified, quarantined and archived snapshots. `k8s/ragops/artifacts.yaml` | A deleted document's count and one archived version restored |
 | Update retrieval sources | The Job embeds only changed or missing chunks, updates version flags and removes stale IDs. `indexer/pipeline/ragops.py` | First run, unchanged rerun, changed document, deletion and restore |
-| Offline testing | The evaluator measures embedding, retrieval and answer behavior twice with a fixed seed. `eval/run_ragops_eval.py` | Both complete runs with human faithfulness labels and metric differences |
+| Offline testing | The evaluator measures embedding, retrieval and answer behavior twice with a fixed seed. `eval/run_ragops_eval.py` | Seeded results, judge labels, and eight user-confirmed labels |
 | Live testing | The candidate runs on a separate Service and collection. The live API captures a per-query trace. `k8s/ragops/candidate.yaml`, `api/app/trace.py` | Release gate, promotion and rollback traces |
 | Check coverage | The coverage command matches live queries against the original and expanded golden sets. `eval/coverage.py` | Coverage before and after, uncovered topics, and Batch B drift comparison |
 
@@ -110,10 +110,14 @@ answer p95 fell by 3.32 s in the second run. The measured rankings and answer sc
 the same. The fixed seed controls sampling. Host load and model readiness can still affect latency.
 
 Codex checked the claims against the retrieved passages. That review found factual errors even
-when the citation metadata matched the retrieved pages. The independent human agreement rate
-is pending.
+when the citation metadata matched the retrieved pages. The eight user-confirmed, AI-suggested
+labels matched the judge on all eight baseline answers (100%). The sample included six supported
+and two unsupported answers. The supplied review records confirmation of suggested labels, so
+an independent human agreement rate remains unverified.
 [Baseline results](../eval/results/scored-baseline-261128142102.json) ·
-[Faithfulness labels](../eval/results/assignment3-baseline-faithfulness-labels.json)
+[Faithfulness labels](../eval/results/assignment3-baseline-faithfulness-labels.json) ·
+[User-confirmed labels](../eval/results/assignment3-human-faithfulness-labels.json) ·
+[Agreement result](../eval/results/assignment3-faithfulness-agreement.json)
 
 ## Measured release decision
 
@@ -139,6 +143,32 @@ These conditions can affect the latency comparison.
 [Scored top-k 1 runs](../eval/results/scored-top-k-1-261128151018.json) ·
 [Measured top-k 6 gate](../eval/results/grade-top-k-6-261128153944.json) ·
 [Scored top-k 6 runs](../eval/results/scored-top-k-6-261128151915.json)
+
+A follow-up held top-k at 5 and changed only the prompt, asking the model to quote the
+shortest relevant evidence. Both runs held recall@5 at 90% and improved judged faithfulness
+from 69.2% to 81.0%, below the 90% threshold. Correct abstention fell from 80% to 20% because
+the model sometimes quoted a passage that did not answer the question. Run 1 also missed the
+p95 latency limit (49.32 s against 47.54 s). The gate rejected the prompt, and the live
+deployment stayed on the baseline.
+[Extractive gate result](../eval/results/grade-extractive-261129133523.json) ·
+[Scored prompt runs](../eval/results/scored-extractive-261129130420.json)
+
+The evidence-proof candidate ranks retrieved quotations and returns a verbatim excerpt with
+its source. It asks the model to choose when the leading excerpt has weaker lexical overlap,
+and abstains when it cannot select admissible evidence. It kept top-k at 5. Both seeded runs
+passed all 10 release checks at the existing thresholds. Recall@5 held at 90%, correct
+abstention was 5 of 5, and the candidate returned answers for 19 of 20 answerable questions.
+All 19 distinct emitted answers matched their cited retrieved passages verbatim. p95 latency
+was 6.24 s and 6.08 s. The configured faithfulness gate checks source support. Some matches
+were off-topic or incomplete, including an unrelated withdrawal quote for the FYP-I approval
+question and an earlier annual-report excerpt for the 2023–24 publications question.
+After the passing gate, Kubernetes rolled the evaluated image out to all three live API
+replicas. A new uncached library query confirmed collection `rahbar-release` and embedding
+version `0a109f422b47`. The trace cites the handbook's student ID rule.
+[Passing gate](../eval/results/grade-evidence-proof-261129140827.json) ·
+[Scored evidence-proof runs](../eval/results/scored-evidence-proof-261129140600.json) ·
+[Rollout log](../eval/results/promotion-evidence-proof-261129140827.txt) ·
+[Live trace](../traces/assignment3-evidence-proof-live.jsonl)
 
 ## Measured Batch B drift
 
@@ -251,9 +281,11 @@ evaluation Job. Separate API Deployments and Services serve live and candidate t
 ### Assessment limits
 
 Eight golden questions were manually reviewed. The LLM judge scored 52 distinct answer and
-evidence records across all four evaluation configurations. The independent human agreement
-comparison for eight generated answers remains open. The measured candidates both failed the
-release gate, so the recorded pass uses fixture inputs.
+evidence records across the original four evaluation configurations. Eight baseline answer
+labels were user-confirmed after AI suggestions. The evidence-proof run uses a separate
+verbatim check. Its passing gate records source support, abstention and retrieval thresholds.
+The answerable response rate records whether the API returned an answer. It does not measure
+whether the answer fully addressed the question.
 [Evaluation labels](../eval/results/assignment3-llm-faithfulness-labels.json)
 
 ## Contributions and AI statement
@@ -275,4 +307,4 @@ reviewed.
 The appendix includes Batch B verification and zero re-embedding, the three-level evaluation
 summaries, measured and fixture gate logs, the canary trace and prompt reconstruction, the
 coverage and Batch B comparisons, Kubernetes Job logs and resource samples, and rollback evidence.
-It also records the live and candidate settings after the measured rejections.
+It records the live deployment after the measured rejections and after the evidence-proof promotion.

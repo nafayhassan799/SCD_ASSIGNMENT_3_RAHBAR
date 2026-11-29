@@ -83,3 +83,4 @@ class EvaluationResponse(BaseModel):
     temperature: float
     top_k: int
     relevance_floor: float
+    prompt_template: str = "standard"

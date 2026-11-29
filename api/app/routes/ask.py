@@ -1,6 +1,7 @@
 """POST /api/ask. The Ingress sends /api/* here unchanged, so the prefix stays."""
 
 from __future__ import annotations
+from ..providers.llm.ollama import prompt_template
 
 from fastapi import APIRouter, HTTPException, Request
 
@@ -38,6 +39,7 @@ def evaluate_answer(body: AskRequest, request: Request) -> EvaluationResponse:
         temperature=settings.temperature,
         top_k=settings.top_k,
         relevance_floor=settings.relevance_floor,
+        prompt_template=prompt_template(),
     )
 
 

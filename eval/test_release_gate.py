@@ -87,6 +87,19 @@ def test_unreviewed_answer_in_second_run_blocks_release():
     }
 
 
+def test_prompt_only_change_is_compared_with_legacy_baseline():
+    thresholds = json.loads(DEFAULT_THRESHOLDS.read_text(encoding="utf-8"))
+    baseline = report(5, "baseline")
+    candidate = report(5, "candidate")
+    candidate["configuration"]["prompt_template"] = "extractive"
+    decision = evaluate_gate(baseline, candidate, thresholds)
+    assert decision["decision"] == "release"
+    assert decision["changed_parameter"] == "prompt_template"
+    candidate["configuration"]["top_k"] = 6
+    with pytest.raises(ValueError, match="exactly one"):
+        evaluate_gate(baseline, candidate, thresholds)
+
+
 def test_mismatched_inputs_and_pilots_cannot_be_compared():
     thresholds = json.loads(DEFAULT_THRESHOLDS.read_text(encoding="utf-8"))
     baseline = report(5, "baseline")

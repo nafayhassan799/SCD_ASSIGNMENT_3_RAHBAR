@@ -121,22 +121,25 @@ def validate_report(report: dict, label: str) -> None:
             raise ValueError(f"{prefix} has invalid latency percentiles")
 
 
-def compare_inputs(baseline: dict, candidate: dict) -> None:
+def compare_inputs(baseline: dict, candidate: dict) -> str:
     for key in (*INPUT_HASHES, "seed"):
         if baseline[key] != candidate[key]:
             raise ValueError(f"Baseline and candidate differ in {key}")
-    base_config = baseline["configuration"]
-    candidate_config = candidate["configuration"]
-    if base_config["top_k"] == candidate_config["top_k"]:
-        raise ValueError("Candidate must change top_k")
+    base_config = {"prompt_template": "standard", **baseline["configuration"]}
+    candidate_config = {"prompt_template": "standard", **candidate["configuration"]}
+    changes = [field for field in ("top_k", "prompt_template")
+               if base_config[field] != candidate_config[field]]
+    if len(changes) != 1:
+        raise ValueError("Candidate must change exactly one of top_k or prompt_template")
     if base_config["collection"] == candidate_config["collection"]:
         raise ValueError("Candidate must have a separate collection")
-    fields = (base_config.keys() | candidate_config.keys()) - {"top_k", "collection"}
+    fields = (base_config.keys() | candidate_config.keys()) - {changes[0], "collection"}
     unexpected = sorted(key for key in fields
                         if key not in base_config or key not in candidate_config
                         or base_config[key] != candidate_config[key])
     if unexpected:
         raise ValueError(f"Unexpected runtime differences beyond top_k and collection: {unexpected}")
+    return changes[0]
 
 
 def minimum(metric: str, observed: float | None, required: float) -> dict:
@@ -182,7 +185,7 @@ def evaluate_gate(baseline: dict, candidate: dict, thresholds: dict) -> dict:
     validate_thresholds(thresholds)
     validate_report(baseline, "Baseline")
     validate_report(candidate, "Candidate")
-    compare_inputs(baseline, candidate)
+    changed_parameter = compare_inputs(baseline, candidate)
     comparisons = [
         compare_run(base["metrics"], test["metrics"], thresholds)
         for base, test in zip(baseline["runs"], candidate["runs"], strict=True)
@@ -190,7 +193,7 @@ def evaluate_gate(baseline: dict, candidate: dict, thresholds: dict) -> dict:
     return {
         "schema_version": 1,
         "decision": "release" if all(run["pass"] for run in comparisons) else "reject",
-        "changed_parameter": "top_k",
+        "changed_parameter": changed_parameter,
         "baseline_configuration": baseline["configuration"],
         "candidate_configuration": candidate["configuration"],
         "input_hashes": {key: baseline[key] for key in INPUT_HASHES},
@@ -203,8 +206,9 @@ def evaluate_gate(baseline: dict, candidate: dict, thresholds: dict) -> dict:
 def print_decision(result: dict, path: Path) -> None:
     passed = result["decision"] == "release"
     print("GATE PASSED: release candidate" if passed else "GATE FAILED: reject candidate")
-    print(f"TOP_K {result['baseline_configuration']['top_k']} -> "
-          f"{result['candidate_configuration']['top_k']}")
+    parameter = result["changed_parameter"]
+    print(f"{parameter.upper()} {result['baseline_configuration'].get(parameter, 'standard')} -> "
+          f"{result['candidate_configuration'].get(parameter, 'standard')}")
     for index, run in enumerate(result["runs"], start=1):
         checks = run["checks"]
         passed_checks = sum(check["pass"] for check in checks)

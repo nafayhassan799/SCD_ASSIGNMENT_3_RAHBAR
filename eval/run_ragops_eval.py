@@ -167,6 +167,8 @@ def measure_answers(client: httpx.Client, api: str, questions: list[dict], seed:
         response.raise_for_status()
         payload = response.json()
         settings = {key: payload[key] for key in CONFIG_KEYS}
+        if payload.get("prompt_template", "standard") != "standard":
+            settings["prompt_template"] = payload["prompt_template"]
         settings["provider"] = payload["response"]["provider"]
         if configuration is None:
             configuration = settings
